@@ -32,7 +32,7 @@ QUEUE_DIR = ROOT / "content" / "queue"
 RENDERED_DIR = ROOT / "assets" / "rendered"
 
 
-def _recent_archetypes(limit: int = 3) -> List[str]:
+def _recent_archetypes(limit: int = 8) -> List[str]:
     files = sorted(QUEUE_DIR.glob("*.json"))
     out = []
     for path in files[-limit:]:
@@ -41,6 +41,22 @@ def _recent_archetypes(limit: int = 3) -> List[str]:
             arch = data.get("archetype") or (data.get("design_spec") or {}).get("archetype")
             if arch:
                 out.append(arch)
+        except Exception:
+            continue
+    return out
+
+
+def _recent_photos(limit: int = 6) -> List[str]:
+    files = sorted(QUEUE_DIR.glob("*.json"))
+    out: List[str] = []
+    for path in files[-limit:]:
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            spec = data.get("design_spec") or {}
+            for key in ("background_image", "secondary_image", "tertiary_image"):
+                val = spec.get(key)
+                if isinstance(val, str) and val:
+                    out.append(val)
         except Exception:
             continue
     return out
@@ -58,8 +74,10 @@ def run_single(
     skip_render: bool = False,
     max_rounds: int = 2,
     recent: List[str] | None = None,
+    recent_photos: List[str] | None = None,
 ) -> Path:
     recent = recent if recent is not None else _recent_archetypes()
+    recent_photos = recent_photos if recent_photos is not None else _recent_photos()
     brief = build_brief(
         pillar=pillar,
         aspect_ratio=aspect_ratio,
@@ -67,6 +85,7 @@ def run_single(
         fact_id=fact_id,
         photo_file=photo_file,
         recent_archetypes=recent,
+        recent_photos=recent_photos,
     )
 
     trace: List[Dict[str, Any]] = []

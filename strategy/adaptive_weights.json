@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:00:00Z",
+  "updated_at": "2026-12-30T21:35:00Z",
   "sample_size": 0,
   "mode": "baseline",
   "pillar_weights": {
@@ -12,21 +12,37 @@
     "Ask Aangan Story Series": 0.95
   },
   "archetype_weights": {
-    "cover": 1.1,
-    "split_editorial": 1.05,
-    "data_dispatch": 1.25,
-    "material_plate": 1.2,
+    "cover": 1.0,
+    "split_editorial": 1.0,
+    "data_dispatch": 1.15,
+    "material_plate": 1.15,
     "before_after": 1.15,
     "story_poll": 1.0,
-    "reel_cover": 1.25
+    "reel_cover": 1.1,
+    "masthead_frame": 1.1,
+    "diptych_vertical": 1.1,
+    "quote_monolith": 1.05,
+    "checklist_index": 1.25,
+    "arch_window": 1.2,
+    "mosaic_triptych": 1.15,
+    "swatch_palette": 1.2,
+    "postcard_dispatch": 1.15,
+    "floorplan_diagram": 1.3,
+    "magazine_toc": 1.1,
+    "polaroid_stack": 1.1,
+    "timeline_strip": 1.2,
+    "editorial_qa": 1.15,
+    "comparison_ledger": 1.25,
+    "story_editorial_list": 1.15
   },
   "theme_weights": {
     "ivory": 1.0,
-    "forest": 1.05,
-    "photo_bleed": 1.25,
-    "sand": 0.95
+    "forest": 1.1,
+    "photo_bleed": 1.1,
+    "sand": 1.05
   },
   "learnings": [
-    "Baseline initialized from 2026 IG/FB research: prioritize sends (DM shares) and saves via Urban Dispatches, annotated Portable System plates, and Higgsfield twilight Reel covers."
+    "Expanded from 7 to 22 distinct layout archetypes inspired by Condé Nast Traveller, Architectural Digest India, Kinfolk, and Monocle.",
+    "Anti-repetition shuffle rotates away from the last 6 archetypes and recently used photos before selecting the next post."
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "id": "style-11-polaroid-cities",
+  "status": "approved",
+  "pillar": "Weekend Coffee Ritual",
+  "aspect_ratio": "4:5",
+  "archetype": "polaroid_stack",
+  "headline": "Collected mornings across two Indian cities.",
+  "caption": "Two Indian cities, one quiet standard: warm limewash plaster, honest wood, and morning light treated as furniture.\n\nWhich corner would you rather claim at 7:00 AM — Indiranagar filter coffee or Jaipur courtyard shade?\n\nComment your city below.",
+  "alt_text": "Aanganस polaroid stack showcasing portable Indian balcony design.",
+  "hashtags": [
+    "#Aangans",
+    "#SlowLivingIndia",
+    "#BalconyInspo",
+    "#Indiranagar",
+    "#BandraWest"
+  ],
+  "recommended_audio": {
+    "track": "Winter Mornings - December",
+    "artist": "Pritam, Mohit Chauhan",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Bengaluru, Karnataka",
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/style-11-polaroid-cities-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-13T19:30:00+05:30",
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "polaroid_stack",
+    "theme": "sand",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-bengaluru-filter-coffee.jpg",
+      "focal_x": 50,
+      "focal_y": 52,
+      "zoom": 1.0,
+      "brightness": 100,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.16,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "EDITION 11 / ARCHIVE PRINTS",
+      "eyebrow": "FIELD NOTES",
+      "headline": "Collected mornings across *two Indian cities.*",
+      "subline": "",
+      "stat": "",
+      "coords": "",
+      "stamp_top": "",
+      "stamp_bottom": "",
+      "left_label": "07:00 · Indiranagar",
+      "right_label": "16:00 · Jaipur Arch",
+      "cta": "Tell us your city.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "secondary_photo": {
+      "src": "assets/raw/gen-jaipur-arch-balcony.jpg"
+    }
+  },
+  "created_at": "2026-12-30T21:49:15.171800+00:00"
+}

@@ -1,32 +1,37 @@
-# Aanganस — Visual & Editorial Consistency Bible
+# Aanganस — Visual & Editorial Consistency Bible (22 Archetypes)
 
-Every post, carousel, story, and reel cover passes through this consistency contract before entering the human approval queue.
+Every post, carousel, story, and reel cover passes through this consistency contract before entering the queue.
 
 ## 1. Visual Identity Locks
-- **Palette**: Only Aangan tokens (`#183D32` Forest, `#112D25` Forest Dark, `#F7F5EF` Ivory, `#E8E1D5` Sand, `#D8D1C4` Stone, `#8E5A42` Terracotta, `#A5B39B` Sage, `#111714` Obsidian, `#252822` Charcoal, `#4E534A` Muted).
-- **Fonts**: `Cormorant Garamond` for display/headlines/numerals; `DM Sans` for kickers, metadata, body copy, and source lines.
-- **Hairline Grammar**: `1px` structural borders and section dividers — never drop-shadowed SaaS cards, rounded pill buttons, or loud neon gradients.
+- **Brand**: `Aanganस` · Instagram `@aangans.com_` · Facebook `Aangans.com`
+- **Palette**: Only Aanganस tokens (`#183D32` Forest, `#112D25` Forest Dark, `#F7F5EF` Ivory, `#E8E1D5` Sand, `#D8D1C4` Stone, `#8E5A42` Terracotta, `#A5B39B` Sage, `#111714` Obsidian, `#252822` Charcoal, `#4E534A` Muted).
+- **Fonts**: `Cormorant Garamond` (display/italic emphasis), `DM Sans` + `Noto Sans Devanagari` (metadata, Hindi character `स`, kickers, source lines).
+- **2x Retina Export**: `2160×2700` (`4:5`) and `2160×3840` (`9:16`) PNG + crisp 4:4:4 `.jpg` sibling, with film grain strictly **behind** typography.
 - **Zero Emojis**: Strictly prohibited in rendered graphics, UI chrome, and default captions.
 
-## 2. Instagram 3-Column Grid Rhythm
-Never post three identical visual weights in a row. Rotate intentionally:
-- **Column A (Light Paper)**: `ivory` or `sand` background (`data_dispatch`, `split_editorial`).
-- **Column B (Full-Bleed Warm)**: Daylight/golden-hour photo `cover` or `material_plate`.
-- **Column C (Deep / Moody)**: `forest` background or blue-hour `reel_cover`.
+## 2. All 22 Rotating Layout Archetypes (Never Repeat Within 8 Posts)
+Core 7: `cover`, `split_editorial`, `data_dispatch`, `material_plate`, `before_after`, `story_poll`, `reel_cover`.
+Extended 15:
+1. `masthead_frame` — Kinfolk/Cereal thick matte frame around hero photo
+2. `diptych_vertical` — Tall photo strip + vertical issue-spine editorial column
+3. `quote_monolith` — Pure typographic manifesto poster with thumbnail swatch
+4. `checklist_index` — Save-worthy numbered `01–04` guide with banner photo
+5. `arch_window` — Signature Aanganस courtyard arch mask framing the balcony
+6. `mosaic_triptych` — 3-image editorial moodboard collage
+7. `swatch_palette` — AD India material board with hex chips
+8. `postcard_dispatch` — Condé Nast airmail postcard with city coordinates & stamp box
+9. `floorplan_diagram` — Architectural SVG top-down 50 sq. ft. schematic
+10. `magazine_toc` — Monocle/AD Table of Contents with giant issue numeral
+11. `polaroid_stack` — Two offset angled archival prints on Sand paper
+12. `timeline_strip` — Morning -> Breeze -> Brass Glow 3-band story strip
+13. `editorial_qa` — Reader Clinic oversized `Q.` / `A.` layout
+14. `comparison_ledger` — Two-column ledger (`Permanent Build` vs `Aanganस Kit`)
+15. `story_editorial_list` — 9:16 Story glass card holding 3 crisp tips (non-poll Highlight)
 
-## 3. Photography Grading Standard
-All photos edited in `studio/` share a unified warm architectural film grade:
-- Brightness: `94%–106%`
-- Contrast: `104%–114%`
-- Saturation: `88%–102%` (quiet muted greens and warm wood, never oversaturated HDR)
-- Warmth overlay: subtle `+4%` to `+10%` amber patina for afternoon shots
-- Film grain: subtle `0.04–0.07` texture overlay so digital and real photos feel printed on matte stock
+## 3. Shuffle & Anti-Repetition Rule
+- `scripts/agents/researcher.py` excludes the **last 8 archetypes** and **recently used photos** before picking randomly weighted by `strategy/adaptive_weights.json`.
+- Alternate visual weight across a 3-column grid: Light Paper (`ivory`/`sand`) -> Full-Bleed / Arch Photo -> Deep Forest / Dusk Blue-Hour.
 
-## 4. Word Budgets & Safe Zones
-- **Cover Headline**: Max 16 words (ideally 7–13 words with 1–3 words in *italic*).
-- **Subline**: Max 28 words.
-- **Caption**: 1 sharp opening hook line (optimized for truncation + IG SEO), 2 short paragraphs max, subtle save/send close, 3–5 topic hashtags.
-- **9:16 Safe Zones**: Keep essential headlines/CTAs out of the top `200px` (handle/close UI), bottom `300px` (caption/audio/reply bar), and right `110px` (Reel action rail).
-
-## 5. Quality Gate
-Every generated draft must pass `scripts/agents/critic.py` with score **>= 80/100** (and zero compliance blockers) before it reaches `content/queue/` for human approval on the Vercel portal.
+## 4. AI Disclosure Rule (Dec 2, 2026 Mandate)
+- Real photos from `aangan-seven.vercel.app` (`assets/raw/*.jpg` without `gen-` prefix): `ai_disclosure_required: false`.
+- Bespoke generated photos (`assets/raw/gen-*.jpg`) and Higgsfield motion Reels: automatically flagged `ai_disclosure_required: true`.

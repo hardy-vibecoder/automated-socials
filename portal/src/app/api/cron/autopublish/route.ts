@@ -22,32 +22,43 @@ export async function GET(req: Request) {
 
   const { searchParams } = new URL(req.url);
   const dryRun = searchParams.get("dryRun") === "true";
+  const idsParam = (searchParams.get("ids") || "").trim();
+  const explicitIds = idsParam
+    ? idsParam.split(",").map((s) => s.trim()).filter(Boolean)
+    : [];
 
   try {
     const { items } = await listQueueItems();
 
-    // Candidates: approved first, then high-quality drafts (Critic >= 85)
-    const eligible = items
-      .filter((item) => {
-        if (item.status === "approved") return true;
-        if (item.status === "draft" && (item.critic_score ?? 0) >= 85) return true;
-        return false;
-      })
-      .filter((item) => {
-        // Never auto-publish a 9:16 Reel cover as a static photo without a video_url
-        if (item.archetype === "reel_cover" && !item.raw.video_url) return false;
-        return Boolean(item.rendered_image);
-      })
-      .sort((a, b) => {
-        // Approved before draft, then oldest first (FIFO queue)
-        if (a.status !== b.status) return a.status === "approved" ? -1 : 1;
-        return a.id.localeCompare(b.id);
-      });
+    let picked: typeof items = [];
+    if (explicitIds.length > 0) {
+      picked = explicitIds
+        .map((id) => items.find((it) => it.id === id))
+        .filter((x): x is NonNullable<typeof x> => Boolean(x))
+        .filter((item) => item.status !== "published" && Boolean(item.rendered_image));
+    } else {
+      // Candidates: approved first, then high-quality drafts (Critic >= 85)
+      const eligible = items
+        .filter((item) => {
+          if (item.status === "approved") return true;
+          if (item.status === "draft" && (item.critic_score ?? 0) >= 85) return true;
+          return false;
+        })
+        .filter((item) => {
+          // Never auto-publish a 9:16 Reel cover as a static photo without a video_url
+          if (item.archetype === "reel_cover" && !item.raw.video_url) return false;
+          return Boolean(item.rendered_image);
+        })
+        .sort((a, b) => {
+          // Approved before draft, then oldest first (FIFO queue)
+          if (a.status !== b.status) return a.status === "approved" ? -1 : 1;
+          return a.id.localeCompare(b.id);
+        });
 
-    const nextFeed = eligible.find((it) => !isStoryItem(it.archetype, it.aspect_ratio, it.raw.format));
-    const nextStory = eligible.find((it) => isStoryItem(it.archetype, it.aspect_ratio, it.raw.format));
-
-    const picked = [nextFeed, nextStory].filter((x): x is NonNullable<typeof x> => Boolean(x));
+      const nextFeed = eligible.find((it) => !isStoryItem(it.archetype, it.aspect_ratio, it.raw.format));
+      const nextStory = eligible.find((it) => isStoryItem(it.archetype, it.aspect_ratio, it.raw.format));
+      picked = [nextFeed, nextStory].filter((x): x is NonNullable<typeof x> => Boolean(x));
+    }
 
     if (picked.length === 0) {
       return NextResponse.json({

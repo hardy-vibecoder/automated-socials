@@ -1,0 +1,70 @@
+{
+  "id": "style-02-diptych-coastal",
+  "status": "approved",
+  "pillar": "Weekend Coffee Ritual",
+  "aspect_ratio": "4:5",
+  "archetype": "diptych_vertical",
+  "headline": "Let the sea wind finish decorating the room.",
+  "caption": "Sheer unbleached linen catching the coastal breeze beside a woven rattan daybed — zero drilling, zero permanent carpentry.\n\nDesigned to fold, pack, and travel cleanly to your next address.\n\nSend this to someone who needs a reading corner.",
+  "alt_text": "Aanganस diptych vertical showcasing portable Indian balcony design.",
+  "hashtags": [
+    "#Aangans",
+    "#SouthMumbai",
+    "#BalconyReadingNook",
+    "#CoastalLuxury",
+    "#IndianHomeDecor"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Mumbai, Maharashtra",
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/style-02-diptych-coastal-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-04T19:30:00+05:30",
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "diptych_vertical",
+    "theme": "forest",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-coastal-cane-reading.jpg",
+      "focal_x": 50,
+      "focal_y": 52,
+      "zoom": 1.0,
+      "brightness": 100,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.16,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "EDITION 02 / DIPTYCH",
+      "eyebrow": "COASTAL BREEZE STUDY",
+      "headline": "Let the *sea wind* finish decorating the room.",
+      "subline": "Unbleached linen drapes and low rattan seating built to move across coastal flats.",
+      "stat": "",
+      "coords": "",
+      "stamp_top": "",
+      "stamp_bottom": "",
+      "left_label": "",
+      "right_label": "",
+      "cta": "Send to a fellow reader.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T21:48:30.639199+00:00"
+}

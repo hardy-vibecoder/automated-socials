@@ -1,0 +1,87 @@
+{
+  "id": "style-12-timeline-day",
+  "status": "approved",
+  "pillar": "Before & After Editorial",
+  "aspect_ratio": "4:5",
+  "archetype": "timeline_strip",
+  "headline": "Morning calm to blue-hour stillness.",
+  "caption": "One 50 sq. ft. balcony works three shifts every single day: filter coffee at 07:00, breeze and a book at 16:30, and brass lantern stillness at 20:00.\n\nWhen lighting and texture work together, you stop saving the balcony only for guests.\n\nSave this day-to-night study.",
+  "alt_text": "Aanganस timeline strip showcasing portable Indian balcony design.",
+  "hashtags": [
+    "#Aangans",
+    "#BalconyTransformation",
+    "#DayToNight",
+    "#IndianApartments",
+    "#ArchitecturalCalm"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Hyderabad, Telangana",
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/style-12-timeline-day-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-14T19:30:00+05:30",
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "timeline_strip",
+    "theme": "ivory",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-bengaluru-filter-coffee.jpg",
+      "focal_x": 50,
+      "focal_y": 52,
+      "zoom": 1.0,
+      "brightness": 100,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.16,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "EDITION 12 / 24 HOURS",
+      "eyebrow": "ONE BALCONY, THREE LIGHTS",
+      "headline": "Morning calm to *blue-hour stillness.*",
+      "subline": "",
+      "stat": "",
+      "coords": "",
+      "stamp_top": "",
+      "stamp_bottom": "",
+      "left_label": "",
+      "right_label": "",
+      "cta": "Save this day-to-night study.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "timeline_bands": [
+      {
+        "time": "07:00 IST",
+        "title": "Filter coffee & cane",
+        "src": "assets/raw/gen-bengaluru-filter-coffee.jpg"
+      },
+      {
+        "time": "16:30 IST",
+        "title": "Golden breeze & linen",
+        "src": "assets/raw/gen-coastal-cane-reading.jpg"
+      },
+      {
+        "time": "20:00 IST",
+        "title": "Brass glow over Hyderabad",
+        "src": "assets/raw/gen-hyderabad-minimal-night.jpg"
+      }
+    ]
+  },
+  "created_at": "2026-12-30T21:49:22.214102+00:00"
+}

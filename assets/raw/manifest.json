@@ -7,10 +7,29 @@
       "orientation": "wide",
       "mood": "golden_hour_retreat",
       "lighting": "warm late afternoon sun",
-      "palette": ["teak", "ivory_linen", "terracotta", "sage", "skyline"],
-      "subjects": ["interlocking teak deck", "modular linen L-sofa", "olive tree in terracotta pot", "brass wall sconce", "Indian high-rise skyline"],
-      "best_archetypes": ["cover", "material_plate", "split_editorial"],
-      "default_focal": {"x": 62, "y": 55}
+      "palette": [
+        "teak",
+        "ivory_linen",
+        "terracotta",
+        "sage",
+        "skyline"
+      ],
+      "subjects": [
+        "interlocking teak deck",
+        "modular linen L-sofa",
+        "olive tree in terracotta pot",
+        "brass wall sconce",
+        "Indian high-rise skyline"
+      ],
+      "best_archetypes": [
+        "cover",
+        "material_plate",
+        "split_editorial"
+      ],
+      "default_focal": {
+        "x": 62,
+        "y": 55
+      }
     },
     {
       "file": "assets/raw/approach-coffee.jpg",
@@ -19,10 +38,29 @@
       "orientation": "portrait",
       "mood": "morning_coffee_ritual",
       "lighting": "dappled morning shadow on plaster",
-      "palette": ["cane_teak", "travertine", "ivory", "botanical_green"],
-      "subjects": ["cane lounge chair", "travertine side table", "ceramic espresso cup", "monstera & palm", "dappled leaf shadows"],
-      "best_archetypes": ["story_poll", "cover", "split_editorial", "data_dispatch"],
-      "default_focal": {"x": 50, "y": 52}
+      "palette": [
+        "cane_teak",
+        "travertine",
+        "ivory",
+        "botanical_green"
+      ],
+      "subjects": [
+        "cane lounge chair",
+        "travertine side table",
+        "ceramic espresso cup",
+        "monstera & palm",
+        "dappled leaf shadows"
+      ],
+      "best_archetypes": [
+        "story_poll",
+        "cover",
+        "split_editorial",
+        "data_dispatch"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 52
+      }
     },
     {
       "file": "assets/raw/approach-retreat.jpg",
@@ -31,10 +69,25 @@
       "orientation": "landscape",
       "mood": "calm_sanctuary",
       "lighting": "soft daylight",
-      "palette": ["teak", "ivory", "sage"],
-      "subjects": ["balcony retreat seating", "potted greenery", "soft textiles"],
-      "best_archetypes": ["split_editorial", "data_dispatch", "before_after"],
-      "default_focal": {"x": 50, "y": 50}
+      "palette": [
+        "teak",
+        "ivory",
+        "sage"
+      ],
+      "subjects": [
+        "balcony retreat seating",
+        "potted greenery",
+        "soft textiles"
+      ],
+      "best_archetypes": [
+        "split_editorial",
+        "data_dispatch",
+        "before_after"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 50
+      }
     },
     {
       "file": "assets/raw/final-cta-balcony.jpg",
@@ -43,10 +96,26 @@
       "orientation": "wide",
       "mood": "evening_warmth",
       "lighting": "dusk warm architectural glow",
-      "palette": ["teak", "warm_amber", "charcoal", "greenery"],
-      "subjects": ["full balcony lounge", "warm sconce lighting", "city backdrop"],
-      "best_archetypes": ["cover", "reel_cover", "split_editorial"],
-      "default_focal": {"x": 54, "y": 52}
+      "palette": [
+        "teak",
+        "warm_amber",
+        "charcoal",
+        "greenery"
+      ],
+      "subjects": [
+        "full balcony lounge",
+        "warm sconce lighting",
+        "city backdrop"
+      ],
+      "best_archetypes": [
+        "cover",
+        "reel_cover",
+        "split_editorial"
+      ],
+      "default_focal": {
+        "x": 54,
+        "y": 52
+      }
     },
     {
       "file": "assets/raw/work-compact-apartment.jpg",
@@ -55,10 +124,30 @@
       "orientation": "portrait",
       "mood": "compact_urban_smart",
       "lighting": "bright overcast daylight",
-      "palette": ["terracotta", "jute", "warm_wood", "sage", "concrete"],
-      "subjects": ["narrow 50 sq ft balcony", "folding cane chairs", "wall-mounted terracotta herb pots", "jute runner", "rail planter boxes"],
-      "best_archetypes": ["cover", "story_poll", "material_plate", "before_after"],
-      "default_focal": {"x": 50, "y": 56}
+      "palette": [
+        "terracotta",
+        "jute",
+        "warm_wood",
+        "sage",
+        "concrete"
+      ],
+      "subjects": [
+        "narrow 50 sq ft balcony",
+        "folding cane chairs",
+        "wall-mounted terracotta herb pots",
+        "jute runner",
+        "rail planter boxes"
+      ],
+      "best_archetypes": [
+        "cover",
+        "story_poll",
+        "material_plate",
+        "before_after"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 56
+      }
     },
     {
       "file": "assets/raw/work-cozy-lounge.jpg",
@@ -67,10 +156,26 @@
       "orientation": "landscape",
       "mood": "intimate_lounge",
       "lighting": "warm evening light",
-      "palette": ["linen", "teak", "terracotta"],
-      "subjects": ["cozy lounge setup", "cushions", "low table", "greenery"],
-      "best_archetypes": ["split_editorial", "data_dispatch", "cover"],
-      "default_focal": {"x": 50, "y": 50}
+      "palette": [
+        "linen",
+        "teak",
+        "terracotta"
+      ],
+      "subjects": [
+        "cozy lounge setup",
+        "cushions",
+        "low table",
+        "greenery"
+      ],
+      "best_archetypes": [
+        "split_editorial",
+        "data_dispatch",
+        "cover"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 50
+      }
     },
     {
       "file": "assets/raw/work-green-garden.jpg",
@@ -79,10 +184,29 @@
       "orientation": "portrait",
       "mood": "botanical_vertical_wall",
       "lighting": "diffused morning light",
-      "palette": ["deep_forest", "slatted_teak", "terracotta", "brass"],
-      "subjects": ["vertical fern garden wall", "fluted teak slats", "wooden bench", "brass watering can", "terracotta pots"],
-      "best_archetypes": ["cover", "story_poll", "reel_cover", "split_editorial"],
-      "default_focal": {"x": 52, "y": 50}
+      "palette": [
+        "deep_forest",
+        "slatted_teak",
+        "terracotta",
+        "brass"
+      ],
+      "subjects": [
+        "vertical fern garden wall",
+        "fluted teak slats",
+        "wooden bench",
+        "brass watering can",
+        "terracotta pots"
+      ],
+      "best_archetypes": [
+        "cover",
+        "story_poll",
+        "reel_cover",
+        "split_editorial"
+      ],
+      "default_focal": {
+        "x": 52,
+        "y": 50
+      }
     },
     {
       "file": "assets/raw/work-luxury-makeover.jpg",
@@ -91,10 +215,29 @@
       "orientation": "wide",
       "mood": "twilight_luxury_editorial",
       "lighting": "blue hour skyline with warm cove LED and brass lanterns",
-      "palette": ["cobalt_dusk", "fluted_teak", "travertine", "brass", "ivory"],
-      "subjects": ["blue-hour high-rise skyline", "fluted teak feature wall", "brass candle lanterns", "travertine coffee table", "ivory modular sofa"],
-      "best_archetypes": ["reel_cover", "cover", "material_plate"],
-      "default_focal": {"x": 50, "y": 52}
+      "palette": [
+        "cobalt_dusk",
+        "fluted_teak",
+        "travertine",
+        "brass",
+        "ivory"
+      ],
+      "subjects": [
+        "blue-hour high-rise skyline",
+        "fluted teak feature wall",
+        "brass candle lanterns",
+        "travertine coffee table",
+        "ivory modular sofa"
+      ],
+      "best_archetypes": [
+        "reel_cover",
+        "cover",
+        "material_plate"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 52
+      }
     },
     {
       "file": "assets/raw/work-modern-minimal.jpg",
@@ -103,10 +246,26 @@
       "orientation": "landscape",
       "mood": "architectural_minimal",
       "lighting": "clean daylight",
-      "palette": ["stone", "ivory", "charcoal", "sage"],
-      "subjects": ["minimalist balcony layout", "clean lines", "architectural seating"],
-      "best_archetypes": ["data_dispatch", "split_editorial", "before_after"],
-      "default_focal": {"x": 50, "y": 50}
+      "palette": [
+        "stone",
+        "ivory",
+        "charcoal",
+        "sage"
+      ],
+      "subjects": [
+        "minimalist balcony layout",
+        "clean lines",
+        "architectural seating"
+      ],
+      "best_archetypes": [
+        "data_dispatch",
+        "split_editorial",
+        "before_after"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 50
+      }
     },
     {
       "file": "assets/raw/work-premium-wooden.jpg",
@@ -115,10 +274,323 @@
       "orientation": "landscape",
       "mood": "teak_craftsmanship",
       "lighting": "warm natural daylight",
-      "palette": ["teak", "ivory", "forest_green"],
-      "subjects": ["wooden decking", "premium timber detailing", "planter framing"],
-      "best_archetypes": ["material_plate", "split_editorial", "cover"],
-      "default_focal": {"x": 50, "y": 50}
+      "palette": [
+        "teak",
+        "ivory",
+        "forest_green"
+      ],
+      "subjects": [
+        "wooden decking",
+        "premium timber detailing",
+        "planter framing"
+      ],
+      "best_archetypes": [
+        "material_plate",
+        "split_editorial",
+        "cover"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 50
+      }
+    },
+    {
+      "file": "assets/raw/gen-mumbai-monsoon-dusk.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "monsoon_twilight",
+      "lighting": "rainy blue hour with warm brass lantern",
+      "palette": [
+        "cobalt_dusk",
+        "wet_teak",
+        "brass",
+        "palm_green",
+        "linen"
+      ],
+      "subjects": [
+        "rain-damp interlocking teak deck",
+        "brass floor lantern",
+        "monstera & areca palm",
+        "misty Mumbai skyline"
+      ],
+      "best_archetypes": [
+        "cover",
+        "arch_window",
+        "diptych_vertical",
+        "postcard_dispatch",
+        "story_editorial_list",
+        "timeline_strip"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/gen-bengaluru-filter-coffee.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "morning_filter_coffee",
+      "lighting": "dappled warm morning shadows on limewash",
+      "palette": [
+        "cane_teak",
+        "travertine",
+        "brass",
+        "fern_green",
+        "ivory"
+      ],
+      "subjects": [
+        "filter coffee tumbler & brass saucer",
+        "travertine side table",
+        "cane armchair",
+        "fern greenery"
+      ],
+      "best_archetypes": [
+        "masthead_frame",
+        "editorial_qa",
+        "quote_monolith",
+        "story_editorial_list",
+        "polaroid_stack"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 52
+      }
+    },
+    {
+      "file": "assets/raw/gen-delhi-winter-terrace.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "winter_golden_hour",
+      "lighting": "crisp December afternoon sun",
+      "palette": [
+        "sand_limewash",
+        "slatted_teak",
+        "oatmeal_wool",
+        "olive",
+        "brass"
+      ],
+      "subjects": [
+        "slatted teak chair",
+        "oatmeal wool throw",
+        "brass candle hurricane",
+        "olive tree in terracotta"
+      ],
+      "best_archetypes": [
+        "masthead_frame",
+        "diptych_vertical",
+        "arch_window",
+        "polaroid_stack",
+        "cover",
+        "story_editorial_list"
+      ],
+      "default_focal": {
+        "x": 52,
+        "y": 55
+      }
+    },
+    {
+      "file": "assets/raw/gen-jaipur-arch-balcony.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "jaipur_limewash_arch",
+      "lighting": "sculptural afternoon shadow bands",
+      "palette": [
+        "ivory_limewash",
+        "stone",
+        "terracotta",
+        "sage_bolster"
+      ],
+      "subjects": [
+        "curved limewash courtyard arch",
+        "built-in linen bench",
+        "sage bolsters",
+        "terracotta pots"
+      ],
+      "best_archetypes": [
+        "arch_window",
+        "masthead_frame",
+        "quote_monolith",
+        "magazine_toc",
+        "postcard_dispatch"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 50
+      }
+    },
+    {
+      "file": "assets/raw/gen-pune-herb-corridor.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "compact_herb_reading",
+      "lighting": "soft overcast canopy light",
+      "palette": [
+        "terracotta",
+        "jute",
+        "teak",
+        "rosemary_green",
+        "charcoal"
+      ],
+      "subjects": [
+        "railing herb planters",
+        "folding teak bistro table",
+        "jute runner",
+        "open magazine & mug"
+      ],
+      "best_archetypes": [
+        "checklist_index",
+        "floorplan_diagram",
+        "comparison_ledger",
+        "before_after",
+        "story_editorial_list"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 58
+      }
+    },
+    {
+      "file": "assets/raw/gen-hyderabad-minimal-night.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "ai_generated": true,
+      "mood": "hyderabad_blue_hour",
+      "lighting": "blue hour skyline with warm cove LED",
+      "palette": [
+        "cobalt_dusk",
+        "fluted_teak",
+        "ivory_linen",
+        "travertine",
+        "banana_green"
+      ],
+      "subjects": [
+        "fluted teak cove wall",
+        "modular cream sofa",
+        "travertine coffee table",
+        "Hyderabad skyline"
+      ],
+      "best_archetypes": [
+        "postcard_dispatch",
+        "mosaic_triptych",
+        "timeline_strip",
+        "reel_cover",
+        "magazine_toc"
+      ],
+      "default_focal": {
+        "x": 52,
+        "y": 50
+      }
+    },
+    {
+      "file": "assets/raw/gen-coastal-cane-reading.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "coastal_breeze_reading",
+      "lighting": "warm golden afternoon with billowing linen",
+      "palette": [
+        "sheer_ivory",
+        "rattan",
+        "sage_linen",
+        "terracotta_tile",
+        "limewash"
+      ],
+      "subjects": [
+        "billowing sheer linen curtain",
+        "rattan daybed",
+        "wooden stool & brass cup",
+        "heritage arched window"
+      ],
+      "best_archetypes": [
+        "diptych_vertical",
+        "polaroid_stack",
+        "arch_window",
+        "cover",
+        "story_editorial_list"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 52
+      }
+    },
+    {
+      "file": "assets/raw/gen-material-swatch-flatlay.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "ai_generated": true,
+      "mood": "material_flatlay",
+      "lighting": "crisp overhead studio daylight",
+      "palette": [
+        "oiled_teak",
+        "woven_cane",
+        "terracotta",
+        "sage_linen",
+        "brushed_brass",
+        "ivory"
+      ],
+      "subjects": [
+        "interlocking teak tile sample",
+        "woven cane swatch",
+        "terracotta shard",
+        "sage linen",
+        "brass sconce",
+        "olive branch"
+      ],
+      "best_archetypes": [
+        "swatch_palette",
+        "checklist_index",
+        "magazine_toc",
+        "mosaic_triptych",
+        "comparison_ledger"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 50
+      }
+    },
+    {
+      "file": "assets/raw/gen-bare-concrete-before.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "bare_before_canvas",
+      "lighting": "honest soft overcast daylight",
+      "palette": [
+        "beige_tile",
+        "concrete",
+        "charcoal_railing"
+      ],
+      "subjects": [
+        "empty 50 sq ft balcony",
+        "plain builder tile",
+        "metal railing",
+        "blank concrete wall"
+      ],
+      "best_archetypes": [
+        "before_after",
+        "comparison_ledger",
+        "floorplan_diagram",
+        "editorial_qa"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 55
+      }
     }
   ]
 }

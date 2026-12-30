@@ -1,0 +1,92 @@
+{
+  "id": "style-10-toc-issue",
+  "status": "approved",
+  "pillar": "Urban Dispatch",
+  "aspect_ratio": "4:5",
+  "archetype": "magazine_toc",
+  "headline": "Inside this month's edit.",
+  "caption": "Inside our Winter 2026 issue: why India's rental economy demands portable design, the four-layer zero-drill balcony kit, monsoon care for oiled teak, and real 50 sq. ft. reader transformations.\n\nBookmark this index — each story drops this month at 19:30 IST.",
+  "alt_text": "Aanganस magazine toc showcasing portable Indian balcony design.",
+  "hashtags": [
+    "#Aangans",
+    "#ModernIndianHomes",
+    "#InteriorEditorial",
+    "#BalconyDesignIndia",
+    "#Tier1Living"
+  ],
+  "recommended_audio": {
+    "track": "Twinkling Lights (Reimagined)",
+    "artist": "Auni",
+    "stage": "steady / calm"
+  },
+  "location_tag": "Hyderabad, Telangana",
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/style-10-toc-issue-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-12T19:30:00+05:30",
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "magazine_toc",
+    "theme": "forest",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-hyderabad-minimal-night.jpg",
+      "focal_x": 50,
+      "focal_y": 52,
+      "zoom": 1.0,
+      "brightness": 100,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.16,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "WINTER 2026 / CONTENTS",
+      "eyebrow": "ISSUE NUMBER",
+      "headline": "Inside this *month's edit.*",
+      "subline": "",
+      "stat": "04",
+      "coords": "",
+      "stamp_top": "",
+      "stamp_bottom": "",
+      "left_label": "",
+      "right_label": "",
+      "cta": "Bookmark the issue.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "toc_entries": [
+      {
+        "pg": "01 / DATA",
+        "title": "The Rental Shift",
+        "desc": "Why 55% of Tier 1 flats arrive half-finished."
+      },
+      {
+        "pg": "02 / SYSTEM",
+        "title": "Four Portable Layers",
+        "desc": "Teak, linen, vessels, and clamp lighting."
+      },
+      {
+        "pg": "03 / BLUEPRINT",
+        "title": "10×5 Ft. Schematic",
+        "desc": "Zero wasted inches on standard 2BHK balconies."
+      },
+      {
+        "pg": "04 / EDIT",
+        "title": "Monsoon & Dusk Care",
+        "desc": "Surfaces that stay calm after coastal rain."
+      }
+    ]
+  },
+  "created_at": "2026-12-30T21:49:09.908753+00:00"
+}

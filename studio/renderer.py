@@ -35,8 +35,11 @@ PALETTE = {
 GOOGLE_FONTS_URL = (
     "https://fonts.googleapis.com/css2?"
     "family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&"
-    "family=DM+Sans:wght@400;500;600&display=swap"
+    "family=DM+Sans:wght@400;500;600&"
+    "family=Noto+Sans+Devanagari:wght@400;500;600&display=swap"
 )
+
+from studio.extra_archetypes import EXTRA_CSS, render_extra_archetype
 
 
 def format_editorial_text(raw: str) -> str:
@@ -177,6 +180,7 @@ def build_design_html(spec: Dict[str, Any]) -> str:
     show_safe_zones = bool(spec.get("show_safe_zones", False))
     pins = spec.get("callout_pins") or []
     secondary_img_uri = resolve_image_uri((spec.get("secondary_photo") or {}).get("src"))
+    tertiary_img_uri = resolve_image_uri((spec.get("tertiary_photo") or {}).get("src"))
 
     safe_zone_html = ""
     if show_safe_zones and aspect_ratio == "9:16":
@@ -421,6 +425,26 @@ def build_design_html(spec: Dict[str, Any]) -> str:
           </footer>
         </div>
         """
+
+    else:
+        extra_html = render_extra_archetype(
+            archetype=archetype,
+            spec=spec,
+            t=t,
+            palette=PALETTE,
+            img_uri=img_uri,
+            secondary_img_uri=secondary_img_uri,
+            tertiary_img_uri=tertiary_img_uri,
+            img_style=img_style,
+            warmth_tint=warmth_tint,
+            vignette=vignette,
+            scrim_opacity=scrim_opacity,
+            aspect_ratio=aspect_ratio,
+            format_editorial_text=format_editorial_text,
+            resolve_image_uri=resolve_image_uri,
+        )
+        if extra_html:
+            body_html = extra_html
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -884,6 +908,7 @@ def build_design_html(spec: Dict[str, Any]) -> str:
     .safe-top {{ top: 0; left: 0; right: 0; height: 200px; }}
     .safe-bottom {{ bottom: 0; left: 0; right: 0; height: 300px; }}
     .safe-right {{ top: 200px; bottom: 300px; right: 0; width: 110px; }}
+    {EXTRA_CSS}
   </style>
 </head>
 <body>

@@ -108,9 +108,11 @@ def evaluate_draft(
     # 4. AI disclosure compliance (10 pts)
     ai_score = 10
     is_reel = draft.get("archetype") == "reel_cover" or bool(draft.get("reels_pipeline"))
-    if is_reel and not draft.get("ai_disclosure_required"):
+    photo_name = str(photo.get("src") or "")
+    is_ai_photo = "/gen-" in photo_name or photo_name.startswith("assets/raw/gen-")
+    if (is_reel or is_ai_photo) and not draft.get("ai_disclosure_required"):
         ai_score = 0
-        issues.append("Higgsfield realistic motion Reel missing ai_disclosure_required=true (Dec 2026 Meta mandate).")
+        issues.append("Realistic AI photo or Reel missing ai_disclosure_required=true (Dec 2026 Meta mandate).")
         revisions.append("Set ai_disclosure_required=true so Meta AI label is applied on publish.")
     scores["ai_compliance"] = ai_score
 

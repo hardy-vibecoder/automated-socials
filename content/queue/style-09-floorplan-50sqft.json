@@ -1,0 +1,70 @@
+{
+  "id": "style-09-floorplan-50sqft",
+  "status": "approved",
+  "pillar": "50 Sq. Ft. Challenge",
+  "aspect_ratio": "4:5",
+  "archetype": "floorplan_diagram",
+  "headline": "Exact layout for a 10 ft × 5 ft apartment balcony.",
+  "caption": "How to fit two lounge chairs, a folding teak coffee table, three railing herb boxes, two corner trees, and warm evening light into a standard 10 ft × 5 ft Indian apartment balcony.\n\nZero drills. Zero blocked sliding door clearance. Every module lifts out in one afternoon when you move.\n\nSave this blueprint and measure yours tonight.",
+  "alt_text": "Aanganस floorplan diagram showcasing portable Indian balcony design.",
+  "hashtags": [
+    "#Aangans",
+    "#50SqFtBalcony",
+    "#BalconyFloorplan",
+    "#SmallSpaceDesign",
+    "#IndianHomes"
+  ],
+  "recommended_audio": {
+    "track": "peace?",
+    "artist": "68+1",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Bengaluru, Karnataka",
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/style-09-floorplan-50sqft-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-11T19:30:00+05:30",
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "floorplan_diagram",
+    "theme": "ivory",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-pune-herb-corridor.jpg",
+      "focal_x": 50,
+      "focal_y": 52,
+      "zoom": 1.0,
+      "brightness": 100,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.16,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "EDITION 09 / BLUEPRINT",
+      "eyebrow": "STANDARD 2BHK FOOTPRINT",
+      "headline": "Exact layout for a *10 ft × 5 ft* apartment balcony.",
+      "subline": "",
+      "stat": "",
+      "coords": "",
+      "stamp_top": "",
+      "stamp_bottom": "",
+      "left_label": "",
+      "right_label": "",
+      "cta": "Save this floorplan.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T21:49:06.217634+00:00"
+}

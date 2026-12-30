@@ -1,0 +1,76 @@
+{
+  "id": "style-06-mosaic-moodboard",
+  "status": "approved",
+  "pillar": "Portable Design System",
+  "aspect_ratio": "4:5",
+  "archetype": "mosaic_triptych",
+  "headline": "Consistency is the quietest form of luxury.",
+  "caption": "Three moods of one modular palette: Hyderabad blue-hour glow, overhead natural swatches, and quiet Mumbai monsoon dusk.\n\nEverything matches effortlessly so pieces carry across apartments without clashing.\n\nSave this board for your home folder.",
+  "alt_text": "Aanganस mosaic triptych showcasing portable Indian balcony design.",
+  "hashtags": [
+    "#Aangans",
+    "#BalconyMoodboard",
+    "#HyderabadHomes",
+    "#IndianInteriors",
+    "#QuietLuxury"
+  ],
+  "recommended_audio": {
+    "track": "Twinkling Lights (Reimagined)",
+    "artist": "Auni",
+    "stage": "steady / calm"
+  },
+  "location_tag": "Hyderabad, Telangana",
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/style-06-mosaic-moodboard-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-08T19:30:00+05:30",
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "mosaic_triptych",
+    "theme": "sand",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-mumbai-monsoon-dusk.jpg",
+      "focal_x": 50,
+      "focal_y": 52,
+      "zoom": 1.0,
+      "brightness": 100,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.16,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "EDITION 06 / TRIPTYCH",
+      "eyebrow": "ONE PALETTE, THREE CITIES",
+      "headline": "Consistency is the quietest form of *luxury.*",
+      "subline": "Mumbai monsoon dusk, raw material samples, and Hyderabad twilight.",
+      "stat": "",
+      "coords": "",
+      "stamp_top": "",
+      "stamp_bottom": "",
+      "left_label": "",
+      "right_label": "",
+      "cta": "Save to your moodboard.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "secondary_photo": {
+      "src": "assets/raw/gen-material-swatch-flatlay.jpg"
+    },
+    "tertiary_photo": {
+      "src": "assets/raw/gen-hyderabad-minimal-night.jpg"
+    }
+  },
+  "created_at": "2026-12-30T21:48:54.174009+00:00"
+}
