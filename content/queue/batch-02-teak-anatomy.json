@@ -1,6 +1,6 @@
 {
   "id": "batch-02-teak-anatomy",
-  "status": "approved",
+  "status": "published",
   "pillar": "Portable Design System",
   "aspect_ratio": "4:5",
   "archetype": "material_plate",
@@ -40,7 +40,7 @@
       "src": "assets/raw/work-premium-wooden.jpg",
       "focal_x": 50,
       "focal_y": 50,
-      "zoom": 1.0,
+      "zoom": 1,
       "brightness": 100,
       "contrast": 106,
       "saturation": 95,
@@ -58,7 +58,7 @@
       "cta": "Save for moving day.",
       "folio": "@aangans.com_",
       "offset_y": 0,
-      "headline_scale": 1.0
+      "headline_scale": 1
     },
     "callout_pins": [
       {
@@ -95,5 +95,16 @@
       }
     ]
   },
-  "created_at": "2026-12-30T20:58:18.108881+00:00"
+  "created_at": "2026-12-30T20:58:18.108881+00:00",
+  "published_at": "2026-12-30T22:07:30.820Z",
+  "publish_results": {
+    "instagram": {
+      "id": "18083762051760515"
+    },
+    "facebook": {
+      "id": "122102166219601226",
+      "post_id": "1610196415506375_122102166243601226"
+    }
+  },
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/batch-02-teak-anatomy-4x5.jpg"
 }
