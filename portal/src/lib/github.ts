@@ -1,3 +1,11 @@
+export interface RecommendedAudio {
+  track: string;
+  artist?: string;
+  stage?: string;
+  mood?: string;
+  note?: string;
+}
+
 export interface QueueItem {
   id: string;
   path: string;
@@ -9,6 +17,8 @@ export interface QueueItem {
   headline?: string;
   caption?: string;
   hashtags?: string[];
+  recommended_audio?: RecommendedAudio | null;
+  location_tag?: string | null;
   source_citation?: string | null;
   ai_disclosure_required?: boolean;
   rendered_image?: string | null;
@@ -40,6 +50,44 @@ function ghHeaders(token: string): HeadersInit {
   return headers;
 }
 
+function mapItem(
+  entryPath: string,
+  entryName: string,
+  sha: string,
+  parsed: Record<string, unknown>
+): QueueItem {
+  const renderedPath = typeof parsed.rendered_image === "string" ? parsed.rendered_image : null;
+  const imageUrl = renderedPath
+    ? `/api/media?path=${encodeURIComponent(renderedPath)}`
+    : null;
+
+  return {
+    id: String(parsed.id || entryName.replace(/\.json$/, "")),
+    path: entryPath,
+    sha,
+    status: (parsed.status as QueueItem["status"]) || "draft",
+    pillar: typeof parsed.pillar === "string" ? parsed.pillar : undefined,
+    aspect_ratio: typeof parsed.aspect_ratio === "string" ? parsed.aspect_ratio : undefined,
+    archetype: typeof parsed.archetype === "string" ? parsed.archetype : undefined,
+    headline: typeof parsed.headline === "string" ? parsed.headline : undefined,
+    caption: typeof parsed.caption === "string" ? parsed.caption : undefined,
+    hashtags: Array.isArray(parsed.hashtags) ? (parsed.hashtags as string[]) : [],
+    recommended_audio:
+      parsed.recommended_audio && typeof parsed.recommended_audio === "object"
+        ? (parsed.recommended_audio as RecommendedAudio)
+        : null,
+    location_tag: typeof parsed.location_tag === "string" ? parsed.location_tag : null,
+    source_citation: typeof parsed.source_citation === "string" ? parsed.source_citation : null,
+    ai_disclosure_required: Boolean(parsed.ai_disclosure_required),
+    rendered_image: renderedPath,
+    image_url: imageUrl,
+    scheduled_for: typeof parsed.scheduled_for === "string" ? parsed.scheduled_for : null,
+    critic_score: typeof parsed.critic_score === "number" ? parsed.critic_score : undefined,
+    critic_verdict: typeof parsed.critic_verdict === "string" ? parsed.critic_verdict : undefined,
+    raw: parsed,
+  };
+}
+
 export async function listQueueItems(): Promise<{ items: QueueItem[]; canWrite: boolean; repo: string }> {
   const { repo, branch, token } = ghConfig();
   const res = await fetch(
@@ -55,7 +103,6 @@ export async function listQueueItems(): Promise<{ items: QueueItem[]; canWrite: 
     name: string;
     path: string;
     sha: string;
-    download_url: string | null;
     type: string;
   }>;
 
@@ -71,31 +118,7 @@ export async function listQueueItems(): Promise<{ items: QueueItem[]; canWrite: 
         const fileData = (await fileRes.json()) as { content: string; sha: string };
         const decoded = Buffer.from(fileData.content, "base64").toString("utf-8");
         const parsed = JSON.parse(decoded) as Record<string, unknown>;
-        const renderedPath = typeof parsed.rendered_image === "string" ? parsed.rendered_image : null;
-        const imageUrl = renderedPath
-          ? `/api/media?path=${encodeURIComponent(renderedPath)}`
-          : null;
-
-        return {
-          id: String(parsed.id || entry.name.replace(/\.json$/, "")),
-          path: entry.path,
-          sha: fileData.sha,
-          status: (parsed.status as QueueItem["status"]) || "draft",
-          pillar: typeof parsed.pillar === "string" ? parsed.pillar : undefined,
-          aspect_ratio: typeof parsed.aspect_ratio === "string" ? parsed.aspect_ratio : undefined,
-          archetype: typeof parsed.archetype === "string" ? parsed.archetype : undefined,
-          headline: typeof parsed.headline === "string" ? parsed.headline : undefined,
-          caption: typeof parsed.caption === "string" ? parsed.caption : undefined,
-          hashtags: Array.isArray(parsed.hashtags) ? (parsed.hashtags as string[]) : [],
-          source_citation: typeof parsed.source_citation === "string" ? parsed.source_citation : null,
-          ai_disclosure_required: Boolean(parsed.ai_disclosure_required),
-          rendered_image: renderedPath,
-          image_url: imageUrl,
-          scheduled_for: typeof parsed.scheduled_for === "string" ? parsed.scheduled_for : null,
-          critic_score: typeof parsed.critic_score === "number" ? parsed.critic_score : undefined,
-          critic_verdict: typeof parsed.critic_verdict === "string" ? parsed.critic_verdict : undefined,
-          raw: parsed,
-        };
+        return mapItem(entry.path, entry.name, fileData.sha, parsed);
       } catch {
         return null;
       }
@@ -158,28 +181,5 @@ export async function updateQueueItemStatus(
   }
 
   const putData = (await putRes.json()) as { content: { sha: string } };
-  const renderedPath = typeof parsed.rendered_image === "string" ? parsed.rendered_image : null;
-
-  return {
-    id,
-    path: filePath,
-    sha: putData.content.sha,
-    status,
-    pillar: typeof parsed.pillar === "string" ? parsed.pillar : undefined,
-    aspect_ratio: typeof parsed.aspect_ratio === "string" ? parsed.aspect_ratio : undefined,
-    archetype: typeof parsed.archetype === "string" ? parsed.archetype : undefined,
-    headline: typeof parsed.headline === "string" ? parsed.headline : undefined,
-    caption: typeof parsed.caption === "string" ? parsed.caption : undefined,
-    hashtags: Array.isArray(parsed.hashtags) ? (parsed.hashtags as string[]) : [],
-    source_citation: typeof parsed.source_citation === "string" ? parsed.source_citation : null,
-    ai_disclosure_required: Boolean(parsed.ai_disclosure_required),
-    rendered_image: renderedPath,
-    image_url: renderedPath
-      ? `/api/media?path=${encodeURIComponent(renderedPath)}`
-      : null,
-    scheduled_for: typeof parsed.scheduled_for === "string" ? parsed.scheduled_for : null,
-    critic_score: typeof parsed.critic_score === "number" ? parsed.critic_score : undefined,
-    critic_verdict: typeof parsed.critic_verdict === "string" ? parsed.critic_verdict : undefined,
-    raw: parsed,
-  };
+  return mapItem(filePath, `${id}.json`, putData.content.sha, parsed);
 }

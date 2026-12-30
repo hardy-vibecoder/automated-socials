@@ -55,6 +55,21 @@ export function QueueDashboard({
     }
   }
 
+  async function copyCaption(item: QueueItem) {
+    const text = [
+      item.caption || "",
+      item.hashtags && item.hashtags.length > 0 ? `\n${item.hashtags.join(" ")}` : "",
+    ]
+      .join("\n")
+      .trim();
+    try {
+      await navigator.clipboard.writeText(text);
+      setMessage(`Copied caption and hashtags for ${item.id}.`);
+    } catch {
+      setMessage("Could not copy automatically. Long-press caption text to copy.");
+    }
+  }
+
   async function handleLogout() {
     await fetch("/api/auth/logout", { method: "POST" });
     router.push("/login");
@@ -68,10 +83,8 @@ export function QueueDashboard({
           <strong>Aangan Studio</strong>
           <span>Approval Portal</span>
         </div>
-        <div style={{ display: "flex", gap: 10, alignItems: "center" }}>
-          <span style={{ fontSize: 11, letterSpacing: "0.14em", opacity: 0.78 }}>
-            {repo}
-          </span>
+        <div className="topbar-right">
+          <span className="repo-label">{repo}</span>
           <button
             type="button"
             className="btn btn-ghost-light"
@@ -157,23 +170,41 @@ export function QueueDashboard({
                 <p
                   style={{
                     fontSize: 11,
-                    letterSpacing: "0.16em",
+                    letterSpacing: "0.14em",
                     textTransform: "uppercase",
                     color: "var(--terracotta)",
                   }}
                 >
                   {item.pillar || "Editorial"} / {item.aspect_ratio || "4:5"}
+                  {item.location_tag ? ` / ${item.location_tag}` : ""}
                 </p>
 
                 <h2 className="card-title">{item.headline || item.id}</h2>
 
                 {item.caption ? <p className="caption">{item.caption}</p> : null}
 
+                {item.hashtags && item.hashtags.length > 0 ? (
+                  <p className="tag-line">{item.hashtags.join(" ")}</p>
+                ) : null}
+
+                {item.recommended_audio ? (
+                  <div className="info-box">
+                    <strong>Recommended Audio ({item.recommended_audio.stage || "rising"})</strong>
+                    {item.recommended_audio.track}
+                    {item.recommended_audio.artist ? ` — ${item.recommended_audio.artist}` : ""}
+                    {item.recommended_audio.note ? (
+                      <div style={{ color: "var(--muted)", marginTop: 4 }}>
+                        {item.recommended_audio.note}
+                      </div>
+                    ) : null}
+                  </div>
+                ) : null}
+
                 {item.source_citation ? (
                   <p
                     style={{
                       fontSize: 11,
-                      letterSpacing: "0.08em",
+                      letterSpacing: "0.06em",
                       color: "var(--muted)",
                     }}
                   >
@@ -197,6 +228,13 @@ export function QueueDashboard({
                     onClick={() => setStatus(item.id, "rejected")}
                   >
                     {item.status === "rejected" ? "Disapproved" : "Disapprove"}
+                  </button>
+                  <button
+                    type="button"
+                    className="btn"
+                    onClick={() => copyCaption(item)}
+                  >
+                    Copy Text
                   </button>
                   {item.status !== "draft" ? (
                     <button

@@ -1,0 +1,91 @@
+{
+  "updated_at": "2026-12-30",
+  "source": "Tengi Home Decor / Interior Design Trending Audio (Dec 24, 2026) & Instagram 2026 5-hashtag limit",
+  "hashtag_rule": "Instagram enforces a 5-hashtag cap per post for clean topic signals. Use 1 brand tag + 2 India/city tags + 2 high-intent home/balcony discovery tags.",
+  "india_hashtag_sets": {
+    "urban_dispatch": [
+      "#AanganStudio",
+      "#IndianInteriors",
+      "#MumbaiApartments",
+      "#BalconyDesignIndia",
+      "#RentalFriendlyIndia"
+    ],
+    "portable_plate": [
+      "#AanganStudio",
+      "#IndianHomeDecor",
+      "#BalconyDecoration",
+      "#PortableInteriors",
+      "#ModernIndianHomes"
+    ],
+    "50sqft_challenge": [
+      "#AanganStudio",
+      "#SmallBalconyIndia",
+      "#BengaluruHomes",
+      "#BalconyMakeover",
+      "#IndianApartments"
+    ],
+    "twilight_reel": [
+      "#AanganStudio",
+      "#LuxuryInteriorsIndia",
+      "#BalconyDesign",
+      "#InteriorDesignReels",
+      "#ArchitecturalDigestIndia"
+    ],
+    "sunday_story": [
+      "#AanganStudio",
+      "#IndianInteriors",
+      "#BalconyCoffeeCorner",
+      "#HomeDecorIndia",
+      "#SlowLivingIndia"
+    ]
+  },
+  "trending_audio_dec_2026": [
+    {
+      "track": "Winter Mornings - December",
+      "artist": "Pritam, Mohit Chauhan",
+      "stage": "breaking / rising",
+      "mood": "calm, cozy Indian winter morning",
+      "best_for": ["Weekend Coffee Ritual", "Ask Aangan Story Series", "50 Sq. Ft. Challenge"],
+      "note": "Check Instagram in-app audio page for the upward trending arrow before publishing."
+    },
+    {
+      "track": "Ethereal",
+      "artist": "Txmy, Ariel",
+      "stage": "breaking / rising (first seen Dec 16, 2026)",
+      "mood": "dreamy ambient slow pan",
+      "best_for": ["Portable Design System", "Evening Light Reel"],
+      "note": "Strong fit for slow architectural panning shots and calm balcony reveals."
+    },
+    {
+      "track": "peace?",
+      "artist": "68+1",
+      "stage": "breaking / rising (first seen Dec 17, 2026)",
+      "mood": "quiet morning atmosphere",
+      "best_for": ["Urban Dispatch", "Ask Aangan Story Series"],
+      "note": "Use at low volume (10-20%) on photo carousels and coffee-light Stories."
+    },
+    {
+      "track": "lost in the fire (instrumental)",
+      "artist": "no/vox, Piano Covers Tazzy",
+      "stage": "steady / moody",
+      "mood": "dramatic blue-hour piano",
+      "best_for": ["Evening Light Reel", "Before & After Editorial"],
+      "note": "Pair with Higgsfield dusk lantern visuals; keep AI disclosure label turned ON."
+    },
+    {
+      "track": "Twinkling Lights (Reimagined)",
+      "artist": "Auni",
+      "stage": "steady / calm",
+      "mood": "peaceful evening showcase",
+      "best_for": ["Evening Light Reel", "Portable Design System"],
+      "note": "Clean instrumental alternative when warm ambient sound feels too quiet."
+    }
+  ],
+  "city_location_tags": [
+    "Mumbai, Maharashtra",
+    "Bengaluru, Karnataka",
+    "Gurugram, Haryana",
+    "Pune, Maharashtra",
+    "Hyderabad, Telangana"
+  ]
+}
