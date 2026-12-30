@@ -1,0 +1,70 @@
+{
+  "id": "batch-07-lease-one-two",
+  "status": "approved",
+  "pillar": "Before & After Editorial",
+  "aspect_ratio": "4:5",
+  "archetype": "before_after",
+  "headline": "Why stop at one lease when your balcony travels?",
+  "caption": "Why stop at one lease when your balcony travels?\n\nAangan modules reconfigure from a narrow 50 sq. ft. city corridor to a wide corner lounge without starting from zero.\n\nSave this if you plan to move in 2027.",
+  "alt_text": "Aangan Studio Before & After Editorial editorial visual.",
+  "hashtags": [
+    "#AanganStudio",
+    "#LeaseProofDesign",
+    "#BalconyTransformation",
+    "#PortableInteriors",
+    "#IndianApartments"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Mumbai, Maharashtra",
+  "source_citation": null,
+  "ai_disclosure_required": false,
+  "rendered_image": "assets/rendered/batch-07-lease-one-two-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-01T19:30:00+05:30",
+  "critic_score": 96,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "before_after",
+    "theme": "ivory",
+    "show_frame": true,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/work-compact-apartment.jpg",
+      "focal_x": 50,
+      "focal_y": 54,
+      "zoom": 1.0,
+      "brightness": 100,
+      "contrast": 106,
+      "saturation": 94,
+      "warmth": 4,
+      "vignette": 0.14,
+      "grain": 0.035,
+      "scrim_opacity": 0.5
+    },
+    "secondary_photo": {
+      "src": "assets/raw/hero-balcony.jpg"
+    },
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "ISSUE 11 / PORTABILITY",
+      "eyebrow": "SAME KIT, TWO ADDRESSES",
+      "headline": "Why stop at *one lease* when your balcony travels?",
+      "subline": "Compact corridor today. Wide corner sanctuary tomorrow. Zero wasted renovation spend.",
+      "left_label": "LEASE ONE / 50 SQ. FT.",
+      "right_label": "LEASE TWO / MOVED INTACT",
+      "cta": "Save for your next move.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T20:58:54.100204+00:00"
+}

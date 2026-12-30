@@ -1,0 +1,68 @@
+{
+  "id": "batch-06-rental-surge-16",
+  "status": "approved",
+  "pillar": "Urban Dispatch",
+  "aspect_ratio": "4:5",
+  "archetype": "data_dispatch",
+  "headline": "Renters are staying longer — and expecting calmer homes.",
+  "caption": "Rental demand grew 16% QoQ while new supply rose just 4.5% (Magicbricks AMJ 2026). Urban Indians are staying longer in rented apartments — and upgrading how they live inside them.\n\nIf a flat is a multi-year chapter, your balcony deserves furniture designed to move with you.\n\nSave this dispatch for your next lease renewal.",
+  "alt_text": "Aangan Studio Urban Dispatch editorial visual.",
+  "hashtags": [
+    "#AanganStudio",
+    "#RentalFriendlyIndia",
+    "#DelhiNCRHomes",
+    "#BalconyDesignIndia",
+    "#IndianInteriors"
+  ],
+  "recommended_audio": {
+    "track": "peace?",
+    "artist": "68+1",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Gurugram, Haryana",
+  "source_citation": "Magicbricks Rental Index, AMJ 2026",
+  "ai_disclosure_required": false,
+  "rendered_image": "assets/rendered/batch-06-rental-surge-16-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2026-12-31T19:30:00+05:30",
+  "critic_score": 96,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "data_dispatch",
+    "theme": "forest",
+    "show_frame": true,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/work-cozy-lounge.jpg",
+      "focal_x": 50,
+      "focal_y": 50,
+      "zoom": 1.0,
+      "brightness": 98,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.2,
+      "grain": 0.035,
+      "scrim_opacity": 0.5
+    },
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "ISSUE 10 / URBAN DISPATCH",
+      "eyebrow": "MAGICBRICKS RENTAL INDEX",
+      "stat": "16%",
+      "stat_label": "Quarterly rental demand growth vs. just 4.5% supply growth.",
+      "headline": "Renters are staying *longer* — and expecting calmer homes.",
+      "subline": "Modular teak, linen, and warm lighting turn any lease into a retreat you keep.",
+      "source": "Magicbricks Rental Index, AMJ 2026",
+      "cta": "Send to someone renewing a lease.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T20:58:49.102311+00:00"
+}

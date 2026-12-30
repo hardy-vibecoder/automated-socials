@@ -1,0 +1,99 @@
+{
+  "id": "batch-02-teak-anatomy",
+  "status": "approved",
+  "pillar": "Portable Design System",
+  "aspect_ratio": "4:5",
+  "archetype": "material_plate",
+  "headline": "Crafted in warm teak, engineered to move with you.",
+  "caption": "Built for zero-drill living: interlocking teak, calm neutral textiles, and greenery framed so everything lifts cleanly on moving day.\n\nNo contractor dust. No lost security deposit.\n\nSave this plate for your next balcony reset.",
+  "alt_text": "Aangan Studio Portable Design System editorial visual.",
+  "hashtags": [
+    "#AanganStudio",
+    "#PortableInteriors",
+    "#BengaluruHomes",
+    "#BalconyMakeover",
+    "#ModernIndianHomes"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Bengaluru, Karnataka",
+  "source_citation": null,
+  "ai_disclosure_required": false,
+  "rendered_image": "assets/rendered/batch-02-teak-anatomy-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 96,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "material_plate",
+    "theme": "sand",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/work-premium-wooden.jpg",
+      "focal_x": 50,
+      "focal_y": 50,
+      "zoom": 1.0,
+      "brightness": 100,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 5,
+      "vignette": 0.16,
+      "grain": 0.04,
+      "scrim_opacity": 0.5
+    },
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "ISSUE 08 / MATERIAL PLATE",
+      "eyebrow": "ZERO-DRILL ARCHITECTURE",
+      "headline": "Crafted in *warm teak*, engineered to move with you.",
+      "subline": "Every module clicks flat over builder tile and packs cleanly to your next address.",
+      "cta": "Save for moving day.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "callout_pins": [
+      {
+        "num": "01",
+        "x": 38,
+        "y": 76,
+        "side": "right",
+        "label": "Interlocking Teak",
+        "note": "Zero adhesive, lifts flat"
+      },
+      {
+        "num": "02",
+        "x": 68,
+        "y": 58,
+        "side": "left",
+        "label": "Planter Framing",
+        "note": "Lightweight drainage trays"
+      },
+      {
+        "num": "03",
+        "x": 30,
+        "y": 42,
+        "side": "right",
+        "label": "Muted Botanicals",
+        "note": "Curated for city shade"
+      },
+      {
+        "num": "04",
+        "x": 65,
+        "y": 30,
+        "side": "left",
+        "label": "Warm Finish",
+        "note": "Monsoon-ready oil coat"
+      }
+    ]
+  },
+  "created_at": "2026-12-30T20:58:18.108881+00:00"
+}

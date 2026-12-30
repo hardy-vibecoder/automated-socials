@@ -1,0 +1,68 @@
+{
+  "id": "batch-01-anarock-flat-sizes",
+  "status": "approved",
+  "pillar": "Urban Dispatch",
+  "aspect_ratio": "4:5",
+  "archetype": "data_dispatch",
+  "headline": "Every square foot outside the glass door now matters more.",
+  "caption": "Average flat sizes across India's top 7 cities jumped 17% in two years — yet Mumbai still averages 904 sq. ft. (ANAROCK, Feb 2026).\n\nWhen indoor square footage is precious, a styled 50 sq. ft. balcony becomes your highest-value extra room.\n\nSend this to someone hunting for a flat in Mumbai.",
+  "alt_text": "Aangan Studio Urban Dispatch editorial visual.",
+  "hashtags": [
+    "#AanganStudio",
+    "#MumbaiApartments",
+    "#BalconyDesignIndia",
+    "#IndianInteriors",
+    "#UrbanLivingIndia"
+  ],
+  "recommended_audio": {
+    "track": "peace?",
+    "artist": "68+1",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Mumbai, Maharashtra",
+  "source_citation": "ANAROCK Group / Fortune India, Feb 2026",
+  "ai_disclosure_required": false,
+  "rendered_image": "assets/rendered/batch-01-anarock-flat-sizes-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 96,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "data_dispatch",
+    "theme": "ivory",
+    "show_frame": true,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/work-modern-minimal.jpg",
+      "focal_x": 50,
+      "focal_y": 50,
+      "zoom": 1.0,
+      "brightness": 100,
+      "contrast": 106,
+      "saturation": 94,
+      "warmth": 4,
+      "vignette": 0.16,
+      "grain": 0.04,
+      "scrim_opacity": 0.55
+    },
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "ISSUE 07 / URBAN DISPATCH",
+      "eyebrow": "ANAROCK RESIDENTIAL DATA",
+      "stat": "+17%",
+      "stat_label": "Jump in top-7 city flat sizes (2023-2025). MMR still averages 904 sq. ft.",
+      "headline": "Every *square foot* outside the glass door now matters more.",
+      "subline": "A portable 50 sq. ft. balcony system turns unused concrete into a morning lounge without permanent work.",
+      "source": "ANAROCK Group / Fortune India, Feb 2026",
+      "cta": "Save for your next apartment tour.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T20:58:08.828320+00:00"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "batch-03-morning-coffee",
+  "status": "approved",
+  "pillar": "Weekend Coffee Ritual",
+  "aspect_ratio": "4:5",
+  "archetype": "cover",
+  "headline": "Somewhere between filter coffee and the morning rush.",
+  "caption": "Ten quiet minutes before the city wakes up.\n\nCane, travertine, and dappled leaf shadow — designed around a standard 50 sq. ft. Indian apartment balcony.\n\nSave this frame for your Sunday coffee corner.",
+  "alt_text": "Aangan Studio Weekend Coffee Ritual editorial visual.",
+  "hashtags": [
+    "#AanganStudio",
+    "#BalconyCoffeeCorner",
+    "#SlowLivingIndia",
+    "#IndianHomeDecor",
+    "#QuietLuxury"
+  ],
+  "recommended_audio": {
+    "track": "Winter Mornings - December",
+    "artist": "Pritam, Mohit Chauhan",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Pune, Maharashtra",
+  "source_citation": null,
+  "ai_disclosure_required": false,
+  "rendered_image": "assets/rendered/batch-03-morning-coffee-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 96,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "cover",
+    "theme": "photo_bleed",
+    "show_frame": true,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/approach-coffee.jpg",
+      "focal_x": 50,
+      "focal_y": 50,
+      "zoom": 1.02,
+      "brightness": 98,
+      "contrast": 106,
+      "saturation": 94,
+      "warmth": 6,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.62
+    },
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "ISSUE 09 / MORNING RITUAL",
+      "eyebrow": "THE 50 SQ. FT. RETREAT",
+      "headline": "Somewhere between *filter coffee* and the morning rush.",
+      "subline": "A single cane chair, warm stone underfoot, and quiet you do not have to leave home for.",
+      "cta": "Save for Sunday morning.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T20:58:26.342295+00:00"
+}

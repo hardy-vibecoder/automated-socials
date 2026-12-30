@@ -1,0 +1,68 @@
+{
+  "id": "batch-04-story-portable-01",
+  "status": "approved",
+  "pillar": "Portable Design System",
+  "aspect_ratio": "9:16",
+  "archetype": "story_poll",
+  "headline": "If you start with one module today, which is it?",
+  "caption": "Zero-drill balcony upgrades you can carry to your next flat.",
+  "alt_text": "Aangan Studio Portable Design System editorial visual.",
+  "hashtags": [
+    "#AanganStudio",
+    "#PortableInteriors",
+    "#BalconyMakeover",
+    "#IndianInteriors",
+    "#MumbaiHomes"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Mumbai, Maharashtra",
+  "source_citation": null,
+  "ai_disclosure_required": false,
+  "rendered_image": "assets/rendered/batch-04-story-portable-01-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 96,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_poll",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/hero-balcony.jpg",
+      "focal_x": 62,
+      "focal_y": 55,
+      "zoom": 1.04,
+      "brightness": 96,
+      "contrast": 108,
+      "saturation": 95,
+      "warmth": 5,
+      "vignette": 0.32,
+      "grain": 0.035,
+      "scrim_opacity": 0.64
+    },
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "HIGHLIGHT / PORTABLE",
+      "eyebrow": "FIRST UPGRADE",
+      "headline": "If you start with *one module* today, which is it?",
+      "subline": "Both install without drilling and pack cleanly on moving day.",
+      "poll_a": "Interlocking Teak Deck",
+      "poll_b": "Linen Lounge Seating",
+      "cta": "Reply KIT for the breakdown.",
+      "folio": "@aangans.com_",
+      "offset_y": -140,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T20:58:36.000430+00:00",
+  "format": "story",
+  "highlight_group": "Portable"
+}
