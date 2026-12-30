@@ -508,7 +508,7 @@ def build_design_html(spec: Dict[str, Any]) -> str:
       opacity: {grain:.3f};
       mix-blend-mode: overlay;
       pointer-events: none;
-      z-index: 40;
+      z-index: 5;
     }}
     .shell {{
       position: relative;
@@ -914,7 +914,7 @@ def render_design_spec(spec: Dict[str, Any], out_path: Path) -> Path:
                 if Path("/usr/bin/google-chrome").exists()
                 else None
             )
-            page = browser.new_page(viewport={"width": width, "height": height}, device_scale_factor=1)
+            page = browser.new_page(viewport={"width": width, "height": height}, device_scale_factor=2)
             page.goto(temp_html.as_uri(), wait_until="networkidle")
             page.evaluate("() => document.fonts.ready")
             page.wait_for_timeout(350)
