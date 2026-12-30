@@ -1,6 +1,6 @@
 {
   "id": "batch-01-anarock-flat-sizes",
-  "status": "approved",
+  "status": "published",
   "pillar": "Urban Dispatch",
   "aspect_ratio": "4:5",
   "archetype": "data_dispatch",
@@ -40,7 +40,7 @@
       "src": "assets/raw/work-modern-minimal.jpg",
       "focal_x": 50,
       "focal_y": 50,
-      "zoom": 1.0,
+      "zoom": 1,
       "brightness": 100,
       "contrast": 106,
       "saturation": 94,
@@ -61,8 +61,19 @@
       "cta": "Save for your next apartment tour.",
       "folio": "@aangans.com_",
       "offset_y": 0,
-      "headline_scale": 1.0
+      "headline_scale": 1
     }
   },
-  "created_at": "2026-12-30T20:58:08.828320+00:00"
+  "created_at": "2026-12-30T20:58:08.828320+00:00",
+  "published_at": "2026-12-30T22:07:14.297Z",
+  "publish_results": {
+    "instagram": {
+      "id": "17878156401642611"
+    },
+    "facebook": {
+      "id": "122102165985601226",
+      "post_id": "1610196415506375_122102166021601226"
+    }
+  },
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/batch-01-anarock-flat-sizes-4x5.jpg"
 }
