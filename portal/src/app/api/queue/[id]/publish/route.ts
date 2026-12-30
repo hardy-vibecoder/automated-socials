@@ -120,10 +120,27 @@ export async function POST(
         throw new Error(createJson.error?.message || `HTTP ${createRes.status}`);
       }
 
+      // Wait for Instagram to finish fetching & processing the image container
+      const creationId = createJson.id;
+      for (let attempt = 0; attempt < 10; attempt++) {
+        await new Promise((r) => setTimeout(r, 2500));
+        const statusRes = await fetch(
+          `${GRAPH_BASE}/${creationId}?fields=status_code,status&access_token=${encodeURIComponent(metaToken)}`,
+          { cache: "no-store" }
+        );
+        if (statusRes.ok) {
+          const statusJson = (await statusRes.json()) as { status_code?: string; status?: string };
+          if (statusJson.status_code === "FINISHED") break;
+          if (statusJson.status_code === "ERROR") {
+            throw new Error(statusJson.status || "Instagram media processing failed.");
+          }
+        }
+      }
+
       const pubRes = await fetch(`${GRAPH_BASE}/${igId}/media_publish`, {
         method: "POST",
         body: new URLSearchParams({
-          creation_id: createJson.id,
+          creation_id: creationId,
           access_token: metaToken,
         }),
       });
