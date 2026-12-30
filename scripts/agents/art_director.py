@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Aangan Studio — Art Director & Copywriter Agent.
+Aanganस — Art Director & Copywriter Agent.
 
 Turns a Research Brief into:
 - Editorial caption, alt text, hashtags, CTA
@@ -22,7 +22,7 @@ TEMPLATES_BY_PILLAR: Dict[str, Dict[str, Any]] = {
         "theme": "ivory",
         "cta": "Send to a flatmate before your next lease.",
         "hashtags": [
-            "#AanganStudio",
+            "#Aangans",
             "#BalconyDesignIndia",
             "#RentalLivingIndia",
             "#Tier1Apartments",
@@ -36,7 +36,7 @@ TEMPLATES_BY_PILLAR: Dict[str, Dict[str, Any]] = {
         "subline": "Four modular layers installed in one afternoon — zero permanent drilling, zero lost security deposit.",
         "cta": "Save for your next move.",
         "hashtags": [
-            "#AanganStudio",
+            "#Aangans",
             "#PortableInteriors",
             "#BalconyMakeover",
             "#ModularLiving",
@@ -57,7 +57,7 @@ TEMPLATES_BY_PILLAR: Dict[str, Dict[str, Any]] = {
         "subline": "Measure your balcony tonight. Fold-away cane seating, herb pots off the floor, and a jute runner turn four feet wide into a morning room.",
         "cta": "DM your before photo for our edit.",
         "hashtags": [
-            "#AanganStudio",
+            "#Aangans",
             "#50SqFtBalcony",
             "#SmallBalconyIndia",
             "#CompactLuxury",
@@ -73,7 +73,7 @@ TEMPLATES_BY_PILLAR: Dict[str, Dict[str, Any]] = {
         "left_label": "CONFIG A / NARROW CORRIDOR",
         "right_label": "CONFIG B / CORNER LOUNGE",
         "hashtags": [
-            "#AanganStudio",
+            "#Aangans",
             "#LeaseProofDesign",
             "#BalconyTransformation",
             "#UrbanIndiaHomes",
@@ -88,7 +88,7 @@ TEMPLATES_BY_PILLAR: Dict[str, Dict[str, Any]] = {
         "subline": "Fluted teak, brass lanterns, and a breeze you do not have to leave home for. Modular lighting designed for Indian evenings.",
         "cta": "Watch with sound on.",
         "hashtags": [
-            "#AanganStudio",
+            "#Aangans",
             "#EveningBalcony",
             "#MumbaiApartments",
             "#ArchitecturalCalm",
@@ -102,7 +102,7 @@ TEMPLATES_BY_PILLAR: Dict[str, Dict[str, Any]] = {
         "subline": "Cane, travertine, and dappled leaf shadow — fifty square feet reserved strictly for quiet.",
         "cta": "Save for Sunday morning.",
         "hashtags": [
-            "#AanganStudio",
+            "#Aangans",
             "#BalconyCoffeeCorner",
             "#SlowLivingIndia",
             "#QuietLuxury",
@@ -118,7 +118,7 @@ TEMPLATES_BY_PILLAR: Dict[str, Dict[str, Any]] = {
         "poll_b": "Terracotta + Cane",
         "cta": "Reply BALCONY for the layout sheet.",
         "hashtags": [
-            "#AanganStudio",
+            "#Aangans",
             "#BalconyClinic",
             "#InteriorMaterials",
             "#IndianHomes",
@@ -136,7 +136,7 @@ def _call_gemini_copy(brief: Dict[str, Any], revision_notes: Optional[List[str]]
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     notes_block = "\n".join(f"- {n}" for n in (revision_notes or []))
     prompt = f"""
-You are the Art Director & Senior Copywriter for Aangan Studio (@aanganstudio), an editorial Traveller-magazine style balcony decor brand for Tier 1 Indian apartments.
+You are the Art Director & Senior Copywriter for Aanganस (@aangans.com_), an editorial Traveller-magazine style balcony decor brand for Tier 1 Indian apartments.
 Positioning: Modular, zero-drill, portable balcony makeovers around 50 sq. ft. that move from lease to lease.
 Rules: ZERO emojis. Calm Conde Nast Traveller / Architectural Digest India tone. No sales hype, no exclamation spam.
 
@@ -205,9 +205,9 @@ def create_draft(
         )
 
     cta = tpl.get("cta", "Save this dispatch.")
-    hashtags = tpl.get("hashtags", ["#AanganStudio", "#BalconyLivingIndia", "#PortableInteriors"])
+    hashtags = tpl.get("hashtags", ["#Aangans", "#BalconyLivingIndia", "#PortableInteriors"])
     alt_text = (
-        f"Aangan Studio editorial {archetype.replace('_', ' ')} showing "
+        f"Aanganस editorial {archetype.replace('_', ' ')} showing "
         f"{', '.join(photo_meta.get('subjects', ['styled Indian apartment balcony'])[:3])}."
     )
 
@@ -260,7 +260,7 @@ def create_draft(
         "photo": photo_spec,
         "secondary_photo": secondary_photo,
         "text": {
-            "brand_name": "AANGAN STUDIO",
+            "brand_name": "Aanganस",
             "kicker": tpl.get("kicker", f"DISPATCH / {pillar.upper()}"),
             "eyebrow": tpl.get("eyebrow", "PORTABLE BALCONY ARCHITECTURE"),
             "headline": headline,
@@ -270,7 +270,7 @@ def create_draft(
             "source": source,
             "badge": tpl.get("badge", ""),
             "cta": cta,
-            "folio": "@aanganstudio",
+            "folio": "@aangans.com_",
             "poll_a": tpl.get("poll_a", "Teak Slats + Linen"),
             "poll_b": tpl.get("poll_b", "Terracotta + Cane"),
             "left_label": tpl.get("left_label", "CONFIG A / NARROW"),

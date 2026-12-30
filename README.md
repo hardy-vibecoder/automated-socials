@@ -1,6 +1,6 @@
-# Aangan Studio — Automated Socials & Editorial Engine
+# Aanganस — Automated Socials & Editorial Engine
 
-Lightweight, low-cost automated Instagram and Facebook content engine for **Aangan Studio** (`https://aangan-seven.vercel.app/`), featuring a multi-agent research/critic loop, a Canva-like layered photo & typography studio, 2026 IG/FB algorithm compliance, and strict human-in-the-loop approval — with zero emojis in UI chrome or default copy.
+Lightweight, low-cost automated Instagram and Facebook content engine for **Aanganस** (`https://aangan-seven.vercel.app/`), featuring a multi-agent research/critic loop, a Canva-like layered photo & typography studio, 2026 IG/FB algorithm compliance, and strict human-in-the-loop approval — with zero emojis in UI chrome or default copy.
 
 ## Repository Structure
 
@@ -14,7 +14,7 @@ strategy/consistency_bible.md      # 3-column grid rhythm, film grading, word bu
 analytics/playbook.md              # Editorial rules updated weekly by insights.py
 analytics/insights.csv             # Post performance log (reach, likes, saves, shares, comments)
 content/queue/*.json               # Critic-reviewed drafts (status: draft | approved | published)
-assets/raw/                        # 10 real Aangan Studio balcony photographs + manifest.json
+assets/raw/                        # 10 real Aanganस balcony photographs + manifest.json
 assets/rendered/                   # Rendered 4:5 (1080x1350) and 9:16 (1080x1920) PNGs
 studio/renderer.py                 # Deterministic layered Chromium compositor (7 archetypes)
 studio/index.html                  # Interactive Canva-like browser editor (pan, zoom, grade, pins)

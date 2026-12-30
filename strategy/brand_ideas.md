@@ -1,6 +1,6 @@
-# Aangan Studio — Signature Brand Ideas & Editorial Series
+# Aanganस — Signature Brand Ideas & Editorial Series
 
-To feel like a collectible **Traveller & Architecture Magazine** rather than a furniture catalog, Aangan Studio rotates recurring editorial franchises tailored to Tier 1 Indian urban residents (Mumbai, Bengaluru, Delhi NCR, Pune, Hyderabad).
+To feel like a collectible **Traveller & Architecture Magazine** rather than a furniture catalog, Aanganस rotates recurring editorial franchises tailored to Tier 1 Indian urban residents (Mumbai, Bengaluru, Delhi NCR, Pune, Hyderabad).
 
 ## Core Narrative Engine
 **Urban Insight -> Emotional Escape -> Portable Proof**

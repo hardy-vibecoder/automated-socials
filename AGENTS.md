@@ -1,9 +1,9 @@
-# Aangan Studio — Daily Agent Playbook (`"work"` / `"today"` / `"work for today"`)
+# Aanganस — Daily Agent Playbook (`"work"` / `"today"` / `"work for today"`)
 
 Whenever the user sends **`"work"`**, **`"today"`**, or **`"work for today"`**, execute this complete editorial loop end-to-end without unnecessary follow-up questions:
 
 ## Brand Snapshot
-- **Brand**: Aangan Studio (`@aangans.com_`) · Website: `https://aangan-seven.vercel.app/`
+- **Brand**: Aanganस (`@aangans.com_`) · Website: `https://aangan-seven.vercel.app/`
 - **Aesthetic**: *Condé Nast Traveller* × *Architectural Digest India*. Forest `#183D32`, Ivory `#F7F5EF`, Terracotta `#8E5A42`, Sage `#A5B39B`. Fonts: `Cormorant Garamond` + `DM Sans`. **Zero emojis** in UI chrome, overlays, or default copy.
 - **Core Angle**: Modular, zero-drill, portable balcony decor around 50 sq. ft. for Tier 1 Indian apartments (Mumbai, Bengaluru, Delhi NCR, Pune, Hyderabad).
 - **Portal**: `https://aangan-approval-portal.vercel.app` (password-protected editorial desk + Highlights view + public JPEG proxy).

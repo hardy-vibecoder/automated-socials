@@ -185,7 +185,7 @@ export function QueueDashboard({
     <>
       <header className="topbar">
         <div className="brand-mark">
-          <strong>Aangan Studio</strong>
+          <strong>Aanganस</strong>
           <span>Editorial Desk</span>
         </div>
         <div className="topbar-right">

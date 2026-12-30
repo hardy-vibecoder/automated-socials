@@ -1,4 +1,4 @@
-# Aangan Studio — Visual & Editorial Consistency Bible
+# Aanganस — Visual & Editorial Consistency Bible
 
 Every post, carousel, story, and reel cover passes through this consistency contract before entering the human approval queue.
 

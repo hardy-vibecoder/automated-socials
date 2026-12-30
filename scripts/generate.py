@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate editorial Instagram and Facebook draft posts for Aangan Studio.
+Generate editorial Instagram and Facebook draft posts for Aanganस.
 
 Features:
 - Reads brand tokens from config/brand.json and learnings from analytics/playbook.md
@@ -112,7 +112,7 @@ def build_editorial_html(
     rule = "rgba(247, 245, 239, 0.24)" if is_forest else colors["stone"]
     accent = colors["sage"] if is_forest else colors["terracotta"]
 
-    kicker = html.escape(post.get("kicker", "AANGAN STUDIO / DISPATCH"))
+    kicker = html.escape(post.get("kicker", "Aanganस / DISPATCH"))
     headline = html.escape(post.get("headline", ""))
     subline = html.escape(post.get("subline", ""))
     cta = html.escape(post.get("cta", ""))
@@ -291,7 +291,7 @@ def render_post_image(brand: Dict[str, Any], post: Dict[str, Any]) -> Path:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Generate Aangan Studio draft posts.")
+    parser = argparse.ArgumentParser(description="Generate Aanganस draft posts.")
     parser.add_argument(
         "--pillar",
         default="Urban Dispatch",
@@ -353,14 +353,14 @@ def main() -> int:
             "subline": "Modular teak decking, ivory linen, and botanical planters designed for Indian apartment balconies.",
             "caption": (
                 "Most Tier 1 apartment balconies are treated as afterthoughts. "
-                "Aangan Studio designs modular, portable systems that install without permanent damage "
+                "Aanganस designs modular, portable systems that install without permanent damage "
                 "and travel effortlessly when you relocate.\n\n"
                 "Save this post for your next balcony reset."
             ),
-            "alt_text": "Aangan Studio editorial card in ivory and deep forest green.",
+            "alt_text": "Aanganस editorial card in ivory and deep forest green.",
             "cta": "Save for your next move.",
             "hashtags": [
-                "#AanganStudio",
+                "#Aangans",
                 "#BalconyLivingIndia",
                 "#PortableInteriors",
                 "#UrbanRetreat",

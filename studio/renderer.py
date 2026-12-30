@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Aangan Studio — Deterministic Canva-like Layered Design Renderer.
+Aanganस — Deterministic Canva-like Layered Design Renderer.
 
 Takes a structured design_spec JSON (background photo, focal point, zoom,
 Lightroom-style color grading, scrim, grain, layout archetype, editable text
@@ -163,8 +163,8 @@ def build_design_html(spec: Dict[str, Any]) -> str:
     stat_label = html.escape(str(text.get("stat_label", "")))
     source = html.escape(str(text.get("source", "")))
     cta = html.escape(str(text.get("cta", "Save this dispatch.")))
-    folio = html.escape(str(text.get("folio", "@aanganstudio")))
-    brand_name = html.escape(str(text.get("brand_name", "AANGAN STUDIO")))
+    folio = html.escape(str(text.get("folio", "@aangans.com_")))
+    brand_name = html.escape(str(text.get("brand_name", "Aanganस")))
     badge = html.escape(str(text.get("badge", "")))
     poll_a = html.escape(str(text.get("poll_a", "Teak Slats + Linen")))
     poll_b = html.escape(str(text.get("poll_b", "Terracotta + Cane")))
@@ -436,7 +436,7 @@ def build_design_html(spec: Dict[str, Any]) -> str:
       height: {height}px;
       overflow: hidden;
       background: {t['bg']};
-      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'DM Sans', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
       -webkit-font-smoothing: antialiased;
     }}
     .canvas {{

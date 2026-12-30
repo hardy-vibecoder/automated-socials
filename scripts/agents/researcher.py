@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-Aangan Studio — Research & Strategy Agent.
+Aanganस — Research & Strategy Agent.
 
 Selects high-leverage content briefs by combining:
 - Verified Indian urban housing facts (strategy/research_facts.json)
 - 2026 IG/FB algorithm rules (strategy/algorithm_rules.json)
 - Adaptive performance weights (strategy/adaptive_weights.json)
-- Real Aangan Studio photograph catalog (assets/raw/manifest.json)
+- Real Aanganस photograph catalog (assets/raw/manifest.json)
 - Grid rotation history (content/queue/*.json)
 """
 

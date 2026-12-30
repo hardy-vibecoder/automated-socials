@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Aangan Studio — Multi-Agent Closed-Loop Orchestrator.
+Aanganस — Multi-Agent Closed-Loop Orchestrator.
 
 Pipeline per post:
   Researcher -> Art Director -> Critic -> (Auto-Revise loop) -> Studio Renderer -> content/queue/*.json
@@ -190,7 +190,7 @@ def run_weekly_pilot(use_gemini: bool = False, skip_render: bool = False) -> Non
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Run Aangan Studio multi-agent content loop.")
+    parser = argparse.ArgumentParser(description="Run Aanganस multi-agent content loop.")
     parser.add_argument("--batch", choices=["weekly-pilot"], help="Run a curated multi-format batch.")
     parser.add_argument("--pillar", default="Urban Dispatch", help="Single post pillar.")
     parser.add_argument("--aspect-ratio", choices=["4:5", "9:16"], default="4:5")

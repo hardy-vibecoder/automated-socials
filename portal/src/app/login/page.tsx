@@ -36,7 +36,7 @@ export default function LoginPage() {
   return (
     <main className="login-shell">
       <div className="login-card">
-        <p className="badge">Aangan Studio / Private</p>
+        <p className="badge">Aanganस / Private</p>
         <h1>Editorial Approval Portal</h1>
         <p style={{ fontSize: 14, color: "var(--muted)", lineHeight: 1.5 }}>
           Enter your studio passcode to review drafts, approve posts, and inspect

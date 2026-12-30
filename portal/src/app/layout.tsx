@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Aangan Studio — Approval Portal",
-  description: "Private editorial queue and approval console for Aangan Studio.",
+  title: "Aanganस — Approval Portal",
+  description: "Private editorial queue and approval console for Aanganस.",
 };
 
 export default function RootLayout({

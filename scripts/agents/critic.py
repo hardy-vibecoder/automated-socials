@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Aangan Studio — Editorial & Design Critic Agent.
+Aanganस — Editorial & Design Critic Agent.
 
 Audits every draft against 7 weighted quality dimensions:
 1. Brand Voice & Zero-Emoji Restraint

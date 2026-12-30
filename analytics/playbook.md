@@ -1,9 +1,9 @@
-# Aangan Studio Content Playbook
+# Aanganस Content Playbook
 
 This playbook guides automated caption generation, hook writing, and visual template selection. It is updated weekly by `scripts/insights.py` using performance data from `/analytics/insights.csv`.
 
 ## Editorial Direction
-- Position Aangan Studio like a collectible travel and architecture magazine for Tier 1 Indian apartments.
+- Position Aanganस like a collectible travel and architecture magazine for Tier 1 Indian apartments.
 - Frame the balcony as the most overlooked 50 sq. ft. of real estate in the city.
 - Emphasize **portable, renter-friendly installation**: pieces that move effortlessly from one apartment to the next.
 - Keep copy calm, tactile, and understated. Zero emojis anywhere.
