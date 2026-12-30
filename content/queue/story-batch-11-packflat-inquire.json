@@ -1,0 +1,68 @@
+{
+  "id": "story-batch-11-packflat-inquire",
+  "status": "approved",
+  "pillar": "Portable Design System",
+  "aspect_ratio": "9:16",
+  "archetype": "story_poll",
+  "headline": "Are you decorating a rented flat or an owned home?",
+  "caption": "Whether you rent for 11 months or own long-term, modular beats permanent glue.",
+  "alt_text": "Aanganस story_poll showcasing portable Indian balcony design in Bengaluru, Karnataka.",
+  "hashtags": [
+    "#Aangans",
+    "#BengaluruHomes",
+    "#RenterFriendlyIndia",
+    "#ModularLiving",
+    "#HomeMakeover"
+  ],
+  "recommended_audio": {
+    "track": "Stillness at Dusk",
+    "artist": "Anoushka Ambient Cut",
+    "stage": "emerging ambient"
+  },
+  "location_tag": "Bengaluru, Karnataka",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/story-batch-11-packflat-inquire-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_poll",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-portable-pack-flat.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.06,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.64
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / INQUIRE",
+      "eyebrow": "QUICK CHECK",
+      "headline": "Setting up a *rented flat* or an *owned home*?",
+      "subline": "Every Aanganस kit stacks flat and moves cleanly to your next address.",
+      "poll_a": "Rented Apartment",
+      "poll_b": "Owned Apartment",
+      "cta": "Reply BALCONY to book a consult.",
+      "folio": "@aangans.com_",
+      "offset_y": -115,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00",
+  "format": "story",
+  "highlight_group": "Inquire"
+}

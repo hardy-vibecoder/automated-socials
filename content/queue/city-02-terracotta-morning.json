@@ -1,0 +1,87 @@
+{
+  "id": "city-02-terracotta-morning",
+  "status": "approved",
+  "pillar": "50 Sq. Ft. Challenge",
+  "aspect_ratio": "4:5",
+  "archetype": "checklist_index",
+  "headline": "Four herbs that thrive on an Indian morning railing.",
+  "caption": "You do not need a sprawling terrace for an edible corner.\n\nStart with breathable matte terracotta pots along one sunlit rail edge: tulsi, rosemary, pudina, and a dwarf olive tree.\n\nPair with interlocking teak decking below so excess water drains cleanly off your builder floor.\n\nSave this morning planting index.",
+  "alt_text": "Aanganस checklist_index showcasing portable Indian balcony design in Pune, Maharashtra.",
+  "hashtags": [
+    "#Aangans",
+    "#BalconyGardenIndia",
+    "#PuneHomes",
+    "#TerracottaPlanters",
+    "#SmallSpaceLiving"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Pune, Maharashtra",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/city-02-terracotta-morning-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "checklist_index",
+    "theme": "ivory",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-terracotta-detail-morning.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.0,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.2
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "EDITION 17 / BOTANICAL NOTE",
+      "eyebrow": "7 AM RAILING EDIT",
+      "headline": "Four herbs for an *Indian morning* ledge.",
+      "subline": "Breathable clay pots, zero plastic sheen, fast drainage.",
+      "cta": "Save for your weekend nursery run.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "items": [
+      {
+        "num": "01",
+        "title": "Krishna Tulsi",
+        "note": "Thrives in direct morning sun with minimal daily watering."
+      },
+      {
+        "num": "02",
+        "title": "Rosemary",
+        "note": "Prefers gritty soil and breathable weathered terracotta walls."
+      },
+      {
+        "num": "03",
+        "title": "Trailing Mint",
+        "note": "Softens dark steel railing edges with lush bright foliage."
+      },
+      {
+        "num": "04",
+        "title": "Dwarf Olive",
+        "note": "Brings quiet Mediterranean structure in one taller clay pot."
+      }
+    ]
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00"
+}

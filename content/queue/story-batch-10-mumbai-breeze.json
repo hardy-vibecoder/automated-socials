@@ -1,0 +1,82 @@
+{
+  "id": "story-batch-10-mumbai-breeze",
+  "status": "approved",
+  "pillar": "Portable Design System",
+  "aspect_ratio": "9:16",
+  "archetype": "story_editorial_list",
+  "headline": "Built for sea salt, monsoon wind & lease renewals.",
+  "caption": "Why Bandra renters choose oiled teak and removable linen over built-in carpentry.",
+  "alt_text": "Aanganस story_editorial_list showcasing portable Indian balcony design in Bandra, Mumbai.",
+  "hashtags": [
+    "#Aangans",
+    "#BandraHomes",
+    "#MumbaiBalcony",
+    "#PortableInteriors",
+    "#CoastalLuxury"
+  ],
+  "recommended_audio": {
+    "track": "Winter Mornings - December",
+    "artist": "Pritam, Mohit Chauhan",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Bandra, Mumbai",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/story-batch-10-mumbai-breeze-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_editorial_list",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-mumbai-sea-breeze-white.jpg",
+      "focal_x": 54,
+      "focal_y": 56,
+      "zoom": 1.02,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / PORTABLE",
+      "eyebrow": "SEA-AIR SPEC",
+      "headline": "Built for *sea salt* and lease renewals.",
+      "cta": "DM COAST for our Mumbai kit.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "items": [
+      {
+        "num": "01",
+        "title": "Skip rusting mild steel",
+        "note": "Oiled teak and brushed brass patina gracefully near the sea."
+      },
+      {
+        "num": "02",
+        "title": "Zipped washable covers",
+        "note": "Unzip sand linen cushions inside ten minutes before heavy rain."
+      },
+      {
+        "num": "03",
+        "title": "Move every piece intact",
+        "note": "Zero carpentry left behind when you switch neighbourhoods."
+      }
+    ]
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00",
+  "format": "story",
+  "highlight_group": "Portable"
+}

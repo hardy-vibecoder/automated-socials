@@ -1,0 +1,82 @@
+{
+  "id": "story-batch-04-gurgaon-wfh",
+  "status": "approved",
+  "pillar": "Portable Design System",
+  "aspect_ratio": "9:16",
+  "archetype": "story_editorial_list",
+  "headline": "The zero-drill sunrise desk for narrow balconies.",
+  "caption": "Clamp-on teak rail bars turn a 3-foot balcony strip into your calmest morning desk.",
+  "alt_text": "Aanganस story_editorial_list showcasing portable Indian balcony design in Gurugram, Haryana.",
+  "hashtags": [
+    "#Aangans",
+    "#GurugramHomes",
+    "#WorkFromBalcony",
+    "#ZeroDrillDecor",
+    "#RentalFriendly"
+  ],
+  "recommended_audio": {
+    "track": "Monsoon Raga (Lo-Fi)",
+    "artist": "Indie Instrumental India",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Gurugram, Haryana",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/story-batch-04-gurgaon-wfh-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_editorial_list",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-gurgaon-skyline-desk.jpg",
+      "focal_x": 48,
+      "focal_y": 54,
+      "zoom": 1.02,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / PORTABLE",
+      "eyebrow": "RAIL-BAR SETUP",
+      "headline": "The *zero-drill* sunrise desk for narrow flats.",
+      "cta": "Reply DESK for clamp dimensions.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "items": [
+      {
+        "num": "01",
+        "title": "Clamp straight onto steel",
+        "note": "Rubber-padded brackets leave builder railing paint spotless."
+      },
+      {
+        "num": "02",
+        "title": "Pair with one slim stool",
+        "note": "Keeps 24 inches of walking clearance along the full ledge."
+      },
+      {
+        "num": "03",
+        "title": "Unclamp in five minutes",
+        "note": "Packs flat in the boot whenever your next lease starts."
+      }
+    ]
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00",
+  "format": "story",
+  "highlight_group": "Portable"
+}

@@ -591,6 +591,460 @@
         "x": 50,
         "y": 55
       }
+    },
+    {
+      "file": "assets/raw/gen-kolkata-veranda-rain.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "kolkata_monsoon_morning",
+      "lighting": "diffused misty overcast after light rain",
+      "palette": [
+        "sage_plaster",
+        "dark_teak",
+        "cane",
+        "wrought_iron",
+        "neem_green"
+      ],
+      "subjects": [
+        "vintage wrought-iron railing",
+        "cane bistro chair",
+        "travertine pedestal table",
+        "wet interlocking teak",
+        "neem canopy"
+      ],
+      "best_archetypes": [
+        "cover",
+        "story_poll",
+        "story_editorial_list",
+        "masthead_frame",
+        "postcard_dispatch",
+        "editorial_qa",
+        "polaroid_stack"
+      ],
+      "default_focal": {
+        "x": 48,
+        "y": 56
+      }
+    },
+    {
+      "file": "assets/raw/gen-chennai-terracotta-breeze.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "chennai_jali_afternoon",
+      "lighting": "crisp geometric sunlight through terracotta breeze-blocks",
+      "palette": [
+        "terracotta_jali",
+        "ivory_linen",
+        "muted_sage",
+        "teak",
+        "limewash"
+      ],
+      "subjects": [
+        "terracotta jali screen",
+        "modular teak bench",
+        "ivory linen cushions",
+        "jasmine & areca palm"
+      ],
+      "best_archetypes": [
+        "arch_window",
+        "cover",
+        "story_poll",
+        "story_editorial_list",
+        "diptych_vertical",
+        "quote_monolith",
+        "checklist_index"
+      ],
+      "default_focal": {
+        "x": 52,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/gen-goa-laterite-evening.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "goa_laterite_dusk",
+      "lighting": "blue hour twilight with glowing brass floor lantern",
+      "palette": [
+        "laterite_limewash",
+        "cobalt_dusk",
+        "fluted_teak",
+        "brass_amber",
+        "ivory_linen"
+      ],
+      "subjects": [
+        "slatted teak daybed",
+        "brass hurricane lantern",
+        "fluted teak wainscot",
+        "coconut palms",
+        "bird of paradise"
+      ],
+      "best_archetypes": [
+        "cover",
+        "reel_cover",
+        "story_poll",
+        "story_editorial_list",
+        "timeline_strip",
+        "postcard_dispatch",
+        "masthead_frame"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 56
+      }
+    },
+    {
+      "file": "assets/raw/gen-gurgaon-skyline-desk.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "gurugram_sunrise_wfh",
+      "lighting": "soft golden morning haze over high-rise towers",
+      "palette": [
+        "oiled_teak",
+        "rattan",
+        "warm_haze",
+        "ribbed_stone",
+        "palm_green"
+      ],
+      "subjects": [
+        "clamp-on floating teak rail-bar",
+        "rattan bar stool",
+        "ceramic espresso cup",
+        "areca palm",
+        "interlocking teak"
+      ],
+      "best_archetypes": [
+        "data_dispatch",
+        "story_poll",
+        "story_editorial_list",
+        "checklist_index",
+        "floorplan_diagram",
+        "comparison_ledger",
+        "editorial_qa"
+      ],
+      "default_focal": {
+        "x": 48,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/gen-brass-lantern-macro.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "brass_candle_macro",
+      "lighting": "warm candle glow against cobalt twilight",
+      "palette": [
+        "brushed_brass",
+        "amber_flame",
+        "cobalt_dusk",
+        "wet_teak",
+        "monstera_green"
+      ],
+      "subjects": [
+        "brushed-brass hurricane lantern",
+        "dewy monstera leaf",
+        "rain-darkened teak grain"
+      ],
+      "best_archetypes": [
+        "quote_monolith",
+        "story_poll",
+        "story_editorial_list",
+        "reel_cover",
+        "mosaic_triptych",
+        "swatch_palette"
+      ],
+      "default_focal": {
+        "x": 52,
+        "y": 56
+      }
+    },
+    {
+      "file": "assets/raw/gen-ahmedabad-stepwell-light.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "ahmedabad_geometric_sun",
+      "lighting": "sculptural diagonal golden-hour shadow bands",
+      "palette": [
+        "sand_limewash",
+        "carved_travertine",
+        "terracotta_clay",
+        "oatmeal_throw",
+        "teak"
+      ],
+      "subjects": [
+        "teak sling chair",
+        "oatmeal cotton throw",
+        "travertine stool",
+        "terracotta water carafe"
+      ],
+      "best_archetypes": [
+        "masthead_frame",
+        "quote_monolith",
+        "arch_window",
+        "story_poll",
+        "story_editorial_list",
+        "polaroid_stack",
+        "cover"
+      ],
+      "default_focal": {
+        "x": 46,
+        "y": 60
+      }
+    },
+    {
+      "file": "assets/raw/gen-kochi-timber-louvers.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "kochi_louver_monsoon",
+      "lighting": "soft tropical monsoon daylight behind sheer ivory linen",
+      "palette": [
+        "slatted_teak",
+        "ecru_rope",
+        "sheer_ivory",
+        "fern_emerald",
+        "terracotta"
+      ],
+      "subjects": [
+        "portable teak louver privacy screen",
+        "woven rope lounge chair",
+        "hanging terracotta ferns",
+        "sheer linen curtain"
+      ],
+      "best_archetypes": [
+        "material_plate",
+        "story_poll",
+        "story_editorial_list",
+        "diptych_vertical",
+        "split_editorial",
+        "checklist_index",
+        "cover"
+      ],
+      "default_focal": {
+        "x": 48,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/gen-terracotta-detail-morning.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "ai_generated": true,
+      "mood": "morning_herb_detail",
+      "lighting": "crisp 7 AM golden Indian sunlight",
+      "palette": [
+        "weathered_terracotta",
+        "rosemary_green",
+        "tulsi",
+        "oiled_teak",
+        "charcoal_steel"
+      ],
+      "subjects": [
+        "row of matte terracotta pots",
+        "tulsi, rosemary, mint & olive",
+        "interlocking teak deck"
+      ],
+      "best_archetypes": [
+        "swatch_palette",
+        "mosaic_triptych",
+        "timeline_strip",
+        "data_dispatch",
+        "checklist_index",
+        "split_editorial"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 56
+      }
+    },
+    {
+      "file": "assets/raw/gen-noida-twilight-dining.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "noida_twilight_dining",
+      "lighting": "blue-hour city bokeh with warm candle taper",
+      "palette": [
+        "cobalt_dusk",
+        "oiled_teak",
+        "stoneware",
+        "amber_candle",
+        "bamboo_green"
+      ],
+      "subjects": [
+        "folding teak bistro table for two",
+        "cane folding chairs",
+        "brass candle taper",
+        "bamboo palm privacy cluster"
+      ],
+      "best_archetypes": [
+        "cover",
+        "story_poll",
+        "story_editorial_list",
+        "postcard_dispatch",
+        "magazine_toc",
+        "reel_cover",
+        "timeline_strip"
+      ],
+      "default_focal": {
+        "x": 52,
+        "y": 58
+      }
+    },
+    {
+      "file": "assets/raw/gen-udaipur-limewash-bench.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "udaipur_sunset_alcove",
+      "lighting": "warm golden sunset shadow across limewash",
+      "palette": [
+        "ivory_limewash",
+        "muted_terracotta",
+        "sage_bolster",
+        "carved_stone",
+        "bougainvillea"
+      ],
+      "subjects": [
+        "portable alcove daybed bench",
+        "terracotta & sage bolsters",
+        "brass tea vessel",
+        "bougainvillea pots"
+      ],
+      "best_archetypes": [
+        "arch_window",
+        "masthead_frame",
+        "story_poll",
+        "story_editorial_list",
+        "polaroid_stack",
+        "cover",
+        "diptych_vertical"
+      ],
+      "default_focal": {
+        "x": 48,
+        "y": 56
+      }
+    },
+    {
+      "file": "assets/raw/gen-chandigarh-concrete-teak.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "chandigarh_brutalist_calm",
+      "lighting": "crisp diagonal architectural afternoon sun",
+      "palette": [
+        "raw_concrete",
+        "oiled_teak",
+        "woven_cane",
+        "aged_terracotta",
+        "olive_green"
+      ],
+      "subjects": [
+        "board-formed concrete wall",
+        "low cane lounge chair",
+        "tall terracotta olive vessel",
+        "interlocking teak"
+      ],
+      "best_archetypes": [
+        "quote_monolith",
+        "masthead_frame",
+        "story_poll",
+        "story_editorial_list",
+        "editorial_qa",
+        "cover",
+        "material_plate"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 58
+      }
+    },
+    {
+      "file": "assets/raw/gen-portable-pack-flat.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "ai_generated": true,
+      "mood": "moving_day_portable_kit",
+      "lighting": "clean angled morning doorway light",
+      "palette": [
+        "interlocking_teak",
+        "ivory_linen",
+        "jute",
+        "limewash",
+        "brushed_brass"
+      ],
+      "subjects": [
+        "stack of interlocking teak tiles",
+        "folded slatted teak chair",
+        "rolled ivory cushions & jute runner",
+        "brass lantern"
+      ],
+      "best_archetypes": [
+        "comparison_ledger",
+        "before_after",
+        "material_plate",
+        "swatch_palette",
+        "checklist_index",
+        "floorplan_diagram",
+        "editorial_qa"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 56
+      }
+    },
+    {
+      "file": "assets/raw/gen-mumbai-sea-breeze-white.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "mood": "bandra_sea_horizon",
+      "lighting": "soft airy misty morning Arabian Sea light",
+      "palette": [
+        "sheer_white",
+        "misty_sea",
+        "sand_linen",
+        "warm_teak",
+        "olive_silver"
+      ],
+      "subjects": [
+        "billowing sheer linen curtain",
+        "glass railing over sea",
+        "portable slatted teak bench",
+        "olive tree in terracotta"
+      ],
+      "best_archetypes": [
+        "cover",
+        "story_poll",
+        "story_editorial_list",
+        "diptych_vertical",
+        "masthead_frame",
+        "postcard_dispatch",
+        "polaroid_stack"
+      ],
+      "default_focal": {
+        "x": 54,
+        "y": 56
+      }
     }
   ]
 }

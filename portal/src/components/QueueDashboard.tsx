@@ -26,6 +26,7 @@ function isStory(item: QueueItem): boolean {
   return (
     item.raw.format === "story" ||
     item.archetype === "story_poll" ||
+    item.archetype === "story_editorial_list" ||
     (item.aspect_ratio === "9:16" && item.archetype !== "reel_cover")
   );
 }
@@ -211,7 +212,7 @@ export function QueueDashboard({
           </div>
           <div className="stat-chip schedule">
             <span>Auto-Post</span>
-            <strong>Daily 19:30 IST</strong>
+            <strong>4/day · 19:30 IST</strong>
           </div>
         </div>
       </section>

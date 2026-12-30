@@ -1,0 +1,68 @@
+{
+  "id": "story-batch-01-kolkata-rain",
+  "status": "approved",
+  "pillar": "Ask Aangan Story Series",
+  "aspect_ratio": "9:16",
+  "archetype": "story_poll",
+  "headline": "Rainy morning balcony: kulhad chai or filter coffee?",
+  "caption": "Quiet neem-canopy mornings in Kolkata, rebuilt without a single drill hole.",
+  "alt_text": "Aanganस story_poll showcasing portable Indian balcony design in Kolkata, West Bengal.",
+  "hashtags": [
+    "#Aangans",
+    "#KolkataHomes",
+    "#MonsoonBalcony",
+    "#IndianInteriors",
+    "#BalconyRitual"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Kolkata, West Bengal",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/story-batch-01-kolkata-rain-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_poll",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-kolkata-veranda-rain.jpg",
+      "focal_x": 48,
+      "focal_y": 56,
+      "zoom": 1.03,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.62
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / DISPATCHES",
+      "eyebrow": "KOLKATA MORNING",
+      "headline": "Rainy morning balcony: *kulhad chai* or *filter coffee*?",
+      "subline": "Oiled teak tiles drain fast after every monsoon spell.",
+      "poll_a": "Clay Kulhad Chai",
+      "poll_b": "Brass Filter Coffee",
+      "cta": "Reply RAIN for teak care notes.",
+      "folio": "@aangans.com_",
+      "offset_y": -110,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00",
+  "format": "story",
+  "highlight_group": "Dispatches"
+}

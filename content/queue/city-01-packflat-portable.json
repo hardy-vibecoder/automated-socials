@@ -1,0 +1,65 @@
+{
+  "id": "city-01-packflat-portable",
+  "status": "approved",
+  "pillar": "Portable Design System",
+  "aspect_ratio": "4:5",
+  "archetype": "material_plate",
+  "headline": "Everything here moves with you on handover day.",
+  "caption": "Renters spend years living with bare builder concrete because carpentry cannot leave with them.\n\nAanganस packs the full sanctuary into modular pieces: interlocking oiled teak tiles, one folding slatted chair, washable ivory linen, a rolled jute runner, and a brass lantern.\n\nZero drills. Zero forfeited deposit. Reassembled in one afternoon at your next address.\n\nSend this to someone renewing an 11-month lease.",
+  "alt_text": "Aanganस material_plate showcasing portable Indian balcony design in Bengaluru, Karnataka.",
+  "hashtags": [
+    "#Aangans",
+    "#PortableInteriors",
+    "#RenterFriendlyIndia",
+    "#BengaluruHomes",
+    "#BalconyMakeover"
+  ],
+  "recommended_audio": {
+    "track": "Monsoon Raga (Lo-Fi)",
+    "artist": "Indie Instrumental India",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Bengaluru, Karnataka",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/city-01-packflat-portable-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "material_plate",
+    "theme": "ivory",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-portable-pack-flat.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.0,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.25
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "EDITION 16 / MOVING DAY",
+      "eyebrow": "THE PACK-FLAT KIT",
+      "headline": "Everything here *moves with you* on handover day.",
+      "subline": "Interlocking teak, folded bistro seating, rolled linen & jute — zero permanent glue.",
+      "cta": "Save before your next move.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00"
+}

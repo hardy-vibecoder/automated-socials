@@ -1,0 +1,65 @@
+{
+  "id": "city-03-chandigarh-monolith",
+  "status": "approved",
+  "pillar": "Urban Dispatch",
+  "aspect_ratio": "4:5",
+  "archetype": "masthead_frame",
+  "headline": "Why raw concrete looks warmer beside oiled teak.",
+  "caption": "You do not have to hide an honest concrete wall behind synthetic turf or noisy wall panels.\n\nLet architectural light fall across clean plaster, ground the floor in interlocking oiled teak, and place exactly two timeless pieces: one cane lounge chair and one weathered terracotta vessel.\n\nQuiet restraint ages far better than trends.\n\nBookmark this frame for your calmest corner.",
+  "alt_text": "Aanganस masthead_frame showcasing portable Indian balcony design in Chandigarh, India.",
+  "hashtags": [
+    "#Aangans",
+    "#ChandigarhArchitecture",
+    "#ModernistIndia",
+    "#IndianInteriors",
+    "#QuietLuxury"
+  ],
+  "recommended_audio": {
+    "track": "Winter Mornings - December",
+    "artist": "Pritam, Mohit Chauhan",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Chandigarh, India",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/city-03-chandigarh-monolith-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "masthead_frame",
+    "theme": "ivory",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-chandigarh-concrete-teak.jpg",
+      "focal_x": 50,
+      "focal_y": 58,
+      "zoom": 1.0,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.16
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "EDITION 18 / MODERNISM",
+      "eyebrow": "CHANDIGARH STUDY",
+      "headline": "Why raw concrete warms beside *oiled teak*.",
+      "subline": "Two honest pieces, sculptural afternoon light, zero synthetic grass.",
+      "cta": "Save this material pairing.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00"
+}

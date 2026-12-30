@@ -1,0 +1,82 @@
+{
+  "id": "story-batch-02-chennai-jali",
+  "status": "approved",
+  "pillar": "50 Sq. Ft. Challenge",
+  "aspect_ratio": "9:16",
+  "archetype": "story_editorial_list",
+  "headline": "How to tame afternoon glare in 50 sq. ft.",
+  "caption": "Three coastal heat fixes that keep a compact Indian balcony breezy past 4 PM.",
+  "alt_text": "Aanganस story_editorial_list showcasing portable Indian balcony design in Chennai, Tamil Nadu.",
+  "hashtags": [
+    "#Aangans",
+    "#ChennaiHomes",
+    "#CoastalBalcony",
+    "#SmallBalconyIndia",
+    "#PassiveCooling"
+  ],
+  "recommended_audio": {
+    "track": "Winter Mornings - December",
+    "artist": "Pritam, Mohit Chauhan",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Chennai, Tamil Nadu",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/story-batch-02-chennai-jali-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_editorial_list",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-chennai-terracotta-breeze.jpg",
+      "focal_x": 52,
+      "focal_y": 54,
+      "zoom": 1.02,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / 50 SQ. FT.",
+      "eyebrow": "COASTAL EDIT",
+      "headline": "How to tame *afternoon glare* in 50 sq. ft.",
+      "cta": "Reply SHADE for our coastal kit.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "items": [
+      {
+        "num": "01",
+        "title": "Filter harsh west light",
+        "note": "Terracotta jali or sheer outdoor linen cuts heat without sealing breeze."
+      },
+      {
+        "num": "02",
+        "title": "Swap plastic for clay",
+        "note": "Breathable terracotta keeps roots cool through humid summers."
+      },
+      {
+        "num": "03",
+        "title": "Choose unbleached cushions",
+        "note": "Light sand fabrics reflect glare and wash cleanly every month."
+      }
+    ]
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00",
+  "format": "story",
+  "highlight_group": "50 Sq. Ft."
+}

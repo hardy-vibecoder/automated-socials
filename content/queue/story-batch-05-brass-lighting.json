@@ -1,0 +1,68 @@
+{
+  "id": "story-batch-05-brass-lighting",
+  "status": "approved",
+  "pillar": "Portable Design System",
+  "aspect_ratio": "9:16",
+  "archetype": "story_poll",
+  "headline": "Evening mood on your balcony: brass candle or warm cove?",
+  "caption": "Warm 2700K light instantly retires harsh white builder tube fixtures.",
+  "alt_text": "Aanganस story_poll showcasing portable Indian balcony design in Mumbai, Maharashtra.",
+  "hashtags": [
+    "#Aangans",
+    "#WarmLighting",
+    "#BrassDecor",
+    "#BalconyVibesIndia",
+    "#MumbaiApartments"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Mumbai, Maharashtra",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/story-batch-05-brass-lighting-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_poll",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-brass-lantern-macro.jpg",
+      "focal_x": 52,
+      "focal_y": 56,
+      "zoom": 1.02,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.56
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / INQUIRE",
+      "eyebrow": "LIGHTING STUDY",
+      "headline": "Evening glow: *brass candle* or *plug-in cove*?",
+      "subline": "Both replace harsh ceiling bulbs without an electrician.",
+      "poll_a": "Hurricane Lantern",
+      "poll_b": "Warm Teak Cove",
+      "cta": "Reply GLOW for lighting pairings.",
+      "folio": "@aangans.com_",
+      "offset_y": -120,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00",
+  "format": "story",
+  "highlight_group": "Inquire"
+}

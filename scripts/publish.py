@@ -238,7 +238,12 @@ def main() -> int:
             or resolve_public_url(rendered_rel, args.public_base_url)
         )
         archetype = post.get("archetype", "")
-        is_story = archetype == "story_poll"
+        aspect_ratio = post.get("aspect_ratio", "")
+        is_story = (
+            post.get("format") == "story"
+            or archetype in ("story_poll", "story_editorial_list")
+            or (aspect_ratio == "9:16" and archetype != "reel_cover")
+        )
 
         if args.dry_run:
             print(f"[DRY RUN] Would publish {post['id']} ({post.get('aspect_ratio')}, {archetype})")

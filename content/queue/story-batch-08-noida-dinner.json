@@ -1,0 +1,82 @@
+{
+  "id": "story-batch-08-noida-dinner",
+  "status": "approved",
+  "pillar": "Evening Light Reel",
+  "aspect_ratio": "9:16",
+  "archetype": "story_editorial_list",
+  "headline": "How a 50 sq. ft. balcony hosts dinner for two.",
+  "caption": "Swap bulky sofa arms for a folding bistro table and unlock Friday nights outside.",
+  "alt_text": "Aanganस story_editorial_list showcasing portable Indian balcony design in Noida, Uttar Pradesh.",
+  "hashtags": [
+    "#Aangans",
+    "#NoidaHomes",
+    "#DelhiNCRLiving",
+    "#SmallBalconyIdeas",
+    "#DiningAlFresco"
+  ],
+  "recommended_audio": {
+    "track": "Monsoon Raga (Lo-Fi)",
+    "artist": "Indie Instrumental India",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Noida, Uttar Pradesh",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/story-batch-08-noida-dinner-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_editorial_list",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-noida-twilight-dining.jpg",
+      "focal_x": 52,
+      "focal_y": 58,
+      "zoom": 1.02,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.66
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / 50 SQ. FT.",
+      "eyebrow": "FRIDAY PLAN",
+      "headline": "Dinner for two inside *50 sq. ft.*",
+      "cta": "Reply DINNER for the layout map.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "items": [
+      {
+        "num": "01",
+        "title": "Choose a 24-inch bistro",
+        "note": "Folds flat against the wall between Sunday coffees and dinners."
+      },
+      {
+        "num": "02",
+        "title": "Cluster palms in one corner",
+        "note": "Frames the skyline glow and softens highway noise naturally."
+      },
+      {
+        "num": "03",
+        "title": "One taper, zero clutter",
+        "note": "Low brushed brass candlelight outperforms tangled fairy wires."
+      }
+    ]
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00",
+  "format": "story",
+  "highlight_group": "50 Sq. Ft."
+}

@@ -112,10 +112,17 @@ export async function publishQueuePost(id: string): Promise<PublishOutcome> {
   const hashtags = Array.isArray(post.hashtags) ? (post.hashtags as string[]) : [];
   const caption = hashtags.length > 0 ? `${rawCaption}\n\n${hashtags.join(" ")}` : rawCaption;
   const archetype = typeof post.archetype === "string" ? post.archetype : "";
-  const isStory = archetype === "story_poll";
+  const aspectRatio = typeof post.aspect_ratio === "string" ? post.aspect_ratio : "";
+  const isStory =
+    post.format === "story" ||
+    archetype === "story_poll" ||
+    archetype === "story_editorial_list" ||
+    (aspectRatio === "9:16" && archetype !== "reel_cover");
   const platforms = Array.isArray(post.platforms)
     ? (post.platforms as string[])
-    : ["instagram", "facebook"];
+    : isStory
+      ? ["instagram"]
+      : ["instagram", "facebook"];
 
   const existingResults =
     post.publish_results && typeof post.publish_results === "object"

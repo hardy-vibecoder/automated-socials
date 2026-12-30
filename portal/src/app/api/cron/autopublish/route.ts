@@ -3,12 +3,65 @@ import { listQueueItems } from "@/lib/github";
 import { publishQueuePost } from "@/lib/meta";
 
 export const dynamic = "force-dynamic";
+export const maxDuration = 300;
+
+const DAILY_TOTAL = 4;
+const VALID_SPLITS: ReadonlyArray<readonly [number, number]> = [
+  [1, 3], // 1 feed, 3 stories
+  [2, 2], // 2 feeds, 2 stories
+  [3, 1], // 3 feeds, 1 story
+];
 
 function isStoryItem(archetype?: string, aspectRatio?: string, format?: unknown): boolean {
   if (format === "story") return true;
-  if (archetype === "story_poll") return true;
+  if (archetype === "story_poll" || archetype === "story_editorial_list") return true;
   if (aspectRatio === "9:16" && archetype !== "reel_cover") return true;
   return false;
+}
+
+function getIstDateKey(date = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Kolkata",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(date);
+}
+
+function seededHash(str: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function pickDailySplit(dateKey: string): [number, number] {
+  // Shuffle the 3 valid [feed, story] splits per 3-day block so days vary naturally
+  // while keeping both Feed and Story strictly non-zero (always summing to 4).
+  const epochDays = Math.floor(Date.parse(`${dateKey}T00:00:00Z`) / 86_400_000);
+  const blockIndex = Math.floor(epochDays / VALID_SPLITS.length);
+  const slotInBlock = ((epochDays % VALID_SPLITS.length) + VALID_SPLITS.length) % VALID_SPLITS.length;
+  const order = [...VALID_SPLITS];
+  let seed = seededHash(`aangans-split-block-${blockIndex}`);
+  for (let i = order.length - 1; i > 0; i--) {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    const j = seed % (i + 1);
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return [order[slotInBlock][0], order[slotInBlock][1]];
+}
+
+function seededShuffle<T>(arr: T[], seedInput: string): T[] {
+  const out = [...arr];
+  let seed = seededHash(seedInput);
+  for (let i = out.length - 1; i > 0; i--) {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    const j = seed % (i + 1);
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
 }
 
 export async function GET(req: Request) {
@@ -27,10 +80,14 @@ export async function GET(req: Request) {
     ? idsParam.split(",").map((s) => s.trim()).filter(Boolean)
     : [];
 
+  const dateKey = searchParams.get("date") || getIstDateKey();
+
   try {
     const { items } = await listQueueItems();
 
     let picked: typeof items = [];
+    let dailyPlan: Record<string, unknown> | undefined;
+
     if (explicitIds.length > 0) {
       picked = explicitIds
         .map((id) => items.find((it) => it.id === id))
@@ -55,15 +112,66 @@ export async function GET(req: Request) {
           return a.id.localeCompare(b.id);
         });
 
-      const nextFeed = eligible.find((it) => !isStoryItem(it.archetype, it.aspect_ratio, it.raw.format));
-      const nextStory = eligible.find((it) => isStoryItem(it.archetype, it.aspect_ratio, it.raw.format));
-      picked = [nextFeed, nextStory].filter((x): x is NonNullable<typeof x> => Boolean(x));
+      const feedPool = eligible.filter((it) => !isStoryItem(it.archetype, it.aspect_ratio, it.raw.format));
+      const storyPool = eligible.filter((it) => isStoryItem(it.archetype, it.aspect_ratio, it.raw.format));
+
+      const [targetFeed, targetStory] = pickDailySplit(dateKey);
+
+      let takeFeed = Math.min(targetFeed, feedPool.length);
+      let takeStory = Math.min(targetStory, storyPool.length);
+
+      // Guarantee neither is 0 when both pools have stock
+      if (takeFeed === 0 && feedPool.length > 0) {
+        takeFeed = 1;
+        if (takeStory > 1) takeStory -= 1;
+      }
+      if (takeStory === 0 && storyPool.length > 0) {
+        takeStory = 1;
+        if (takeFeed > 1) takeFeed -= 1;
+      }
+
+      // Backfill up to DAILY_TOTAL (4) if one pool runs short
+      let remaining = DAILY_TOTAL - (takeFeed + takeStory);
+      while (remaining > 0 && takeFeed < feedPool.length) {
+        takeFeed += 1;
+        remaining -= 1;
+      }
+      while (remaining > 0 && takeStory < storyPool.length) {
+        takeStory += 1;
+        remaining -= 1;
+      }
+
+      const selected = [
+        ...feedPool.slice(0, takeFeed),
+        ...storyPool.slice(0, takeStory),
+      ];
+      picked = seededShuffle(selected, `aangans-order-${dateKey}`);
+
+      const notes: string[] = [];
+      if (storyPool.length === 0) notes.push("No queued Stories left; backfill only used Feed posts.");
+      if (feedPool.length === 0) notes.push("No queued Feed posts left; backfill only used Stories.");
+      if (picked.length < DAILY_TOTAL) {
+        notes.push(`Only ${picked.length} eligible items remaining in queue (target ${DAILY_TOTAL}).`);
+      }
+
+      dailyPlan = {
+        dateIst: dateKey,
+        dailyTarget: DAILY_TOTAL,
+        targetFeed,
+        targetStory,
+        actualFeed: takeFeed,
+        actualStory: takeStory,
+        remainingFeedAfter: Math.max(0, feedPool.length - takeFeed),
+        remainingStoryAfter: Math.max(0, storyPool.length - takeStory),
+        notes,
+      };
     }
 
     if (picked.length === 0) {
       return NextResponse.json({
         ok: true,
         dryRun,
+        dailyPlan,
         message: "Queue is clear. No eligible posts or stories waiting to publish.",
         published: [],
       });
@@ -73,10 +181,12 @@ export async function GET(req: Request) {
       return NextResponse.json({
         ok: true,
         dryRun: true,
+        dailyPlan,
         wouldPublish: picked.map((p) => ({
           id: p.id,
           type: isStoryItem(p.archetype, p.aspect_ratio, p.raw.format) ? "story" : "feed",
           status: p.status,
+          archetype: p.archetype,
           critic_score: p.critic_score,
         })),
       });
@@ -87,6 +197,7 @@ export async function GET(req: Request) {
       const outcome = await publishQueuePost(candidate.id);
       summary.push({
         id: candidate.id,
+        type: isStoryItem(candidate.archetype, candidate.aspect_ratio, candidate.raw.format) ? "story" : "feed",
         ok: outcome.ok,
         platforms: outcome.publishedPlatforms,
         warnings: outcome.failedMessages,
@@ -98,6 +209,7 @@ export async function GET(req: Request) {
       ok: true,
       dryRun: false,
       ranAt: new Date().toISOString(),
+      dailyPlan,
       published: summary,
     });
   } catch (err) {

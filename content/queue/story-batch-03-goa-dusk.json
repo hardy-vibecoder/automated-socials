@@ -1,0 +1,68 @@
+{
+  "id": "story-batch-03-goa-dusk",
+  "status": "approved",
+  "pillar": "Evening Light Reel",
+  "aspect_ratio": "9:16",
+  "archetype": "story_poll",
+  "headline": "One hour to reset: dusk daybed or bistro dinner?",
+  "caption": "Warm brass glow at blue hour turns a spare ledge into a quiet nightly ritual.",
+  "alt_text": "Aanganस story_poll showcasing portable Indian balcony design in Panaji, Goa.",
+  "hashtags": [
+    "#Aangans",
+    "#GoaLiving",
+    "#BalconyLighting",
+    "#EveningRitual",
+    "#IndianHomes"
+  ],
+  "recommended_audio": {
+    "track": "Stillness at Dusk",
+    "artist": "Anoushka Ambient Cut",
+    "stage": "emerging ambient"
+  },
+  "location_tag": "Panaji, Goa",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/story-batch-03-goa-dusk-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_poll",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-goa-laterite-evening.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.02,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.58
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / INQUIRE",
+      "eyebrow": "BLUE HOUR",
+      "headline": "One hour to reset: *dusk daybed* or *bistro dinner*?",
+      "subline": "Tell us how you actually use your balcony after 7 PM.",
+      "poll_a": "Low Teak Daybed",
+      "poll_b": "Two-Seat Bistro",
+      "cta": "DM DUSK to plan your layout.",
+      "folio": "@aangans.com_",
+      "offset_y": -110,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00",
+  "format": "story",
+  "highlight_group": "Inquire"
+}

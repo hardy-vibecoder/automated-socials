@@ -1,0 +1,68 @@
+{
+  "id": "story-batch-07-kochi-privacy",
+  "status": "approved",
+  "pillar": "50 Sq. Ft. Challenge",
+  "aspect_ratio": "9:16",
+  "archetype": "story_poll",
+  "headline": "Privacy from the opposite tower: teak louvers or tall palms?",
+  "caption": "Block sightlines cleanly while keeping coastal air moving across your seat.",
+  "alt_text": "Aanganस story_poll showcasing portable Indian balcony design in Kochi, Kerala.",
+  "hashtags": [
+    "#Aangans",
+    "#KochiHomes",
+    "#BalconyPrivacy",
+    "#TropicalModern",
+    "#IndianArchitecture"
+  ],
+  "recommended_audio": {
+    "track": "Stillness at Dusk",
+    "artist": "Anoushka Ambient Cut",
+    "stage": "emerging ambient"
+  },
+  "location_tag": "Kochi, Kerala",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/story-batch-07-kochi-privacy-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_poll",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-kochi-timber-louvers.jpg",
+      "focal_x": 48,
+      "focal_y": 54,
+      "zoom": 1.02,
+      "brightness": 95,
+      "contrast": 107,
+      "saturation": 96,
+      "warmth": 4,
+      "vignette": 0.3,
+      "grain": 0.035,
+      "scrim_opacity": 0.62
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / 50 SQ. FT.",
+      "eyebrow": "PRIVACY FIX",
+      "headline": "Sightline screen: *teak louvers* or *tall palms*?",
+      "subline": "Freestanding screens lift right off the tile on handover day.",
+      "poll_a": "Slatted Teak Screen",
+      "poll_b": "Areca Palm Row",
+      "cta": "DM SCREEN for sizing tips.",
+      "folio": "@aangans.com_",
+      "offset_y": -110,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2026-12-30T22:27:28.931319+00:00",
+  "format": "story",
+  "highlight_group": "50 Sq. Ft."
+}
