@@ -1,6 +1,6 @@
 {
   "id": "pilot-05-sunday-story",
-  "status": "draft",
+  "status": "approved",
   "pillar": "Ask Aangan Story Series",
   "aspect_ratio": "9:16",
   "archetype": "story_poll",
@@ -51,7 +51,7 @@
       "src": "assets/raw/approach-coffee.jpg",
       "focal_x": 50,
       "focal_y": 52,
-      "zoom": 1.0,
+      "zoom": 1,
       "brightness": 98,
       "contrast": 106,
       "saturation": 94,
@@ -78,9 +78,10 @@
       "left_label": "CONFIG A / NARROW",
       "right_label": "CONFIG B / LOUNGE",
       "offset_y": -220,
-      "headline_scale": 1.0
+      "headline_scale": 1
     },
     "callout_pins": []
   },
-  "created_at": "2026-12-30T15:39:21.657907+00:00"
+  "created_at": "2026-12-30T15:39:21.657907+00:00",
+  "reviewed_at": "2026-12-30T15:54:01.892Z"
 }
