@@ -1,0 +1,119 @@
+{
+  "id": "pilot-02-portable-plate",
+  "status": "draft",
+  "pillar": "Portable Design System",
+  "aspect_ratio": "4:5",
+  "archetype": "material_plate",
+  "headline": "A retreat that packs cleanly on moving day.",
+  "caption": "A retreat that packs cleanly on moving day.\n\nFour modular layers installed in one afternoon — zero permanent drilling, zero lost security deposit.\n\nEvery Aangan piece is curated for compact Tier 1 balconies — installed cleanly in a day and ready to travel to your next address.\n\nSave for your next move.",
+  "alt_text": "Aangan Studio editorial material plate showing interlocking teak deck, modular linen L-sofa, olive tree in terracotta pot.",
+  "hashtags": [
+    "#AanganStudio",
+    "#PortableInteriors",
+    "#BalconyMakeover",
+    "#ModularLiving"
+  ],
+  "source_citation": null,
+  "ai_disclosure_required": false,
+  "reels_pipeline": null,
+  "rendered_image": "assets/rendered/pilot-02-portable-plate-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-01T19:30:00+05:30",
+  "critic_score": 100,
+  "critic_verdict": "pass",
+  "critic_breakdown": {
+    "brand_voice": 20,
+    "factual_grounding": 15,
+    "algorithm_fit": 15,
+    "ai_compliance": 10,
+    "visual_consistency": 20,
+    "brand_integration": 10,
+    "grid_variety": 10
+  },
+  "agent_trace": [
+    {
+      "round": 1,
+      "score": 100,
+      "verdict": "pass",
+      "issues": []
+    }
+  ],
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "material_plate",
+    "theme": "sand",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/hero-balcony.jpg",
+      "focal_x": 62,
+      "focal_y": 55,
+      "zoom": 1.0,
+      "brightness": 101,
+      "contrast": 106,
+      "saturation": 94,
+      "warmth": 6,
+      "vignette": 0.18,
+      "grain": 0.055,
+      "scrim_opacity": 0.62
+    },
+    "secondary_photo": null,
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "ISSUE 02 / ANATOMY",
+      "eyebrow": "ZERO-DRILL MODULAR KIT",
+      "headline": "A retreat that *packs cleanly* on moving day.",
+      "subline": "Four modular layers installed in one afternoon — zero permanent drilling, zero lost security deposit.",
+      "stat": "",
+      "stat_label": "",
+      "source": "",
+      "badge": "",
+      "cta": "Save for your next move.",
+      "folio": "@aanganstudio",
+      "poll_a": "Teak Slats + Linen",
+      "poll_b": "Terracotta + Cane",
+      "left_label": "CONFIG A / NARROW",
+      "right_label": "CONFIG B / LOUNGE",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "callout_pins": [
+      {
+        "num": "01",
+        "x": 34,
+        "y": 82,
+        "side": "right",
+        "label": "Interlocking Teak Deck",
+        "note": "Clicks flat, lifts cleanly"
+      },
+      {
+        "num": "02",
+        "x": 76,
+        "y": 64,
+        "side": "left",
+        "label": "Washable Linen Sofa",
+        "note": "Weather-ready slipcovers"
+      },
+      {
+        "num": "03",
+        "x": 49,
+        "y": 64,
+        "side": "left",
+        "label": "Terracotta Vessels",
+        "note": "Lightweight drainage trays"
+      },
+      {
+        "num": "04",
+        "x": 71,
+        "y": 28,
+        "side": "left",
+        "label": "Warm Brass Sconce",
+        "note": "Clamp / plug-in evening glow"
+      }
+    ]
+  },
+  "created_at": "2026-12-30T14:51:48.553822+00:00"
+}

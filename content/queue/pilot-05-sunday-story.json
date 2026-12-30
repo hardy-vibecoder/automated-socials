@@ -1,0 +1,86 @@
+{
+  "id": "pilot-05-sunday-story",
+  "status": "draft",
+  "pillar": "Ask Aangan Story Series",
+  "aspect_ratio": "9:16",
+  "archetype": "story_poll",
+  "headline": "For your morning corner, which finish stays calmest?",
+  "caption": "For your morning corner, which finish stays calmest?\n\nVote below — tomorrow's dispatch breaks down maintenance for Mumbai humidity and Bengaluru rain.\n\nEvery Aangan piece is curated for compact Tier 1 balconies — installed cleanly in a day and ready to travel to your next address.\n\nReply BALCONY for the layout sheet.",
+  "alt_text": "Aangan Studio editorial story poll showing cane lounge chair, travertine side table, ceramic espresso cup.",
+  "hashtags": [
+    "#AanganStudio",
+    "#BalconyClinic",
+    "#InteriorMaterials",
+    "#IndianHomes"
+  ],
+  "source_citation": null,
+  "ai_disclosure_required": false,
+  "reels_pipeline": null,
+  "rendered_image": "assets/rendered/pilot-05-sunday-story-9x16.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-04T09:00:00+05:30",
+  "critic_score": 100,
+  "critic_verdict": "pass",
+  "critic_breakdown": {
+    "brand_voice": 20,
+    "factual_grounding": 15,
+    "algorithm_fit": 15,
+    "ai_compliance": 10,
+    "visual_consistency": 20,
+    "brand_integration": 10,
+    "grid_variety": 10
+  },
+  "agent_trace": [
+    {
+      "round": 1,
+      "score": 100,
+      "verdict": "pass",
+      "issues": []
+    }
+  ],
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_poll",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/approach-coffee.jpg",
+      "focal_x": 50,
+      "focal_y": 52,
+      "zoom": 1.0,
+      "brightness": 98,
+      "contrast": 106,
+      "saturation": 94,
+      "warmth": 6,
+      "vignette": 0.34,
+      "grain": 0.055,
+      "scrim_opacity": 0.62
+    },
+    "secondary_photo": null,
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "SUNDAY CLINIC / STORY",
+      "eyebrow": "PICK YOUR TEXTURE",
+      "headline": "For your morning corner, *which finish* stays calmest?",
+      "subline": "Vote below — tomorrow's dispatch breaks down maintenance for Mumbai humidity and Bengaluru rain.",
+      "stat": "",
+      "stat_label": "",
+      "source": "",
+      "badge": "",
+      "cta": "Reply BALCONY for the layout sheet.",
+      "folio": "@aanganstudio",
+      "poll_a": "Teak Slats + Linen",
+      "poll_b": "Terracotta + Cane",
+      "left_label": "CONFIG A / NARROW",
+      "right_label": "CONFIG B / LOUNGE",
+      "offset_y": -220,
+      "headline_scale": 1.0
+    },
+    "callout_pins": []
+  },
+  "created_at": "2026-12-30T14:56:09.688673+00:00"
+}

@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aangan Studio — Editorial Canvas Composer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --forest: #183D32;
+      --forest-dark: #112D25;
+      --ivory: #F7F5EF;
+      --sand: #E8E1D5;
+      --stone: #D8D1C4;
+      --terracotta: #8E5A42;
+      --sage: #A5B39B;
+      --sage-tint: #D9DFD3;
+      --charcoal: #252822;
+      --obsidian: #111714;
+      --muted: #4E534A;
+      --ui-bg: #141916;
+      --panel-bg: #1B221E;
+      --panel-border: rgba(247, 245, 239, 0.14);
+      --panel-text: #F2EFE7;
+      --panel-muted: #A9B2A8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      background: var(--ui-bg);
+      color: var(--panel-text);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow: hidden;
+    }
+    .app {
+      display: grid;
+      grid-template-rows: 58px 1fr;
+      grid-template-columns: 330px 1fr 310px;
+      height: 100vh;
+    }
+    .topbar {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      background: var(--forest-dark);
+      border-bottom: 1px solid var(--panel-border);
+      gap: 16px;
+    }
+    .topbar-brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      white-space: nowrap;
+    }
+    .topbar-brand strong {
+      font-size: 13px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .topbar-brand span {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 17px;
+      color: var(--sage-tint);
+    }
+    [role="toolbar"] {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    [role="group"] {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    [role="separator"] {
+      width: 1px;
+      height: 22px;
+      border-left: 1px solid var(--panel-border);
+      margin: 0 4px;
+    }
+    button {
+      font-family: inherit;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--panel-text);
+      background: rgba(247, 245, 239, 0.06);
+      border: 1px solid var(--panel-border);
+      padding: 7px 12px;
+      min-inline-size: 32px;
+      min-block-size: 32px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    @media (hover: hover) {
+      button:hover { background: rgba(247, 245, 239, 0.14); }
+    }
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--sage);
+      outline-offset: 2px;
+    }
+    button[aria-pressed="true"] {
+      background: var(--ivory);
+      color: var(--forest-dark);
+      border-color: var(--ivory);
+      font-weight: 600;
+    }
+    button.primary {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: var(--ivory);
+      font-weight: 600;
+    }
+    .panel {
+      background: var(--panel-bg);
+      padding: 18px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .panel-left { border-right: 1px solid var(--panel-border); }
+    .panel-right { border-left: 1px solid var(--panel-border); }
+    .section {
+      border-bottom: 1px solid var(--panel-border);
+      padding-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .section:last-child { border-bottom: none; }
+    .section h2 {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--sage);
+      font-weight: 600;
+    }
+    label {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--panel-muted);
+    }
+    .range-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .range-val {
+      font-variant-numeric: tabular-nums;
+      color: var(--panel-text);
+    }
+    input[type="text"], input[type="number"], textarea, select {
+      width: 100%;
+      background: rgba(17, 23, 20, 0.72);
+      border: 1px solid var(--panel-border);
+      color: var(--panel-text);
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 13px;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    textarea { resize: vertical; min-height: 62px; }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--sage);
+      cursor: pointer;
+    }
+    .stage-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(24, 61, 50, 0.25), transparent 70%),
+        #0F1311;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .stage-scaler {
+      position: relative;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.55);
+      transform-origin: center center;
+    }
+    #artboard {
+      position: relative;
+      width: 1080px;
+      height: 1350px;
+      overflow: hidden;
+      background: var(--ivory);
+      user-select: none;
+    }
+    .bleed-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      cursor: grab;
+    }
+    .bleed-bg:active { cursor: grabbing; }
+    .art-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+    .warmth-wash {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(176,125,78,0.55), rgba(24,61,50,0.22));
+      mix-blend-mode: soft-light;
+      pointer-events: none;
+    }
+    .vignette {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at center, transparent 42%, rgba(17,23,20,0.85) 100%);
+      pointer-events: none;
+    }
+    .scrim {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .grain-layer {
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      mix-blend-mode: overlay;
+      pointer-events: none;
+      z-index: 40;
+    }
+    .shell {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      height: 100%;
+      padding: 62px 66px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+    .shell.framed::after {
+      content: "";
+      position: absolute;
+      inset: 34px;
+      border: 1px solid var(--rule);
+      pointer-events: none;
+    }
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 14px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+    .eyebrow {
+      font-size: 14px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+    .display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 400;
+      line-height: 1.03;
+      letter-spacing: -0.015em;
+    }
+    .display em { font-style: italic; }
+    .subline {
+      font-size: 23px;
+      line-height: 1.46;
+      margin-top: 20px;
+    }
+    .folio {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 20px;
+      border-top: 1px solid var(--rule);
+      font-size: 14px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-top: 28px;
+    }
+    .drag-pin {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      z-index: 30;
+      cursor: move;
+      pointer-events: auto;
+    }
+    .drag-pin .dot {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: var(--ivory);
+      color: var(--forest);
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid var(--forest);
+    }
+    .drag-pin .tag {
+      position: absolute;
+      top: 50%;
+      left: 40px;
+      transform: translateY(-50%);
+      white-space: nowrap;
+      padding: 5px 11px;
+      background: rgba(17,23,20,0.82);
+      color: var(--ivory);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border: 1px solid rgba(247,245,239,0.28);
+    }
+    .safe-overlay {
+      position: absolute;
+      z-index: 55;
+      border: 2px dashed rgba(255,255,255,0.75);
+      background: rgba(142,90,66,0.26);
+      color: #fff;
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      pointer-events: none;
+    }
+    .stage-hint {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--panel-muted);
+      background: rgba(17,23,20,0.78);
+      border: 1px solid var(--panel-border);
+      padding: 5px 12px;
+    }
+    .preset-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+    .json-out {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      min-height: 110px;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <strong>Aangan Studio</strong>
+        <span>Editorial Compositor</span>
+      </div>
+
+      <div role="toolbar" aria-label="Canvas controls" aria-controls="artboard">
+        <div role="group" aria-label="Aspect ratio">
+          <button type="button" id="btn45" aria-pressed="true">4:5 Feed</button>
+          <button type="button" id="btn916" aria-pressed="false">9:16 Story/Reel</button>
+        </div>
+        <span role="separator" aria-orientation="vertical"></span>
+        <div role="group" aria-label="Guides">
+          <button type="button" id="btnFrame" aria-pressed="true">Frame</button>
+          <button type="button" id="btnSafe" aria-pressed="false">Safe Zones</button>
+        </div>
+        <span role="separator" aria-orientation="vertical"></span>
+        <div role="group" aria-label="Export actions">
+          <button type="button" id="btnCopySpec">Copy JSON Spec</button>
+          <button type="button" id="btnDownloadSpec" class="primary">Download Spec</button>
+        </div>
+      </div>
+    </header>
+
+    <aside class="panel panel-left" aria-label="Content and photo controls">
+      <div class="section">
+        <h2>Template &amp; Theme</h2>
+        <label>Layout Archetype
+          <select id="archetype">
+            <option value="cover">Cover Editorial (Full-Bleed)</option>
+            <option value="split_editorial">Split Editorial (Photo + Paper)</option>
+            <option value="data_dispatch">Urban Data Dispatch</option>
+            <option value="material_plate">Material Plate (Callout Pins)</option>
+            <option value="story_poll">Story Poll (9:16 Safe)</option>
+            <option value="reel_cover">Reel Cover (Blue Hour)</option>
+          </select>
+        </label>
+        <label>Brand Theme
+          <select id="theme">
+            <option value="photo_bleed">Photo Bleed (Dark Scrim)</option>
+            <option value="ivory">Ivory Paper (#F7F5EF)</option>
+            <option value="sand">Warm Sand (#E8E1D5)</option>
+            <option value="forest">Deep Forest (#183D32)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="section">
+        <h2>Photography Source</h2>
+        <label>Aangan Raw Library
+          <select id="photoSelect">
+            <option value="../assets/raw/hero-balcony.jpg">hero-balcony.jpg (Golden Hour)</option>
+            <option value="../assets/raw/approach-coffee.jpg">approach-coffee.jpg (Coffee Corner)</option>
+            <option value="../assets/raw/work-compact-apartment.jpg">work-compact-apartment.jpg (50 Sq. Ft.)</option>
+            <option value="../assets/raw/work-luxury-makeover.jpg">work-luxury-makeover.jpg (Blue Hour)</option>
+            <option value="../assets/raw/work-green-garden.jpg">work-green-garden.jpg (Botanical Wall)</option>
+            <option value="../assets/raw/approach-retreat.jpg">approach-retreat.jpg (Sanctuary)</option>
+            <option value="../assets/raw/final-cta-balcony.jpg">final-cta-balcony.jpg (Evening Warmth)</option>
+          </select>
+        </label>
+        <label>Or Upload Local Photo
+          <input type="file" id="photoUpload" accept="image/*" />
+        </label>
+        <div class="preset-grid">
+          <button type="button" data-preset="editorial">Warm Film</button>
+          <button type="button" data-preset="bluehour">Blue Hour</button>
+          <button type="button" data-preset="crisp">Crisp Ivory</button>
+          <button type="button" data-preset="reset">Reset Grade</button>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Photo Edit &amp; Color Grade</h2>
+        <label><span class="range-row"><span>Zoom</span><span class="range-val" id="valZoom">1.04x</span></span>
+          <input type="range" id="zoom" min="1" max="2" step="0.02" value="1.04" />
+        </label>
+        <label><span class="range-row"><span>Focal X</span><span class="range-val" id="valFx">62%</span></span>
+          <input type="range" id="focalX" min="0" max="100" step="1" value="62" />
+        </label>
+        <label><span class="range-row"><span>Focal Y</span><span class="range-val" id="valFy">55%</span></span>
+          <input type="range" id="focalY" min="0" max="100" step="1" value="55" />
+        </label>
+        <label><span class="range-row"><span>Brightness</span><span class="range-val" id="valBri">98%</span></span>
+          <input type="range" id="brightness" min="70" max="135" step="1" value="98" />
+        </label>
+        <label><span class="range-row"><span>Contrast</span><span class="range-val" id="valCon">106%</span></span>
+          <input type="range" id="contrast" min="75" max="140" step="1" value="106" />
+        </label>
+        <label><span class="range-row"><span>Saturation</span><span class="range-val" id="valSat">94%</span></span>
+          <input type="range" id="saturation" min="20" max="140" step="1" value="94" />
+        </label>
+        <label><span class="range-row"><span>Warmth</span><span class="range-val" id="valWarm">6</span></span>
+          <input type="range" id="warmth" min="0" max="24" step="1" value="6" />
+        </label>
+        <label><span class="range-row"><span>Scrim Opacity</span><span class="range-val" id="valScrim">0.62</span></span>
+          <input type="range" id="scrim" min="0" max="0.9" step="0.02" value="0.62" />
+        </label>
+        <label><span class="range-row"><span>Film Grain</span><span class="range-val" id="valGrain">0.055</span></span>
+          <input type="range" id="grain" min="0" max="0.18" step="0.005" value="0.055" />
+        </label>
+      </div>
+    </aside>
+
+    <main class="stage-wrap">
+      <div class="stage-scaler" id="scaler">
+        <div id="artboard" role="img" aria-label="Aangan Studio editorial canvas preview"></div>
+      </div>
+      <div class="stage-hint">Drag background photo to pan focal point. Drag numbered pins in Material Plate mode.</div>
+    </main>
+
+    <aside class="panel panel-right" aria-label="Typography and spec controls">
+      <div class="section">
+        <h2>Editorial Copy</h2>
+        <label>Kicker
+          <input type="text" id="txtKicker" value="ISSUE 01 / DISPATCH" />
+        </label>
+        <label>Eyebrow
+          <input type="text" id="txtEyebrow" value="PORTABLE BALCONY ARCHITECTURE" />
+        </label>
+        <label>Headline (*italic* supported)
+          <textarea id="txtHeadline">Somewhere between *filter coffee* and the morning rush.</textarea>
+        </label>
+        <label>Subline
+          <textarea id="txtSubline">Teak decking, washable linen, and terracotta vessels — built to pack cleanly when your lease ends.</textarea>
+        </label>
+        <label>Stat Numeral (Data Dispatch)
+          <input type="text" id="txtStat" value="55%" />
+        </label>
+        <label>Source Line
+          <input type="text" id="txtSource" value="Magicbricks Rental Index, JFM 2026" />
+        </label>
+        <label>CTA Footer
+          <input type="text" id="txtCta" value="Save for your next move." />
+        </label>
+      </div>
+
+      <div class="section">
+        <h2>Typography Adjustment</h2>
+        <label><span class="range-row"><span>Headline Scale</span><span class="range-val" id="valHScale">1.00</span></span>
+          <input type="range" id="hScale" min="0.72" max="1.25" step="0.02" value="1.0" />
+        </label>
+        <label><span class="range-row"><span>Vertical Offset</span><span class="range-val" id="valOffY">0px</span></span>
+          <input type="range" id="offsetY" min="-160" max="120" step="4" value="0" />
+        </label>
+      </div>
+
+      <div class="section">
+        <h2>Exported Design Spec JSON</h2>
+        <textarea id="jsonPreview" class="json-out" readonly></textarea>
+      </div>
+    </aside>
+  </div>
+
+  <p id="statusMsg" role="status" class="sr-only"></p>
+
+  <script>
+    const state = {
+      aspect_ratio: '4:5',
+      archetype: 'cover',
+      theme: 'photo_bleed',
+      show_frame: true,
+      show_safe_zones: false,
+      photo: {
+        src: '../assets/raw/hero-balcony.jpg',
+        focal_x: 62,
+        focal_y: 55,
+        zoom: 1.04,
+        brightness: 98,
+        contrast: 106,
+        saturation: 94,
+        warmth: 6,
+        vignette: 0.34,
+        grain: 0.055,
+        scrim_opacity: 0.62
+      },
+      text: {
+        brand_name: 'AANGAN STUDIO',
+        kicker: 'ISSUE 01 / DISPATCH',
+        eyebrow: 'PORTABLE BALCONY ARCHITECTURE',
+        headline: 'Somewhere between *filter coffee* and the morning rush.',
+        subline: 'Teak decking, washable linen, and terracotta vessels — built to pack cleanly when your lease ends.',
+        stat: '55%',
+        stat_label: 'Semi-furnished share of urban Indian rental demand.',
+        source: 'Magicbricks Rental Index, JFM 2026',
+        badge: 'REEL / 00:18',
+        cta: 'Save for your next move.',
+        folio: '@aanganstudio',
+        poll_a: 'Teak Slats + Linen',
+        poll_b: 'Terracotta + Cane',
+        offset_y: 0,
+        headline_scale: 1.0
+      },
+      callout_pins: [
+        { num: '01', x: 42, y: 78, label: 'Interlocking Teak Deck', note: 'Clicks flat, lifts cleanly' },
+        { num: '02', x: 74, y: 58, label: 'Washable Linen Sofa', note: 'Weather-ready slipcovers' },
+        { num: '03', x: 52, y: 46, label: 'Terracotta Vessels', note: 'Lightweight drainage trays' }
+      ]
+    };
+
+    const THEMES = {
+      ivory: { bg: '#F7F5EF', fg: '#111714', muted: '#4E534A', accent: '#8E5A42', rule: '#D8D1C4' },
+      sand: { bg: '#E8E1D5', fg: '#111714', muted: '#4E534A', accent: '#8E5A42', rule: 'rgba(37,40,34,0.18)' },
+      forest: { bg: '#183D32', fg: '#F7F5EF', muted: '#D9DFD3', accent: '#A5B39B', rule: 'rgba(247,245,239,0.24)' },
+      photo_bleed: { bg: '#111714', fg: '#F7F5EF', muted: 'rgba(247,245,239,0.84)', accent: '#D9DFD3', rule: 'rgba(247,245,239,0.34)' }
+    };
+
+    const artboard = document.getElementById('artboard');
+    const scaler = document.getElementById('scaler');
+    const jsonPreview = document.getElementById('jsonPreview');
+    const statusMsg = document.getElementById('statusMsg');
+
+    function esc(s) {
+      return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+    function fmt(s) {
+      return esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+    }
+    function imgFilter() {
+      const p = state.photo;
+      return `brightness(${p.brightness}%) contrast(${p.contrast}%) saturate(${p.saturation}%) sepia(${(p.warmth * 0.6).toFixed(1)}%)`;
+    }
+    function imgStyle() {
+      const p = state.photo;
+      return `object-position:${p.focal_x}% ${p.focal_y}%;transform:scale(${p.zoom});transform-origin:${p.focal_x}% ${p.focal_y}%;filter:${imgFilter()};`;
+    }
+
+    function fitStage() {
+      const wrap = document.querySelector('.stage-wrap');
+      const w = state.aspect_ratio === '9:16' ? 1080 : 1080;
+      const h = state.aspect_ratio === '9:16' ? 1920 : 1350;
+      artboard.style.width = w + 'px';
+      artboard.style.height = h + 'px';
+      const maxW = wrap.clientWidth - 48;
+      const maxH = wrap.clientHeight - 64;
+      const scale = Math.min(maxW / w, maxH / h, 0.56);
+      scaler.style.width = w + 'px';
+      scaler.style.height = h + 'px';
+      scaler.style.transform = `scale(${scale})`;
+    }
+
+    function render() {
+      const t = THEMES[state.theme] || THEMES.ivory;
+      const is916 = state.aspect_ratio === '9:16';
+      const p = state.photo;
+      const tx = state.text;
+      const scrimVal = p.scrim_opacity;
+      const warmTint = Math.max(0, p.warmth * 0.008).toFixed(3);
+      const frameCls = state.show_frame ? 'framed' : '';
+      let html = '';
+
+      if (state.archetype === 'cover' || state.archetype === 'reel_cover' || state.archetype === 'story_poll') {
+        const hs = Math.round((is916 ? 82 : 74) * tx.headline_scale);
+        const pad = is916 ? '210px 72px 305px 72px' : '62px 66px';
+        html = `
+          <div class="bleed-bg" id="panTarget">
+            <img class="art-img" src="${esc(p.src)}" style="${imgStyle()}" alt="" />
+            <div class="warmth-wash" style="opacity:${warmTint};"></div>
+            <div class="vignette" style="opacity:${p.vignette};"></div>
+            <div class="scrim" style="background:linear-gradient(180deg, rgba(17,23,20,${scrimVal*0.6}) 0%, rgba(17,23,20,0.08) 34%, rgba(17,23,20,${scrimVal*1.12}) 100%);"></div>
+          </div>
+          <div class="shell ${frameCls}" style="padding:${pad};color:#F7F5EF;--rule:rgba(247,245,239,0.34);">
+            <header class="masthead"><strong>${esc(tx.brand_name)}</strong><span>${esc(state.archetype === 'reel_cover' ? tx.badge : tx.kicker)}</span></header>
+            <div style="transform:translateY(${tx.offset_y}px);${state.archetype === 'cover' ? '' : 'margin:auto 0;'}">
+              <p class="eyebrow" style="color:#D9DFD3;">${esc(tx.eyebrow)}</p>
+              <h1 class="display" style="font-size:${hs}px;color:#F7F5EF;">${fmt(tx.headline)}</h1>
+              <p class="subline" style="color:rgba(247,245,239,0.88);max-width:88%;">${fmt(tx.subline)}</p>
+              ${state.archetype === 'story_poll' ? `
+                <div style="margin-top:40px;border:1px solid rgba(247,245,239,0.42);background:rgba(17,23,20,0.58);padding:24px;">
+                  <div style="font-size:12px;letter-spacing:0.2em;color:#D9DFD3;margin-bottom:14px;">READER POLL — PLACE NATIVE STICKER HERE</div>
+                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+                    <div style="background:rgba(247,245,239,0.92);color:#111714;padding:18px;font-weight:500;">${esc(tx.poll_a)}</div>
+                    <div style="background:rgba(247,245,239,0.92);color:#111714;padding:18px;font-weight:500;">${esc(tx.poll_b)}</div>
+                  </div>
+                </div>` : ''}
+            </div>
+            <footer class="folio"><span>${esc(tx.cta)}</span><span>${esc(tx.folio)}</span></footer>
+          </div>`;
+      } else if (state.archetype === 'split_editorial') {
+        const hs = Math.round((is916 ? 60 : 54) * tx.headline_scale);
+        html = `
+          <div style="width:100%;height:100%;display:flex;flex-direction:column;background:${t.bg};color:${t.fg};--rule:${t.rule};">
+            <div id="panTarget" class="bleed-bg" style="position:relative;height:57%;inset:auto;">
+              <img class="art-img" src="${esc(p.src)}" style="${imgStyle()}" alt="" />
+              <div class="warmth-wash" style="opacity:${warmTint};"></div>
+            </div>
+            <div style="flex:1;padding:38px 66px 46px;display:flex;flex-direction:column;justify-content:space-between;border-top:1px solid ${t.rule};">
+              <header class="masthead"><strong>${esc(tx.brand_name)}</strong><span>${esc(tx.kicker)}</span></header>
+              <div style="transform:translateY(${tx.offset_y}px);">
+                <p class="eyebrow" style="color:${t.accent};">${esc(tx.eyebrow)}</p>
+                <h1 class="display" style="font-size:${hs}px;">${fmt(tx.headline)}</h1>
+                <p class="subline" style="color:${t.muted};">${fmt(tx.subline)}</p>
+              </div>
+              <footer class="folio"><span>${esc(tx.cta)}</span><span>${esc(tx.folio)}</span></footer>
+            </div>
+          </div>`;
+      } else if (state.archetype === 'data_dispatch') {
+        const hs = Math.round(46 * tx.headline_scale);
+        html = `
+          <div class="shell ${frameCls}" style="background:${t.bg};color:${t.fg};--rule:${t.rule};padding:66px 70px;pointer-events:auto;">
+            <header class="masthead"><strong>${esc(tx.brand_name)}</strong><span>${esc(tx.kicker)}</span></header>
+            <div style="transform:translateY(${tx.offset_y}px);display:flex;flex-direction:column;gap:20px;margin:auto 0;">
+              <div style="display:flex;align-items:flex-end;gap:30px;">
+                <span style="font-family:'Cormorant Garamond',serif;font-size:158px;line-height:0.84;color:${t.accent};">${esc(tx.stat)}</span>
+                <p style="font-size:19px;line-height:1.4;color:${t.muted};padding-bottom:10px;max-width:480px;">${esc(tx.stat_label)}</p>
+              </div>
+              <div style="height:1px;background:${t.rule};"></div>
+              <h1 class="display" style="font-size:${hs}px;">${fmt(tx.headline)}</h1>
+              <p class="subline" style="color:${t.muted};margin-top:0;">${fmt(tx.subline)}</p>
+              <div id="panTarget" style="height:${is916 ? '420px' : '310px'};overflow:hidden;border:1px solid ${t.rule};position:relative;cursor:grab;">
+                <img class="art-img" src="${esc(p.src)}" style="${imgStyle()}" alt="" />
+              </div>
+              <p style="font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:${t.muted};">SOURCE: ${esc(tx.source)}</p>
+            </div>
+            <footer class="folio"><span>${esc(tx.cta)}</span><span>${esc(tx.folio)}</span></footer>
+          </div>`;
+      } else if (state.archetype === 'material_plate') {
+        const hs = Math.round(44 * tx.headline_scale);
+        const pinsHtml = state.callout_pins.map((pin, idx) => `
+          <div class="drag-pin" data-pin="${idx}" style="left:${pin.x}%;top:${pin.y}%;">
+            <span class="dot">${esc(pin.num)}</span>
+            <span class="tag">${esc(pin.label)}</span>
+          </div>`).join('');
+        const legend = state.callout_pins.map(pin => `
+          <div style="border-top:1px solid ${t.rule};padding-top:8px;display:flex;gap:10px;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:22px;color:${t.accent};">${esc(pin.num)}</span>
+            <div><div style="font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;">${esc(pin.label)}</div><div style="font-size:13px;opacity:0.78;">${esc(pin.note)}</div></div>
+          </div>`).join('');
+        html = `
+          <div style="width:100%;height:100%;display:flex;flex-direction:column;background:${t.bg};color:${t.fg};--rule:${t.rule};">
+            <header class="masthead" style="padding:32px 56px 18px;"><strong>${esc(tx.brand_name)}</strong><span>${esc(tx.kicker)}</span></header>
+            <div id="panTarget" style="position:relative;height:62%;overflow:hidden;cursor:grab;">
+              <img class="art-img" src="${esc(p.src)}" style="${imgStyle()}" alt="" />
+              ${pinsHtml}
+            </div>
+            <div style="flex:1;padding:26px 56px 32px;display:flex;flex-direction:column;justify-content:space-between;border-top:1px solid ${t.rule};">
+              <div>
+                <p class="eyebrow" style="color:${t.accent};margin-bottom:8px;">${esc(tx.eyebrow)}</p>
+                <h1 class="display" style="font-size:${hs}px;">${fmt(tx.headline)}</h1>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;">${legend}</div>
+              <footer class="folio" style="margin-top:12px;padding-top:12px;"><span>${esc(tx.cta)}</span><span>${esc(tx.folio)}</span></footer>
+            </div>
+          </div>`;
+      }
+
+      if (state.show_safe_zones && is916) {
+        html += `
+          <div class="safe-overlay" style="top:0;left:0;right:0;height:200px;">TOP UI SAFE ZONE</div>
+          <div class="safe-overlay" style="bottom:0;left:0;right:0;height:300px;">BOTTOM CAPTION / REPLY BAR</div>
+          <div class="safe-overlay" style="top:200px;bottom:300px;right:0;width:110px;">REEL<br/>ICONS</div>`;
+      }
+      html += `<div class="grain-layer" style="opacity:${p.grain};"></div>`;
+      artboard.innerHTML = html;
+
+      const exportSpec = JSON.parse(JSON.stringify(state));
+      if (exportSpec.photo.src.startsWith('../assets/')) {
+        exportSpec.photo.src = exportSpec.photo.src.replace(/^\.\.\//, '');
+      }
+      jsonPreview.value = JSON.stringify(exportSpec, null, 2);
+      bindDragHandlers();
+      fitStage();
+    }
+
+    function bindDragHandlers() {
+      const panTarget = document.getElementById('panTarget');
+      if (panTarget) {
+        let panning = false, startX = 0, startY = 0, baseFx = 50, baseFy = 50;
+        panTarget.addEventListener('pointerdown', (e) => {
+          if (e.target.closest('.drag-pin')) return;
+          panning = true;
+          startX = e.clientX; startY = e.clientY;
+          baseFx = state.photo.focal_x; baseFy = state.photo.focal_y;
+          panTarget.setPointerCapture(e.pointerId);
+        });
+        panTarget.addEventListener('pointermove', (e) => {
+          if (!panning) return;
+          const dx = (e.clientX - startX) * -0.18;
+          const dy = (e.clientY - startY) * -0.18;
+          state.photo.focal_x = Math.max(0, Math.min(100, Math.round(baseFx + dx)));
+          state.photo.focal_y = Math.max(0, Math.min(100, Math.round(baseFy + dy)));
+          syncSliders();
+          render();
+        });
+        panTarget.addEventListener('pointerup', () => { panning = false; });
+      }
+
+      document.querySelectorAll('.drag-pin').forEach((el) => {
+        el.addEventListener('pointerdown', (e) => {
+          e.stopPropagation();
+          const idx = Number(el.dataset.pin);
+          const stageRect = el.parentElement.getBoundingClientRect();
+          const move = (ev) => {
+            const x = ((ev.clientX - stageRect.left) / stageRect.width) * 100;
+            const y = ((ev.clientY - stageRect.top) / stageRect.height) * 100;
+            state.callout_pins[idx].x = Math.max(5, Math.min(95, Math.round(x)));
+            state.callout_pins[idx].y = Math.max(8, Math.min(92, Math.round(y)));
+            render();
+          };
+          const up = () => {
+            window.removeEventListener('pointermove', move);
+            window.removeEventListener('pointerup', up);
+          };
+          window.addEventListener('pointermove', move);
+          window.addEventListener('pointerup', up);
+        });
+      });
+    }
+
+    function syncSliders() {
+      document.getElementById('focalX').value = state.photo.focal_x;
+      document.getElementById('valFx').textContent = state.photo.focal_x + '%';
+      document.getElementById('focalY').value = state.photo.focal_y;
+      document.getElementById('valFy').textContent = state.photo.focal_y + '%';
+      document.getElementById('zoom').value = state.photo.zoom;
+      document.getElementById('valZoom').textContent = Number(state.photo.zoom).toFixed(2) + 'x';
+      document.getElementById('brightness').value = state.photo.brightness;
+      document.getElementById('valBri').textContent = state.photo.brightness + '%';
+      document.getElementById('contrast').value = state.photo.contrast;
+      document.getElementById('valCon').textContent = state.photo.contrast + '%';
+      document.getElementById('saturation').value = state.photo.saturation;
+      document.getElementById('valSat').textContent = state.photo.saturation + '%';
+      document.getElementById('warmth').value = state.photo.warmth;
+      document.getElementById('valWarm').textContent = state.photo.warmth;
+      document.getElementById('scrim').value = state.photo.scrim_opacity;
+      document.getElementById('valScrim').textContent = Number(state.photo.scrim_opacity).toFixed(2);
+      document.getElementById('grain').value = state.photo.grain;
+      document.getElementById('valGrain').textContent = Number(state.photo.grain).toFixed(3);
+    }
+
+    const bind = (id, fn) => document.getElementById(id).addEventListener('input', (e) => { fn(e.target.value); syncSliders(); render(); });
+    bind('archetype', v => { state.archetype = v; if (v === 'story_poll' || v === 'reel_cover') { state.aspect_ratio = '9:16'; document.getElementById('btn916').setAttribute('aria-pressed','true'); document.getElementById('btn45').setAttribute('aria-pressed','false'); } });
+    bind('theme', v => state.theme = v);
+    bind('photoSelect', v => state.photo.src = v);
+    bind('zoom', v => state.photo.zoom = parseFloat(v));
+    bind('focalX', v => state.photo.focal_x = parseInt(v, 10));
+    bind('focalY', v => state.photo.focal_y = parseInt(v, 10));
+    bind('brightness', v => state.photo.brightness = parseInt(v, 10));
+    bind('contrast', v => state.photo.contrast = parseInt(v, 10));
+    bind('saturation', v => state.photo.saturation = parseInt(v, 10));
+    bind('warmth', v => state.photo.warmth = parseInt(v, 10));
+    bind('scrim', v => state.photo.scrim_opacity = parseFloat(v));
+    bind('grain', v => state.photo.grain = parseFloat(v));
+    bind('txtKicker', v => state.text.kicker = v);
+    bind('txtEyebrow', v => state.text.eyebrow = v);
+    bind('txtHeadline', v => state.text.headline = v);
+    bind('txtSubline', v => state.text.subline = v);
+    bind('txtStat', v => state.text.stat = v);
+    bind('txtSource', v => state.text.source = v);
+    bind('txtCta', v => state.text.cta = v);
+    bind('hScale', v => { state.text.headline_scale = parseFloat(v); document.getElementById('valHScale').textContent = parseFloat(v).toFixed(2); });
+    bind('offsetY', v => { state.text.offset_y = parseInt(v, 10); document.getElementById('valOffY').textContent = v + 'px'; });
+
+    document.getElementById('photoUpload').addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => { state.photo.src = reader.result; render(); statusMsg.textContent = 'Custom photo loaded'; };
+      reader.readAsDataURL(file);
+    });
+
+    document.querySelectorAll('[data-preset]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const p = btn.dataset.preset;
+        if (p === 'editorial') Object.assign(state.photo, { brightness: 98, contrast: 108, saturation: 90, warmth: 8, grain: 0.06 });
+        if (p === 'bluehour') Object.assign(state.photo, { brightness: 96, contrast: 112, saturation: 102, warmth: 2, scrim_opacity: 0.68 });
+        if (p === 'crisp') Object.assign(state.photo, { brightness: 103, contrast: 104, saturation: 96, warmth: 3, grain: 0.03 });
+        if (p === 'reset') Object.assign(state.photo, { zoom: 1, focal_x: 50, focal_y: 50, brightness: 100, contrast: 100, saturation: 100, warmth: 0, grain: 0.04, scrim_opacity: 0.6 });
+        syncSliders(); render();
+        statusMsg.textContent = 'Applied preset ' + p;
+      });
+    });
+
+    document.getElementById('btn45').addEventListener('click', () => {
+      state.aspect_ratio = '4:5';
+      document.getElementById('btn45').setAttribute('aria-pressed', 'true');
+      document.getElementById('btn916').setAttribute('aria-pressed', 'false');
+      render();
+    });
+    document.getElementById('btn916').addEventListener('click', () => {
+      state.aspect_ratio = '9:16';
+      document.getElementById('btn916').setAttribute('aria-pressed', 'true');
+      document.getElementById('btn45').setAttribute('aria-pressed', 'false');
+      render();
+    });
+    document.getElementById('btnFrame').addEventListener('click', (e) => {
+      state.show_frame = !state.show_frame;
+      e.currentTarget.setAttribute('aria-pressed', String(state.show_frame));
+      render();
+    });
+    document.getElementById('btnSafe').addEventListener('click', (e) => {
+      state.show_safe_zones = !state.show_safe_zones;
+      e.currentTarget.setAttribute('aria-pressed', String(state.show_safe_zones));
+      render();
+    });
+    document.getElementById('btnCopySpec').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(jsonPreview.value);
+        statusMsg.textContent = 'Design spec copied to clipboard';
+      } catch {
+        statusMsg.textContent = 'Copy failed';
+      }
+    });
+    document.getElementById('btnDownloadSpec').addEventListener('click', () => {
+      const blob = new Blob([jsonPreview.value], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `aangan-design-spec-${state.archetype}.json`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+      statusMsg.textContent = 'Design spec downloaded';
+    });
+
+    window.addEventListener('resize', fitStage);
+    syncSliders();
+    render();
+  </script>
+</body>
+</html>

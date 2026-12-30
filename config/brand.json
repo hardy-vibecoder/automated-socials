@@ -1,0 +1,76 @@
+{
+  "brand": {
+    "name": "Aangan Studio",
+    "handle": "@aanganstudio",
+    "website": "https://aangan-seven.vercel.app/",
+    "tagline": "Balcony living, treated like a private retreat.",
+    "positioning": "Editorial Traveller-magazine aesthetic for Tier 1 Indian apartments. We turn overlooked 50 sq. ft. balconies into serene coffee corners, botanical sanctuaries, and evening lounges using modular, portable decor that moves with you from one property to the next.",
+    "audience": {
+      "tier": "Tier 1 urban India (Mumbai, Bengaluru, Delhi NCR, Pune, Hyderabad)",
+      "profile": "Design-conscious homeowners and long-term renters in high-rise apartments who value calm luxury, portability, and low-friction makeovers.",
+      "pain_points": [
+        "Renters hesitate to invest in permanent balcony renovations they cannot take when moving.",
+        "Compact 50 sq. ft. Indian balconies often become utility clutter zones.",
+        "Lack of cohesive, weather-ready styling that feels like a boutique resort."
+      ]
+    },
+    "voice": {
+      "tone": "Refined, editorial, architectural, understated, culturally grounded",
+      "style": "Conde Nast Traveller meets Architectural Digest India. Short rhythmic sentences, vivid tactile imagery, smart data-led hooks.",
+      "rules": [
+        "Zero emojis in UI chrome, overlays, or default copy.",
+        "No exclamation-heavy sales hype or generic hashtag spam.",
+        "Ground stories in real urban Indian living facts, then bridge effortlessly to modular balcony living."
+      ]
+    },
+    "price_tier": "Premium fixed-scope packages (portable, renter-friendly modular systems)"
+  },
+  "visual_system": {
+    "colors": {
+      "forest": "#183D32",
+      "forest_dark": "#112D25",
+      "ivory": "#F7F5EF",
+      "sand": "#E8E1D5",
+      "stone": "#D8D1C4",
+      "terracotta": "#8E5A42",
+      "sage": "#A5B39B",
+      "sage_tint": "#D9DFD3",
+      "charcoal": "#252822",
+      "obsidian": "#111714",
+      "muted": "#4E534A",
+      "caption_muted": "#676C62"
+    },
+    "typography": {
+      "display_font": "Cormorant Garamond",
+      "body_font": "DM Sans",
+      "google_fonts_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap"
+    },
+    "vibe": "Teak decking, ivory linen, weathered terracotta, layered tropical greenery, editorial margins, hairline dividers, quiet architectural authority."
+  },
+  "schedule": {
+    "cadence": "daily",
+    "posts_per_week": 7,
+    "timezone": "Asia/Kolkata",
+    "peak_hours_ist": ["08:30", "19:30"],
+    "aspect_ratios": ["4:5", "9:16"],
+    "weekly_pillars": {
+      "monday": "Urban Dispatch (data/news hook on Indian apartment living)",
+      "tuesday": "Portable Design System (modular piece breakdown)",
+      "wednesday": "50 Sq. Ft. Challenge (community balcony prompt)",
+      "thursday": "Before & After Editorial (surreal calm transformation)",
+      "friday": "Evening Light Reel (Higgsfield AI video concept + audio note)",
+      "saturday": "Weekend Coffee Ritual (slow-living Traveller magazine frame)",
+      "sunday": "Ask Aangan / Story Series (interactive poll & design note)"
+    }
+  },
+  "media": {
+    "raw_dir": "assets/raw",
+    "rendered_dir": "assets/rendered",
+    "queue_dir": "content/queue",
+    "source": "local_github",
+    "reels_pipeline": {
+      "video_tool": "Higgsfield",
+      "voiceover_tool": "ElevenLabs (optional fallback only when dialogue/narration requires studio-grade voiceover; ambient foley/music can come directly from Higgsfield)"
+    }
+  }
+}

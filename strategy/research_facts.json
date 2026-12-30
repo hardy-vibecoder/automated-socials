@@ -1,0 +1,66 @@
+{
+  "updated_at": "2026-12-30",
+  "note": "Verified urban Indian housing, rental, and luxury apartment statistics for Urban Dispatch storytelling. Always cite the source cleanly on data cards and never invent statistics.",
+  "facts": [
+    {
+      "id": "mb-semi-furnished-55",
+      "stat": "55%",
+      "headline": "More than half of India's urban rental demand is for semi-furnished flats.",
+      "detail": "Magicbricks' Rental Index (JFM 2026) shows semi-furnished homes account for 55% of demand — meaning most renters inherit bare concrete balconies they cannot permanently remodel.",
+      "source": "Magicbricks Rental Index, JFM 2026",
+      "aangan_bridge": "Portable teak decking, rail planters, and modular linen seating turn a semi-furnished balcony into a retreat without touching the landlord's deposit.",
+      "recommended_pillar": "Urban Dispatch",
+      "recommended_archetype": "data_dispatch"
+    },
+    {
+      "id": "anarock-flat-size-17",
+      "stat": "+17%",
+      "headline": "Average flat sizes across India's top 7 cities jumped 17% in two years — yet Mumbai still averages 904 sq. ft.",
+      "detail": "ANAROCK data shows top-7 city flats grew from 1,420 sq. ft. (2023) to 1,676 sq. ft. (2025), and 45% post-Covid. Meanwhile, MMR remains compact at 904 sq. ft. — making every square foot of balcony vital living space.",
+      "source": "ANAROCK Group / Fortune India, Feb 2026",
+      "aangan_bridge": "A well-planned 50 sq. ft. balcony adds a genuine extra room for morning coffee and dusk decompression.",
+      "recommended_pillar": "Urban Dispatch",
+      "recommended_archetype": "data_dispatch"
+    },
+    {
+      "id": "mb-rental-surge-16",
+      "stat": "16%",
+      "headline": "Rental demand rose 16% QoQ while supply grew just 4.5% — renters are staying longer and upgrading what they have.",
+      "detail": "Magicbricks AMJ 2026 Rental Index estimates Rs. 7.53 lakh crore in annual residential rental search potential across India, with Greater Noida (+32.5%) and Delhi (+30.6%) leading demand spikes.",
+      "source": "Magicbricks Rental Index, AMJ 2026",
+      "aangan_bridge": "If your apartment is a multi-year chapter rather than a stopover, your balcony deserves furniture designed to move with your next chapter.",
+      "recommended_pillar": "Portable Design System",
+      "recommended_archetype": "data_dispatch"
+    },
+    {
+      "id": "census-urban-rent-31",
+      "stat": "31%",
+      "headline": "Roughly 3 in 10 urban Indian households live in rented homes — and in IT corridors, mobility is even higher.",
+      "detail": "Census of India 2011 baseline recorded ~69% owned and ~31% rented urban households nationwide (vs. 95% owned rural), setting up a massive modern tenant-lifestyle economy in Tier 1 metros.",
+      "source": "Census of India 2011 (MoHUA baseline)",
+      "aangan_bridge": "We engineered zero-drill balcony systems specifically so design-conscious tenants never leave their investment behind.",
+      "recommended_pillar": "Portable Design System",
+      "recommended_archetype": "split_editorial"
+    },
+    {
+      "id": "cre-gurugram-luxury-80",
+      "stat": "+80%",
+      "headline": "Ultra-luxury home sales in Gurugram surged 80% YoY as living spaces become personal sanctuaries.",
+      "detail": "CRE Matrix and India Sotheby's International Realty (Feb 2026) tracked USD 2.73B in Gurugram homes above USD 1.05M in 2025 — reflecting Tier 1 India's appetite for boutique-resort calm at home.",
+      "source": "CRE Matrix & India Sotheby's, Feb 2026",
+      "aangan_bridge": "Resort-grade restraint is no longer exclusive to 5,000 sq. ft. penthouses — our fixed-scope packages bring the same tactile palette to 50 sq. ft.",
+      "recommended_pillar": "Before & After Editorial",
+      "recommended_archetype": "cover"
+    },
+    {
+      "id": "mb-2bhk-45",
+      "stat": "45%",
+      "headline": "2BHK apartments drive 45% of Indian rental demand — and almost all share one narrow 50 sq. ft. balcony.",
+      "detail": "Magicbricks JFM 2026 tracks 2BHK units at 45% of rental demand, ahead of 1BHK (30%) and 3BHK layouts — making compact modular layouts the highest-leverage design format in urban India.",
+      "source": "Magicbricks Rental Index, JFM 2026",
+      "aangan_bridge": "Every Aangan module is dimensioned around India's standard 50 sq. ft. apartment balcony footprint.",
+      "recommended_pillar": "50 Sq. Ft. Challenge",
+      "recommended_archetype": "material_plate"
+    }
+  ]
+}

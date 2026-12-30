@@ -1,0 +1,57 @@
+name: Generate Draft Post
+
+on:
+  schedule:
+    # Daily at 03:00 UTC (08:30 IST)
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+    inputs:
+      pillar:
+        description: "Content pillar for the draft"
+        required: false
+        default: "Urban Dispatch"
+      aspect_ratio:
+        description: "Aspect ratio (4:5 or 9:16)"
+        required: false
+        default: "4:5"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Run multi-agent generation, critic, and layered render loop
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python scripts/loop.py \
+            --pillar "${{ github.event.inputs.pillar || 'Urban Dispatch' }}" \
+            --aspect-ratio "${{ github.event.inputs.aspect_ratio || '4:5' }}" \
+            --use-gemini
+
+      - name: Commit new draft to queue
+        run: |
+          git config user.name "aangan-content-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add content/queue assets/rendered
+          if git diff --staged --quiet; then
+            echo "No new draft changes to commit."
+          else
+            git commit -m "chore(content): add critic-reviewed draft post"
+            git push
+          fi

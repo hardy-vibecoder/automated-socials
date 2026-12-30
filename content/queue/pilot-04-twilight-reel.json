@@ -1,0 +1,98 @@
+{
+  "id": "pilot-04-twilight-reel",
+  "status": "draft",
+  "pillar": "Evening Light Reel",
+  "aspect_ratio": "9:16",
+  "archetype": "reel_cover",
+  "headline": "The city slows down six floors up.",
+  "caption": "The city slows down six floors up.\n\nFluted teak, brass lanterns, and a breeze you do not have to leave home for. Modular lighting designed for Indian evenings.\n\nEvery Aangan piece is curated for compact Tier 1 balconies — installed cleanly in a day and ready to travel to your next address.\n\nWatch with sound on.",
+  "alt_text": "Aangan Studio editorial reel cover showing blue-hour high-rise skyline, fluted teak feature wall, brass candle lanterns.",
+  "hashtags": [
+    "#AanganStudio",
+    "#EveningBalcony",
+    "#MumbaiApartments",
+    "#ArchitecturalCalm"
+  ],
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "reels_pipeline": {
+    "video_tool": "Higgsfield",
+    "duration_seconds": 18,
+    "audio_strategy": "Use Higgsfield native ambient audio (evening breeze, distant city hum, subtle rustling palm leaves). Skip ElevenLabs unless spoken narration is added.",
+    "ai_label": "REQUIRED — tag AI-generated motion clip in Meta publisher before posting.",
+    "storyboard": [
+      "0-3s: Slow push-in across fluted teak and glowing brass lanterns (hook text on frame 1).",
+      "3-10s: Gentle breeze moves palm fronds; twilight skyline lights shimmer.",
+      "10-15s: Subtle pan to travertine table and ivory modular sofa.",
+      "15-18s: Hold serene dusk frame matching opening exposure for seamless loop."
+    ],
+    "higgsfield_prompt": "Slow architectural dolly-in across a luxury Indian high-rise apartment balcony at blue hour. Fluted teak wall, warm cove lighting, glowing brass floor lanterns, travertine coffee table, ivory modular sofa, gentle evening breeze moving tropical palm leaves, crisp city skyline in background. Shot on 35mm cinema lens, subtle film grain, tranquil ambience, zero people, zero text."
+  },
+  "rendered_image": "assets/rendered/pilot-04-twilight-reel-9x16.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-03T19:30:00+05:30",
+  "critic_score": 100,
+  "critic_verdict": "pass",
+  "critic_breakdown": {
+    "brand_voice": 20,
+    "factual_grounding": 15,
+    "algorithm_fit": 15,
+    "ai_compliance": 10,
+    "visual_consistency": 20,
+    "brand_integration": 10,
+    "grid_variety": 10
+  },
+  "agent_trace": [
+    {
+      "round": 1,
+      "score": 100,
+      "verdict": "pass",
+      "issues": []
+    }
+  ],
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "reel_cover",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/work-luxury-makeover.jpg",
+      "focal_x": 50,
+      "focal_y": 52,
+      "zoom": 1.0,
+      "brightness": 98,
+      "contrast": 106,
+      "saturation": 94,
+      "warmth": 2,
+      "vignette": 0.34,
+      "grain": 0.055,
+      "scrim_opacity": 0.68
+    },
+    "secondary_photo": null,
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "ISSUE 05 / BLUE HOUR",
+      "eyebrow": "HIGGSFIELD MOTION STUDY",
+      "headline": "The city slows down *six floors up.*",
+      "subline": "Fluted teak, brass lanterns, and a breeze you do not have to leave home for. Modular lighting designed for Indian evenings.",
+      "stat": "",
+      "stat_label": "",
+      "source": "",
+      "badge": "REEL / 00:18",
+      "cta": "Watch with sound on.",
+      "folio": "@aanganstudio",
+      "poll_a": "Teak Slats + Linen",
+      "poll_b": "Terracotta + Cane",
+      "left_label": "CONFIG A / NARROW",
+      "right_label": "CONFIG B / LOUNGE",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "callout_pins": []
+  },
+  "created_at": "2026-12-30T14:51:54.935693+00:00"
+}

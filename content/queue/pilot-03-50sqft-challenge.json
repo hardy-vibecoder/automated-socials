@@ -1,0 +1,86 @@
+{
+  "id": "pilot-03-50sqft-challenge",
+  "status": "draft",
+  "pillar": "50 Sq. Ft. Challenge",
+  "aspect_ratio": "4:5",
+  "archetype": "split_editorial",
+  "headline": "Even a narrow balcony holds two good chairs and calm.",
+  "caption": "Even a narrow balcony holds two good chairs and calm.\n\nMeasure your balcony tonight. Fold-away cane seating, herb pots off the floor, and a jute runner turn four feet wide into a morning room.\n\nEvery Aangan piece is curated for compact Tier 1 balconies — installed cleanly in a day and ready to travel to your next address.\n\nDM your before photo for our edit.",
+  "alt_text": "Aangan Studio editorial split editorial showing narrow 50 sq ft balcony, folding cane chairs, wall-mounted terracotta herb pots.",
+  "hashtags": [
+    "#AanganStudio",
+    "#50SqFtBalcony",
+    "#SmallBalconyIndia",
+    "#CompactLuxury"
+  ],
+  "source_citation": null,
+  "ai_disclosure_required": false,
+  "reels_pipeline": null,
+  "rendered_image": "assets/rendered/pilot-03-50sqft-challenge-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": "2027-01-02T08:30:00+05:30",
+  "critic_score": 100,
+  "critic_verdict": "pass",
+  "critic_breakdown": {
+    "brand_voice": 20,
+    "factual_grounding": 15,
+    "algorithm_fit": 15,
+    "ai_compliance": 10,
+    "visual_consistency": 20,
+    "brand_integration": 10,
+    "grid_variety": 10
+  },
+  "agent_trace": [
+    {
+      "round": 1,
+      "score": 100,
+      "verdict": "pass",
+      "issues": []
+    }
+  ],
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "split_editorial",
+    "theme": "forest",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/work-compact-apartment.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.0,
+      "brightness": 101,
+      "contrast": 106,
+      "saturation": 94,
+      "warmth": 6,
+      "vignette": 0.18,
+      "grain": 0.055,
+      "scrim_opacity": 0.62
+    },
+    "secondary_photo": null,
+    "text": {
+      "brand_name": "AANGAN STUDIO",
+      "kicker": "ISSUE 03 / CHALLENGE",
+      "eyebrow": "THE 50 SQ. FT. EDIT",
+      "headline": "Even a narrow balcony holds *two good chairs* and calm.",
+      "subline": "Measure your balcony tonight. Fold-away cane seating, herb pots off the floor, and a jute runner turn four feet wide into a morning room.",
+      "stat": "",
+      "stat_label": "",
+      "source": "",
+      "badge": "READER CHALLENGE",
+      "cta": "DM your before photo for our edit.",
+      "folio": "@aanganstudio",
+      "poll_a": "Teak Slats + Linen",
+      "poll_b": "Terracotta + Cane",
+      "left_label": "CONFIG A / NARROW",
+      "right_label": "CONFIG B / LOUNGE",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "callout_pins": []
+  },
+  "created_at": "2026-12-30T14:51:51.382188+00:00"
+}

@@ -1,0 +1,124 @@
+{
+  "assets": [
+    {
+      "file": "assets/raw/hero-balcony.jpg",
+      "width": 1344,
+      "height": 756,
+      "orientation": "wide",
+      "mood": "golden_hour_retreat",
+      "lighting": "warm late afternoon sun",
+      "palette": ["teak", "ivory_linen", "terracotta", "sage", "skyline"],
+      "subjects": ["interlocking teak deck", "modular linen L-sofa", "olive tree in terracotta pot", "brass wall sconce", "Indian high-rise skyline"],
+      "best_archetypes": ["cover", "material_plate", "split_editorial"],
+      "default_focal": {"x": 62, "y": 55}
+    },
+    {
+      "file": "assets/raw/approach-coffee.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "mood": "morning_coffee_ritual",
+      "lighting": "dappled morning shadow on plaster",
+      "palette": ["cane_teak", "travertine", "ivory", "botanical_green"],
+      "subjects": ["cane lounge chair", "travertine side table", "ceramic espresso cup", "monstera & palm", "dappled leaf shadows"],
+      "best_archetypes": ["story_poll", "cover", "split_editorial", "data_dispatch"],
+      "default_focal": {"x": 50, "y": 52}
+    },
+    {
+      "file": "assets/raw/approach-retreat.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "mood": "calm_sanctuary",
+      "lighting": "soft daylight",
+      "palette": ["teak", "ivory", "sage"],
+      "subjects": ["balcony retreat seating", "potted greenery", "soft textiles"],
+      "best_archetypes": ["split_editorial", "data_dispatch", "before_after"],
+      "default_focal": {"x": 50, "y": 50}
+    },
+    {
+      "file": "assets/raw/final-cta-balcony.jpg",
+      "width": 1344,
+      "height": 756,
+      "orientation": "wide",
+      "mood": "evening_warmth",
+      "lighting": "dusk warm architectural glow",
+      "palette": ["teak", "warm_amber", "charcoal", "greenery"],
+      "subjects": ["full balcony lounge", "warm sconce lighting", "city backdrop"],
+      "best_archetypes": ["cover", "reel_cover", "split_editorial"],
+      "default_focal": {"x": 54, "y": 52}
+    },
+    {
+      "file": "assets/raw/work-compact-apartment.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "mood": "compact_urban_smart",
+      "lighting": "bright overcast daylight",
+      "palette": ["terracotta", "jute", "warm_wood", "sage", "concrete"],
+      "subjects": ["narrow 50 sq ft balcony", "folding cane chairs", "wall-mounted terracotta herb pots", "jute runner", "rail planter boxes"],
+      "best_archetypes": ["cover", "story_poll", "material_plate", "before_after"],
+      "default_focal": {"x": 50, "y": 56}
+    },
+    {
+      "file": "assets/raw/work-cozy-lounge.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "mood": "intimate_lounge",
+      "lighting": "warm evening light",
+      "palette": ["linen", "teak", "terracotta"],
+      "subjects": ["cozy lounge setup", "cushions", "low table", "greenery"],
+      "best_archetypes": ["split_editorial", "data_dispatch", "cover"],
+      "default_focal": {"x": 50, "y": 50}
+    },
+    {
+      "file": "assets/raw/work-green-garden.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "mood": "botanical_vertical_wall",
+      "lighting": "diffused morning light",
+      "palette": ["deep_forest", "slatted_teak", "terracotta", "brass"],
+      "subjects": ["vertical fern garden wall", "fluted teak slats", "wooden bench", "brass watering can", "terracotta pots"],
+      "best_archetypes": ["cover", "story_poll", "reel_cover", "split_editorial"],
+      "default_focal": {"x": 52, "y": 50}
+    },
+    {
+      "file": "assets/raw/work-luxury-makeover.jpg",
+      "width": 1344,
+      "height": 756,
+      "orientation": "wide",
+      "mood": "twilight_luxury_editorial",
+      "lighting": "blue hour skyline with warm cove LED and brass lanterns",
+      "palette": ["cobalt_dusk", "fluted_teak", "travertine", "brass", "ivory"],
+      "subjects": ["blue-hour high-rise skyline", "fluted teak feature wall", "brass candle lanterns", "travertine coffee table", "ivory modular sofa"],
+      "best_archetypes": ["reel_cover", "cover", "material_plate"],
+      "default_focal": {"x": 50, "y": 52}
+    },
+    {
+      "file": "assets/raw/work-modern-minimal.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "mood": "architectural_minimal",
+      "lighting": "clean daylight",
+      "palette": ["stone", "ivory", "charcoal", "sage"],
+      "subjects": ["minimalist balcony layout", "clean lines", "architectural seating"],
+      "best_archetypes": ["data_dispatch", "split_editorial", "before_after"],
+      "default_focal": {"x": 50, "y": 50}
+    },
+    {
+      "file": "assets/raw/work-premium-wooden.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "mood": "teak_craftsmanship",
+      "lighting": "warm natural daylight",
+      "palette": ["teak", "ivory", "forest_green"],
+      "subjects": ["wooden decking", "premium timber detailing", "planter framing"],
+      "best_archetypes": ["material_plate", "split_editorial", "cover"],
+      "default_focal": {"x": 50, "y": 50}
+    }
+  ]
+}
