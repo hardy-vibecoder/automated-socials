@@ -1,6 +1,6 @@
 {
   "id": "pilot-01-urban-dispatch",
-  "status": "approved",
+  "status": "published",
   "pillar": "Urban Dispatch",
   "aspect_ratio": "4:5",
   "archetype": "data_dispatch",
@@ -96,5 +96,16 @@
     ],
     "note": "Use at low volume (10-20%) on photo carousels and coffee-light Stories."
   },
-  "location_tag": "Mumbai, Maharashtra"
+  "location_tag": "Mumbai, Maharashtra",
+  "published_at": "2026-12-30T20:27:21.867Z",
+  "publish_results": {
+    "facebook": {
+      "id": "122102115057601226",
+      "post_id": "1610196415506375_122102115087601226"
+    }
+  },
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/pilot-01-urban-dispatch-4x5.jpg",
+  "publish_errors": {
+    "instagram": "Media ID is not available"
+  }
 }
