@@ -1,6 +1,6 @@
 {
   "id": "pilot-01-urban-dispatch",
-  "status": "published",
+  "status": "approved",
   "pillar": "Urban Dispatch",
   "aspect_ratio": "4:5",
   "archetype": "data_dispatch",
@@ -84,7 +84,7 @@
     "callout_pins": []
   },
   "created_at": "2026-12-30T15:39:08.651792+00:00",
-  "reviewed_at": "2026-12-30T15:53:42.984Z",
+  "reviewed_at": "2026-12-30T20:32:46.327Z",
   "recommended_audio": {
     "track": "peace?",
     "artist": "68+1",
