@@ -73,7 +73,7 @@ export async function listQueueItems(): Promise<{ items: QueueItem[]; canWrite: 
         const parsed = JSON.parse(decoded) as Record<string, unknown>;
         const renderedPath = typeof parsed.rendered_image === "string" ? parsed.rendered_image : null;
         const imageUrl = renderedPath
-          ? `https://raw.githubusercontent.com/${repo}/${branch}/${renderedPath}`
+          ? `/api/media?path=${encodeURIComponent(renderedPath)}`
           : null;
 
         return {
@@ -175,7 +175,7 @@ export async function updateQueueItemStatus(
     ai_disclosure_required: Boolean(parsed.ai_disclosure_required),
     rendered_image: renderedPath,
     image_url: renderedPath
-      ? `https://raw.githubusercontent.com/${repo}/${branch}/${renderedPath}`
+      ? `/api/media?path=${encodeURIComponent(renderedPath)}`
       : null,
     scheduled_for: typeof parsed.scheduled_for === "string" ? parsed.scheduled_for : null,
     critic_score: typeof parsed.critic_score === "number" ? parsed.critic_score : undefined,
