@@ -1,6 +1,6 @@
 {
   "id": "pilot-02-portable-plate",
-  "status": "approved",
+  "status": "published",
   "pillar": "Portable Design System",
   "aspect_ratio": "4:5",
   "archetype": "material_plate",
@@ -129,5 +129,16 @@
     ],
     "note": "Strong fit for slow architectural panning shots and calm balcony reveals."
   },
-  "location_tag": "Bengaluru, Karnataka"
+  "location_tag": "Bengaluru, Karnataka",
+  "published_at": "2026-12-30T20:33:52.254Z",
+  "publish_results": {
+    "instagram": {
+      "id": "18424271272082135"
+    },
+    "facebook": {
+      "id": "122102119161601226",
+      "post_id": "1610196415506375_122102119191601226"
+    }
+  },
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/pilot-02-portable-plate-4x5.jpg"
 }
