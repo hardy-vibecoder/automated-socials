@@ -559,33 +559,33 @@ def build_design_html(spec: Dict[str, Any]) -> str:
       align-items: center;
       padding-bottom: 20px;
       border-bottom: 1px solid var(--rule);
-      font-size: 14px;
-      letter-spacing: 0.22em;
+      font-size: 20px;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
     }}
     .masthead.compact {{
       padding-bottom: 16px;
-      font-size: 13px;
+      font-size: 18px;
     }}
     .brand {{
       font-weight: 600;
-      letter-spacing: 0.24em;
+      letter-spacing: 0.2em;
     }}
     .kicker {{
-      opacity: 0.85;
+      opacity: 0.92;
       font-weight: 500;
     }}
     .eyebrow {{
-      font-size: 14px;
-      letter-spacing: 0.24em;
+      font-size: 20px;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
-      font-weight: 500;
-      margin-bottom: 16px;
+      font-weight: 600;
+      margin-bottom: 14px;
     }}
     h1.display {{
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-weight: 400;
-      line-height: 1.03;
+      font-weight: 500;
+      line-height: 1.04;
       letter-spacing: -0.015em;
     }}
     h1.display em {{
@@ -593,10 +593,10 @@ def build_design_html(spec: Dict[str, Any]) -> str:
       font-weight: 400;
     }}
     .subline {{
-      font-size: 23px;
-      line-height: 1.46;
+      font-size: 29px;
+      line-height: 1.42;
       font-weight: 400;
-      margin-top: 20px;
+      margin-top: 18px;
     }}
     .folio {{
       display: flex;
@@ -604,15 +604,15 @@ def build_design_html(spec: Dict[str, Any]) -> str:
       align-items: center;
       padding-top: 20px;
       border-top: 1px solid var(--rule);
-      font-size: 14px;
-      letter-spacing: 0.16em;
+      font-size: 19px;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      margin-top: 28px;
+      margin-top: 24px;
     }}
     .folio.compact {{
       padding-top: 14px;
-      margin-top: 16px;
-      font-size: 13px;
+      margin-top: 14px;
+      font-size: 17px;
     }}
     .cta {{ font-weight: 500; }}
     .cover-bottom {{
@@ -696,10 +696,10 @@ def build_design_html(spec: Dict[str, Any]) -> str:
       margin-top: 6px;
     }}
     .source-note {{
-      font-size: 13px;
-      letter-spacing: 0.16em;
+      font-size: 18px;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      opacity: 0.8;
+      opacity: 0.9;
     }}
     .plate-canvas {{
       width: 100%;
@@ -708,7 +708,7 @@ def build_design_html(spec: Dict[str, Any]) -> str:
       flex-direction: column;
     }}
     .plate-header {{
-      padding: 34px 56px 20px 56px;
+      padding: 32px 52px 18px 52px;
       border-bottom: 1px solid var(--rule);
     }}
     .plate-stage {{
@@ -726,32 +726,33 @@ def build_design_html(spec: Dict[str, Any]) -> str:
       display: flex;
       align-items: center;
       justify-content: center;
-      width: 34px;
-      height: 34px;
+      width: 42px;
+      height: 42px;
       border-radius: 999px;
       background: {PALETTE['ivory']};
       color: {PALETTE['forest']};
-      font-size: 12px;
+      font-size: 16px;
       font-weight: 600;
-      letter-spacing: 0.08em;
-      border: 1px solid {PALETTE['forest']};
+      letter-spacing: 0.04em;
+      border: 2px solid {PALETTE['forest']};
     }}
     .pin-label {{
       position: absolute;
       top: 50%;
       transform: translateY(-50%);
       white-space: nowrap;
-      padding: 5px 11px;
-      background: rgba(17,23,20,0.78);
+      padding: 7px 14px;
+      background: rgba(17,23,20,0.86);
       color: {PALETTE['ivory']};
-      font-size: 12px;
-      letter-spacing: 0.14em;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      border: 1px solid rgba(247,245,239,0.28);
+      border: 1px solid rgba(247,245,239,0.34);
     }}
     .plate-footer {{
       flex: 1;
-      padding: 28px 56px 34px 56px;
+      padding: 24px 52px 28px 52px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -760,31 +761,31 @@ def build_design_html(spec: Dict[str, Any]) -> str:
     .legend-grid {{
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px 28px;
-      margin-top: 16px;
+      gap: 12px 26px;
+      margin-top: 12px;
     }}
     .legend-item {{
       display: flex;
       gap: 12px;
       align-items: baseline;
       border-top: 1px solid var(--rule);
-      padding-top: 10px;
+      padding-top: 8px;
     }}
     .legend-num {{
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 24px;
+      font-size: 26px;
       font-weight: 600;
     }}
     .legend-item strong {{
       display: block;
-      font-size: 14px;
+      font-size: 17px;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
     }}
     .legend-item span {{
       display: block;
-      font-size: 14px;
-      opacity: 0.78;
+      font-size: 16px;
+      opacity: 0.84;
       margin-top: 2px;
     }}
     .ba-header {{
