@@ -10,6 +10,14 @@ on:
         description: "Run in dry-run mode (true/false)"
         required: false
         default: "true"
+      post_id:
+        description: "Optional specific post ID to publish"
+        required: false
+        default: ""
+      limit:
+        description: "Max posts to publish in this run"
+        required: false
+        default: "1"
 
 permissions:
   contents: write
@@ -37,16 +45,22 @@ jobs:
           PUBLIC_MEDIA_BASE_URL: ${{ secrets.PUBLIC_MEDIA_BASE_URL }}
         run: |
           DRY_RUN="${{ github.event.inputs.dry_run }}"
+          POST_ID="${{ github.event.inputs.post_id }}"
+          LIMIT="${{ github.event.inputs.limit || '1' }}"
+          EXTRA=""
+          if [ -n "$POST_ID" ]; then
+            EXTRA="--post-id $POST_ID"
+          fi
           if [ "$DRY_RUN" = "true" ] || [ -z "$META_ACCESS_TOKEN" ]; then
-            python scripts/publish.py --dry-run
+            python scripts/publish.py --dry-run --limit "$LIMIT" $EXTRA
           else
-            python scripts/publish.py
+            python scripts/publish.py --limit "$LIMIT" $EXTRA
           fi
 
       - name: Commit published status updates
         run: |
-          git config user.name "aangan-content-bot"
-          git config user.email "bot@users.noreply.github.com"
+          git config user.name "hardy-vibecoder"
+          git config user.email "amanmauryaftp90@gmail.com"
           git add content/queue
           if git diff --staged --quiet; then
             echo "No status updates to commit."

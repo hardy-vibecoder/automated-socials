@@ -920,6 +920,15 @@ def render_design_spec(spec: Dict[str, Any], out_path: Path) -> Path:
             page.wait_for_timeout(350)
             page.screenshot(path=str(out_path), full_page=False)
             browser.close()
+        try:
+            from PIL import Image
+
+            jpg_path = out_path.with_suffix(".jpg")
+            Image.open(out_path).convert("RGB").save(
+                jpg_path, "JPEG", quality=95, subsampling=0, optimize=True
+            )
+        except Exception:
+            pass
     finally:
         if temp_html.exists():
             temp_html.unlink()
