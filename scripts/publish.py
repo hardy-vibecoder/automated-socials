@@ -160,6 +160,23 @@ def publish_to_instagram(
     _raise_with_body(create_resp, "Instagram media container create")
     creation_id = create_resp.json()["id"]
 
+    # Wait for Instagram to finish fetching & processing the image container
+    import time
+
+    for _ in range(12):
+        time.sleep(2.5)
+        st = requests.get(
+            f"{GRAPH_BASE}/{creation_id}",
+            params={"fields": "status_code,status", "access_token": access_token},
+            timeout=20,
+        )
+        if st.status_code == 200:
+            code = (st.json() or {}).get("status_code")
+            if code == "FINISHED":
+                break
+            if code == "ERROR":
+                raise RuntimeError((st.json() or {}).get("status", "Instagram media processing failed."))
+
     publish_resp = requests.post(
         f"{GRAPH_BASE}/{ig_user_id}/media_publish",
         data={

@@ -104,5 +104,7 @@
       "id": "18116624579295589"
     }
   },
-  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/pilot-05-sunday-story-9x16.jpg"
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/pilot-05-sunday-story-9x16.jpg",
+  "format": "story",
+  "highlight_group": "Dispatches"
 }

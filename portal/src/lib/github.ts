@@ -24,6 +24,9 @@ export interface QueueItem {
   rendered_image?: string | null;
   image_url?: string | null;
   scheduled_for?: string | null;
+  published_at?: string | null;
+  publish_results?: Record<string, unknown>;
+  publish_errors?: Record<string, string>;
   critic_score?: number;
   critic_verdict?: string;
   raw: Record<string, unknown>;
@@ -61,6 +64,11 @@ function mapItem(
     ? `/api/media?path=${encodeURIComponent(renderedPath)}`
     : null;
 
+  const rawErrors =
+    parsed.publish_errors && typeof parsed.publish_errors === "object"
+      ? (parsed.publish_errors as Record<string, string>)
+      : undefined;
+
   return {
     id: String(parsed.id || entryName.replace(/\.json$/, "")),
     path: entryPath,
@@ -82,6 +90,12 @@ function mapItem(
     rendered_image: renderedPath,
     image_url: imageUrl,
     scheduled_for: typeof parsed.scheduled_for === "string" ? parsed.scheduled_for : null,
+    published_at: typeof parsed.published_at === "string" ? parsed.published_at : null,
+    publish_results:
+      parsed.publish_results && typeof parsed.publish_results === "object"
+        ? (parsed.publish_results as Record<string, unknown>)
+        : undefined,
+    publish_errors: rawErrors && Object.keys(rawErrors).length > 0 ? rawErrors : undefined,
     critic_score: typeof parsed.critic_score === "number" ? parsed.critic_score : undefined,
     critic_verdict: typeof parsed.critic_verdict === "string" ? parsed.critic_verdict : undefined,
     raw: parsed,
@@ -96,7 +110,7 @@ export async function listQueueItems(): Promise<{ items: QueueItem[]; canWrite: 
   );
 
   if (!res.ok) {
-    throw new Error(`GitHub queue fetch failed (${res.status}): ${await res.text()}`);
+    throw new Error(`GitHub queue fetch failed (${res.status}).`);
   }
 
   const entries = (await res.json()) as Array<{
@@ -127,7 +141,7 @@ export async function listQueueItems(): Promise<{ items: QueueItem[]; canWrite: 
 
   const filtered = items
     .filter((x): x is QueueItem => x !== null)
-    .sort((a, b) => a.id.localeCompare(b.id));
+    .sort((a, b) => b.id.localeCompare(a.id));
 
   return { items: filtered, canWrite: Boolean(token), repo };
 }
@@ -147,7 +161,7 @@ export async function updateQueueItemStatus(
     { headers: ghHeaders(token), cache: "no-store" }
   );
   if (!getRes.ok) {
-    throw new Error(`Could not load ${filePath} (${getRes.status}).`);
+    throw new Error(`Could not load post ${id}.`);
   }
 
   const fileData = (await getRes.json()) as { content: string; sha: string };
@@ -177,7 +191,7 @@ export async function updateQueueItemStatus(
   });
 
   if (!putRes.ok) {
-    throw new Error(`GitHub update failed (${putRes.status}): ${await putRes.text()}`);
+    throw new Error(`Could not save status update to GitHub (${putRes.status}).`);
   }
 
   const putData = (await putRes.json()) as { content: { sha: string } };

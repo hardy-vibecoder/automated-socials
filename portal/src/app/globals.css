@@ -28,10 +28,6 @@ body {
   overflow-x: hidden;
 }
 
-.serif {
-  font-family: "Cormorant Garamond", Georgia, serif;
-}
-
 .topbar {
   background: var(--forest);
   color: var(--ivory);
@@ -41,25 +37,14 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 12px;
-  flex-wrap: wrap;
   width: 100%;
-  max-width: 100%;
 }
 
 .topbar-right {
   display: flex;
   gap: 10px;
   align-items: center;
-  min-width: 0;
-}
-
-.repo-label {
-  font-size: 11px;
-  letter-spacing: 0.12em;
-  opacity: 0.78;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  flex-shrink: 0;
 }
 
 .brand-mark {
@@ -81,16 +66,61 @@ body {
 .brand-mark span {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-style: italic;
-  font-size: 17px;
+  font-size: 18px;
   color: var(--sage);
   white-space: nowrap;
+}
+
+.status-strip {
+  background: var(--forest-dark);
+  color: var(--ivory);
+  border-bottom: 1px solid rgba(247, 245, 239, 0.12);
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.status-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.status-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: max-content;
+}
+
+.stat-chip {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.stat-chip span {
+  color: var(--sage);
+}
+
+.stat-chip strong {
+  color: var(--ivory);
+  font-weight: 600;
+}
+
+.stat-chip.schedule {
+  margin-left: auto;
 }
 
 .container {
   width: 100%;
   max-width: 1240px;
   margin: 0 auto;
-  padding: 20px 16px 56px;
+  padding: 20px 16px 64px;
   overflow-x: hidden;
 }
 
@@ -147,16 +177,58 @@ body {
   background: rgba(247, 245, 239, 0.12);
 }
 
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  font-size: 13px;
+  line-height: 1.45;
+  margin-bottom: 18px;
+  border: 1px solid var(--stone);
+  background: #ffffff;
+}
+
+.banner-ok {
+  border-color: var(--forest);
+  background: #eef3f0;
+  color: var(--forest-dark);
+}
+
+.banner-warn {
+  border-color: var(--terracotta);
+  background: #fdf6f3;
+  color: var(--charcoal);
+}
+
+.banner-error {
+  border-color: #9e3d28;
+  background: #fbeee9;
+  color: #5c2013;
+}
+
+.banner-close {
+  border: none;
+  background: transparent;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: inherit;
+  opacity: 0.8;
+  flex-shrink: 0;
+}
+
 .tabs {
   display: flex;
   gap: 8px;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
   border-bottom: 1px solid var(--stone);
   padding-bottom: 14px;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
-  max-width: 100%;
 }
 
 .tabs::-webkit-scrollbar {
@@ -166,7 +238,7 @@ body {
 .tab-btn {
   border: 1px solid var(--stone);
   background: transparent;
-  padding: 8px 12px;
+  padding: 9px 14px;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -184,7 +256,7 @@ body {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
   gap: 20px;
   width: 100%;
 }
@@ -212,6 +284,19 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+.media-type-pill {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 10px;
+  background: rgba(17, 23, 20, 0.78);
+  color: var(--ivory);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid rgba(247, 245, 239, 0.28);
 }
 
 .card-media-empty {
@@ -254,7 +339,8 @@ body {
   color: var(--muted);
 }
 
-.badge-approved {
+.badge-approved,
+.badge-live {
   background: var(--forest);
   border-color: var(--forest);
   color: var(--ivory);
@@ -271,6 +357,13 @@ body {
   color: var(--terracotta);
 }
 
+.eyebrow-line {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
 .card-title {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 25px;
@@ -280,12 +373,19 @@ body {
   overflow-wrap: anywhere;
 }
 
+.published-meta {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--forest);
+}
+
 .caption {
   font-size: 13px;
   line-height: 1.55;
   color: var(--muted);
   white-space: pre-line;
-  max-height: 120px;
+  max-height: 115px;
   overflow-y: auto;
   overflow-wrap: anywhere;
 }
@@ -300,30 +400,24 @@ body {
   overflow-wrap: anywhere;
 }
 
+.info-box-warn {
+  border-color: var(--terracotta);
+  background: #fdf6f3;
+}
+
 .info-box strong {
   display: block;
   font-size: 10px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--terracotta);
-  margin-bottom: 4px;
+  margin-bottom: 3px;
 }
 
 .tag-line {
   font-size: 12px;
   line-height: 1.5;
   color: var(--forest);
-  overflow-wrap: anywhere;
-}
-
-.notice {
-  border: 1px solid var(--terracotta);
-  background: #fdf6f3;
-  color: var(--charcoal);
-  padding: 12px 14px;
-  font-size: 13px;
-  line-height: 1.45;
-  margin-bottom: 18px;
   overflow-wrap: anywhere;
 }
 
@@ -339,6 +433,72 @@ body {
 .actions .btn {
   flex: 1 1 110px;
   text-align: center;
+}
+
+.empty-state {
+  border: 1px solid var(--stone);
+  background: #ffffff;
+  padding: 48px 24px;
+  text-align: center;
+  max-width: 640px;
+  margin: 24px auto;
+}
+
+.empty-state h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: var(--obsidian);
+  margin-bottom: 10px;
+}
+
+.empty-state p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.highlights-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.highlights-note {
+  border: 1px solid var(--stone);
+  background: #ffffff;
+  padding: 14px 16px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.highlight-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.highlight-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--stone);
+  padding-bottom: 8px;
+}
+
+.highlight-head h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--obsidian);
+}
+
+.highlight-head span {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--terracotta);
 }
 
 .login-shell {
@@ -399,11 +559,6 @@ body {
 @media (max-width: 640px) {
   .topbar {
     padding: 12px 14px;
-    gap: 8px;
-  }
-
-  .repo-label {
-    display: none;
   }
 
   .container {
