@@ -1,6 +1,6 @@
 {
   "id": "batch-05-story-50sqft-01",
-  "status": "approved",
+  "status": "published",
   "pillar": "50 Sq. Ft. Challenge",
   "aspect_ratio": "9:16",
   "archetype": "story_poll",
@@ -59,10 +59,17 @@
       "cta": "DM your balcony photo.",
       "folio": "@aangans.com_",
       "offset_y": -140,
-      "headline_scale": 1.0
+      "headline_scale": 1
     }
   },
   "created_at": "2026-12-30T20:58:45.055918+00:00",
   "format": "story",
-  "highlight_group": "50 Sq. Ft."
+  "highlight_group": "50 Sq. Ft.",
+  "published_at": "2026-12-30T22:08:15.219Z",
+  "publish_results": {
+    "instagram": {
+      "id": "17922548952262197"
+    }
+  },
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/batch-05-story-50sqft-01-9x16.jpg"
 }
