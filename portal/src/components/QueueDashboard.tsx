@@ -55,6 +55,37 @@ export function QueueDashboard({
     }
   }
 
+  async function publishNow(id: string) {
+    setBusyId(id);
+    setMessage("");
+    try {
+      const res = await fetch(`/api/queue/${encodeURIComponent(id)}/publish`, {
+        method: "POST",
+      });
+      const data = (await res.json()) as {
+        ok?: boolean;
+        error?: string;
+        errors?: Record<string, string>;
+        results?: Record<string, unknown>;
+      };
+      if (!res.ok || !data.ok) {
+        const detail = data.errors ? ` (${JSON.stringify(data.errors)})` : "";
+        setMessage((data.error || "Publish failed.") + detail);
+        return;
+      }
+      setItems((prev) =>
+        prev.map((it) => (it.id === id ? { ...it, status: "published" } : it))
+      );
+      const okTargets = Object.keys(data.results || {}).join(", ");
+      const errTargets = data.errors ? ` | Warnings: ${JSON.stringify(data.errors)}` : "";
+      setMessage(`Published ${id} live to: ${okTargets}.${errTargets}`);
+    } catch {
+      setMessage("Network error while publishing.");
+    } finally {
+      setBusyId(null);
+    }
+  }
+
   async function copyCaption(item: QueueItem) {
     const text = [
       item.caption || "",
@@ -229,6 +260,17 @@ export function QueueDashboard({
                   >
                     {item.status === "rejected" ? "Disapproved" : "Disapprove"}
                   </button>
+                  {item.status === "approved" ? (
+                    <button
+                      type="button"
+                      className="btn btn-primary"
+                      style={{ background: "var(--terracotta)", borderColor: "var(--terracotta)" }}
+                      disabled={busyId === item.id}
+                      onClick={() => publishNow(item.id)}
+                    >
+                      {busyId === item.id ? "Publishing..." : "Publish Now"}
+                    </button>
+                  ) : null}
                   <button
                     type="button"
                     className="btn"
