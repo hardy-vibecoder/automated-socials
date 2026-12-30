@@ -1,6 +1,6 @@
 {
   "id": "pilot-04-twilight-reel",
-  "status": "approved",
+  "status": "published",
   "pillar": "Evening Light Reel",
   "aspect_ratio": "9:16",
   "archetype": "reel_cover",
@@ -108,5 +108,16 @@
     ],
     "note": "Pair with Higgsfield dusk lantern visuals; keep AI disclosure label turned ON."
   },
-  "location_tag": "Mumbai, Maharashtra"
+  "location_tag": "Mumbai, Maharashtra",
+  "published_at": "2026-12-30T20:38:46.956Z",
+  "publish_results": {
+    "instagram": {
+      "id": "18124372078990627"
+    },
+    "facebook": {
+      "id": "122102122641601226",
+      "post_id": "1610196415506375_122102122737601226"
+    }
+  },
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/pilot-04-twilight-reel-9x16.jpg"
 }
