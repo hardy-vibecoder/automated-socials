@@ -1,6 +1,6 @@
 {
   "id": "batch-04-story-portable-01",
-  "status": "approved",
+  "status": "published",
   "pillar": "Portable Design System",
   "aspect_ratio": "9:16",
   "archetype": "story_poll",
@@ -59,10 +59,17 @@
       "cta": "Reply KIT for the breakdown.",
       "folio": "@aangans.com_",
       "offset_y": -140,
-      "headline_scale": 1.0
+      "headline_scale": 1
     }
   },
   "created_at": "2026-12-30T20:58:36.000430+00:00",
   "format": "story",
-  "highlight_group": "Portable"
+  "highlight_group": "Portable",
+  "published_at": "2026-12-30T22:08:00.956Z",
+  "publish_results": {
+    "instagram": {
+      "id": "18122276513097556"
+    }
+  },
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/batch-04-story-portable-01-9x16.jpg"
 }
