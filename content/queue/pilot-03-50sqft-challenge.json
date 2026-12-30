@@ -1,6 +1,6 @@
 {
   "id": "pilot-03-50sqft-challenge",
-  "status": "approved",
+  "status": "published",
   "pillar": "50 Sq. Ft. Challenge",
   "aspect_ratio": "4:5",
   "archetype": "split_editorial",
@@ -97,5 +97,16 @@
     ],
     "note": "Check Instagram in-app audio page for the upward trending arrow before publishing."
   },
-  "location_tag": "Gurugram, Haryana"
+  "location_tag": "Gurugram, Haryana",
+  "published_at": "2026-12-30T20:37:58.401Z",
+  "publish_results": {
+    "instagram": {
+      "id": "18113712506193060"
+    },
+    "facebook": {
+      "id": "122102122095601226",
+      "post_id": "1610196415506375_122102122119601226"
+    }
+  },
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/pilot-03-50sqft-challenge-4x5.jpg"
 }
