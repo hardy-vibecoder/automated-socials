@@ -1,6 +1,6 @@
 {
   "id": "pilot-01-urban-dispatch",
-  "status": "draft",
+  "status": "approved",
   "pillar": "Urban Dispatch",
   "aspect_ratio": "4:5",
   "archetype": "data_dispatch",
@@ -51,7 +51,7 @@
       "src": "assets/raw/approach-retreat.jpg",
       "focal_x": 50,
       "focal_y": 50,
-      "zoom": 1.0,
+      "zoom": 1,
       "brightness": 101,
       "contrast": 106,
       "saturation": 94,
@@ -78,9 +78,10 @@
       "left_label": "CONFIG A / NARROW",
       "right_label": "CONFIG B / LOUNGE",
       "offset_y": 0,
-      "headline_scale": 1.0
+      "headline_scale": 1
     },
     "callout_pins": []
   },
-  "created_at": "2026-12-30T15:39:08.651792+00:00"
+  "created_at": "2026-12-30T15:39:08.651792+00:00",
+  "reviewed_at": "2026-12-30T15:53:42.984Z"
 }
