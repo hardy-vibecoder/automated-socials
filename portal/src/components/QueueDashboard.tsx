@@ -47,7 +47,11 @@ export function QueueDashboard({
         return;
       }
       setItems((prev) => prev.map((it) => (it.id === id ? data.item! : it)));
-      setMessage(`Updated ${id} to ${status}.`);
+      if (status === "approved") {
+        await publishNow(id);
+      } else {
+        setMessage(`Updated ${id} to ${status}.`);
+      }
     } catch {
       setMessage("Network error while updating GitHub.");
     } finally {
