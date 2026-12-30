@@ -1,6 +1,6 @@
 {
   "id": "pilot-05-sunday-story",
-  "status": "approved",
+  "status": "published",
   "pillar": "Ask Aangan Story Series",
   "aspect_ratio": "9:16",
   "archetype": "story_poll",
@@ -97,5 +97,12 @@
     ],
     "note": "Check Instagram in-app audio page for the upward trending arrow before publishing."
   },
-  "location_tag": "Pune, Maharashtra"
+  "location_tag": "Pune, Maharashtra",
+  "published_at": "2026-12-30T20:38:45.250Z",
+  "publish_results": {
+    "instagram": {
+      "id": "18116624579295589"
+    }
+  },
+  "public_image_url": "https://aangan-approval-portal.vercel.app/public-media/assets/rendered/pilot-05-sunday-story-9x16.jpg"
 }
