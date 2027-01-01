@@ -1,0 +1,66 @@
+{
+  "id": "soon-08-floorplan-50sqft-ad",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act III — Reveal",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "floorplan_diagram",
+  "headline": "Engineered for India's standard 50 sq. ft. balcony.",
+  "caption": "COMING SOON — FIXED-SCOPE BLUEPRINT.\n\nMagicbricks tracks 2BHK apartments at 45% of India's urban rental demand — and nearly all share one compact 10 ft x 5 ft balcony.\n\nWe dimensioned every Aanganस module around that exact footprint so nothing crowds your sliding door or blocks natural air.\n\nBookmark this blueprint and follow for launch slots.",
+  "alt_text": "Aanganस Coming Soon campaign (floorplan_diagram) for portable Indian apartment balcony decor in Delhi NCR.",
+  "hashtags": [
+    "#Aangans",
+    "#50SqFtBalcony",
+    "#2BHKIndia",
+    "#BalconyFloorplan",
+    "#ComingSoonIndia"
+  ],
+  "recommended_audio": {
+    "track": "peace?",
+    "artist": "68+1",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Delhi NCR",
+  "source_citation": "Magicbricks Rental Index, JFM 2026",
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-08-floorplan-50sqft-ad-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "floorplan_diagram",
+    "theme": "forest",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-gurgaon-skyline-desk.jpg",
+      "focal_x": 50,
+      "focal_y": 50,
+      "zoom": 1.0,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.2
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "COMING SOON / BLUEPRINT",
+      "eyebrow": "STANDARD 10 FT × 5 FT LEDGE",
+      "headline": "Every module sized for *50 sq. ft.* apartments.",
+      "cta": "Save & measure yours tonight.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "soon-01-manifesto-drop",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act I — Intrigue",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "quote_monolith",
+  "headline": "The smallest room in your flat is about to become the best.",
+  "caption": "COMING SOON — DROP 01.\n\nMost Indian apartments treat 50 sq. ft. of open air as storage for drying racks and stray cartons.\n\nAanganस is arriving to change that permanently — with modular, zero-drill balcony systems that move with you from lease to lease.\n\nFollow @aangans.com_ before Drop 01 opens so you do not miss the founding cohort.",
+  "alt_text": "Aanganस Coming Soon campaign (quote_monolith) for portable Indian apartment balcony decor in Mumbai, Maharashtra.",
+  "hashtags": [
+    "#Aangans",
+    "#ComingSoonIndia",
+    "#BalconyMakeover",
+    "#IndianInteriors",
+    "#QuietLuxury"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Mumbai, Maharashtra",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-01-manifesto-drop-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "quote_monolith",
+    "theme": "forest",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-brass-lantern-macro.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.0,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.2
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "COMING SOON / DROP 01",
+      "eyebrow": "MANIFESTO",
+      "headline": "The smallest room in your flat is about to become *the best.*",
+      "subline": "Modular, zero-drill balcony retreats for Tier 1 India. Launching soon.",
+      "cta": "Follow before Drop 01 opens.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}

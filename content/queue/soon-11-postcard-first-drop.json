@@ -1,0 +1,70 @@
+{
+  "id": "soon-11-postcard-first-drop",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act IV — Waitlist",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "postcard_dispatch",
+  "headline": "Dispatch 001 is opening soon for India's coastal & metro towers.",
+  "caption": "COMING SOON — DISPATCH 001.\n\nWe are opening our first limited batch across Mumbai, Bengaluru, Delhi NCR, Pune, and Hyderabad.\n\nFirst priority goes to early followers and waitlist DMs.\n\nComment your city or DM 'EARLY' to reserve your preview link.",
+  "alt_text": "Aanganस Coming Soon campaign (postcard_dispatch) for portable Indian apartment balcony decor in Bandra, Mumbai.",
+  "hashtags": [
+    "#Aangans",
+    "#BandraHomes",
+    "#MumbaiBalcony",
+    "#ComingSoonIndia",
+    "#WaitlistOpen"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Bandra, Mumbai",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-11-postcard-first-drop-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "postcard_dispatch",
+    "theme": "ivory",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-mumbai-sea-breeze-white.jpg",
+      "focal_x": 54,
+      "focal_y": 56,
+      "zoom": 1.0,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.16
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "COMING SOON / DISPATCH 001",
+      "eyebrow": "FIRST COHORT",
+      "coords": "IN · MUM · BLR · DEL · PNQ · HYD",
+      "stamp_top": "DROP 01",
+      "stamp_bottom": "SOON",
+      "headline": "Opening soon for *Tier 1* high-rise balconies.",
+      "subline": "DM EARLY for the founding preview sheet before public release.",
+      "cta": "Follow & comment your city.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}

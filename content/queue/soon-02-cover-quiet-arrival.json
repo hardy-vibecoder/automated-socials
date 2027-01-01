@@ -1,0 +1,67 @@
+{
+  "id": "soon-02-cover-quiet-arrival",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act I — Intrigue",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "cover",
+  "headline": "Coming soon: balcony living, treated like a private retreat.",
+  "caption": "COMING SOON — AANGANस.\n\nThink boutique coastal hotel calm, engineered to click flat on a 50 sq. ft. apartment ledge.\n\nNo contractors. No concrete dust. No landlord headaches.\n\nSave this frame and follow @aangans.com_ for early launch access.",
+  "alt_text": "Aanganस Coming Soon campaign (cover) for portable Indian apartment balcony decor in Panaji, Goa.",
+  "hashtags": [
+    "#Aangans",
+    "#ComingSoon",
+    "#BalconyDesignIndia",
+    "#Tier1Living",
+    "#CondeNastTravellerIndia"
+  ],
+  "recommended_audio": {
+    "track": "Winter Mornings - December",
+    "artist": "Pritam, Mohit Chauhan",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Panaji, Goa",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-02-cover-quiet-arrival-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "cover",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-goa-laterite-evening.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.02,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.66
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "LAUNCH EDITION / 2027",
+      "eyebrow": "COMING SOON",
+      "headline": "Balcony living, treated like a *private retreat.*",
+      "subline": "Interlocking teak. Washable linen. Warm brass glow. Zero drilling.",
+      "cta": "Follow for founding access.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}

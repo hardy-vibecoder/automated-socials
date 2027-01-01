@@ -1,0 +1,68 @@
+{
+  "id": "soon-04-data-55-bare",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act II — Tension",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "data_dispatch",
+  "headline": "55% of urban rental demand arrives semi-furnished — with bare balconies.",
+  "caption": "COMING SOON — BUILT FOR THE 55%.\n\nAccording to Magicbricks' Rental Index (JFM 2026), semi-furnished flats drive 55% of India's urban rental demand.\n\nThat means millions of renters inherit bare beige concrete ledges they refuse to spend permanent carpentry money on.\n\nAanganस solves this cleanly: zero drills, 100% portable, yours to take on moving day.\n\nFollow @aangans.com_ for Drop 01.",
+  "alt_text": "Aanganस Coming Soon campaign (data_dispatch) for portable Indian apartment balcony decor in Mumbai, Maharashtra.",
+  "hashtags": [
+    "#Aangans",
+    "#IndianRealEstate",
+    "#RentalFriendlyIndia",
+    "#MumbaiHomes",
+    "#ComingSoon"
+  ],
+  "recommended_audio": {
+    "track": "Twinkling Lights (Reimagined)",
+    "artist": "Auni",
+    "stage": "steady / calm"
+  },
+  "location_tag": "Mumbai, Maharashtra",
+  "source_citation": "Magicbricks Rental Index, JFM 2026",
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-04-data-55-bare-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "data_dispatch",
+    "theme": "forest",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-mumbai-monsoon-dusk.jpg",
+      "focal_x": 50,
+      "focal_y": 54,
+      "zoom": 1.0,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.25
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "COMING SOON / URBAN DISPATCH",
+      "eyebrow": "MAGICBRICKS RENTAL INDEX · JFM 2026",
+      "stat": "55%",
+      "headline": "Of India's rental demand is *semi-furnished* — with bare balconies.",
+      "subline": "We built a portable sanctuary so you never leave your investment behind.",
+      "cta": "Follow before launch day.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}

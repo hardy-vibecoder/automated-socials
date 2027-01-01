@@ -1,0 +1,88 @@
+{
+  "id": "soon-12-checklist-early-access",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act IV — Waitlist",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "checklist_index",
+  "headline": "Four reasons to follow @aangans.com_ before launch day.",
+  "caption": "COMING SOON — JOIN THE FOUNDING COHORT.\n\nWe built Aanganस for people who treat calm, light, and honest material seriously.\n\nFollow @aangans.com_ today for:\n01. First access to Drop 01 fixed-scope kits\n02. Free 50 sq. ft. layout blueprints every week\n03. Zero-drill renter guides that protect deposits\n04. City-by-city monsoon & sun material notes\n\nSend this to a friend upgrading their flat in 2027.",
+  "alt_text": "Aanganस Coming Soon campaign (checklist_index) for portable Indian apartment balcony decor in Kolkata, West Bengal.",
+  "hashtags": [
+    "#Aangans",
+    "#ComingSoon",
+    "#FollowForMore",
+    "#IndianHomeDecor",
+    "#KolkataHomes"
+  ],
+  "recommended_audio": {
+    "track": "Winter Mornings - December",
+    "artist": "Pritam, Mohit Chauhan",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Kolkata, West Bengal",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-12-checklist-early-access-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "checklist_index",
+    "theme": "forest",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-kolkata-veranda-rain.jpg",
+      "focal_x": 48,
+      "focal_y": 56,
+      "zoom": 1.0,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.2
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "COMING SOON / FOUNDING LIST",
+      "eyebrow": "BEFORE WE OPEN",
+      "headline": "Four reasons to follow *before Drop 01.*",
+      "cta": "Follow @aangans.com_ today.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "items": [
+      {
+        "num": "01",
+        "title": "First access to Drop 01",
+        "note": "Limited founding kits release to followers before public ads."
+      },
+      {
+        "num": "02",
+        "title": "Weekly 50 sq. ft. blueprints",
+        "note": "Measured layouts for standard Indian 2BHK & 3BHK ledges."
+      },
+      {
+        "num": "03",
+        "title": "Deposit-safe engineering",
+        "note": "Every upgrade installs without drills and moves intact."
+      },
+      {
+        "num": "04",
+        "title": "City climate notes",
+        "note": "Honest care guides for Mumbai rain, Delhi dust & coastal salt."
+      }
+    ]
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}

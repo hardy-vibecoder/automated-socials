@@ -1,0 +1,73 @@
+{
+  "id": "soon-09-mosaic-triptych-cities",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act III — Reveal",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "mosaic_triptych",
+  "headline": "Three Indian moods. One portable kit arriving soon.",
+  "caption": "COMING SOON — COASTAL, MONSOON & HIGH-RISE.\n\nWhether you face humid Kochi rain, Bengaluru filter-coffee mornings, or crisp Chandigarh concrete — the same modular system adapts cleanly.\n\nFollow @aangans.com_ to watch the first installations go live.",
+  "alt_text": "Aanganस Coming Soon campaign (mosaic_triptych) for portable Indian apartment balcony decor in Hyderabad, Telangana.",
+  "hashtags": [
+    "#Aangans",
+    "#IndianHomes",
+    "#BalconyInspoIndia",
+    "#ModernIndia",
+    "#ComingSoon"
+  ],
+  "recommended_audio": {
+    "track": "Twinkling Lights (Reimagined)",
+    "artist": "Auni",
+    "stage": "steady / calm"
+  },
+  "location_tag": "Hyderabad, Telangana",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-09-mosaic-triptych-cities-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "mosaic_triptych",
+    "theme": "sand",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-kochi-timber-louvers.jpg",
+      "focal_x": 48,
+      "focal_y": 54,
+      "zoom": 1.0,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.16
+    },
+    "secondary_photo": {
+      "src": "assets/raw/gen-bengaluru-filter-coffee.jpg"
+    },
+    "tertiary_photo": {
+      "src": "assets/raw/gen-chandigarh-concrete-teak.jpg"
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "COMING SOON / THREE CITIES",
+      "eyebrow": "DROP 01 PREVIEW",
+      "headline": "Three moods. One *portable kit.*",
+      "subline": "Kochi louvers, Bengaluru morning light, and Chandigarh calm.",
+      "cta": "Follow to see Drop 01 live.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}

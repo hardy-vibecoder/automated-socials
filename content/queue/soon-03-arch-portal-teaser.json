@@ -1,0 +1,67 @@
+{
+  "id": "soon-03-arch-portal-teaser",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act I — Intrigue",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "arch_window",
+  "headline": "A quieter skyline is arriving across India.",
+  "caption": "COMING SOON — FIVE CITIES, ONE SYSTEM.\n\nMumbai. Bengaluru. Delhi NCR. Pune. Hyderabad.\n\nEvery balcony faces a different skyline, yet deserves the same unhurried stillness at 7 AM and 7 PM.\n\nTag a friend who needs this view in their flat.",
+  "alt_text": "Aanganस Coming Soon campaign (arch_window) for portable Indian apartment balcony decor in Jaipur, Rajasthan.",
+  "hashtags": [
+    "#Aangans",
+    "#ComingSoonIndia",
+    "#IndianArchitecture",
+    "#JaipurStyle",
+    "#BalconyGoals"
+  ],
+  "recommended_audio": {
+    "track": "peace?",
+    "artist": "68+1",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Jaipur, Rajasthan",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-03-arch-portal-teaser-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "arch_window",
+    "theme": "sand",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-jaipur-arch-balcony.jpg",
+      "focal_x": 50,
+      "focal_y": 50,
+      "zoom": 1.0,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.16
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "TEASER 03 / ARRIVING SOON",
+      "eyebrow": "ISSUE 01",
+      "headline": "A quieter skyline is *arriving soon.*",
+      "subline": "Designed for Mumbai, Bengaluru, Delhi NCR, Pune, and Hyderabad.",
+      "cta": "Send to your favourite flatmate.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}

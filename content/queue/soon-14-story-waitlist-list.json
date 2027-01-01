@@ -1,0 +1,84 @@
+{
+  "id": "soon-14-story-waitlist-list",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act V — Story Teaser",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "9:16",
+  "archetype": "story_editorial_list",
+  "headline": "Founding Circle is opening soon.",
+  "caption": "Three simple steps to get first access when Aanganस Drop 01 opens.",
+  "alt_text": "Aanganस Coming Soon campaign (story_editorial_list) for portable Indian apartment balcony decor in Udaipur, Rajasthan.",
+  "hashtags": [
+    "#Aangans",
+    "#ComingSoon",
+    "#FoundingCircle",
+    "#ModularBalcony",
+    "#IndianHomes"
+  ],
+  "recommended_audio": {
+    "track": "Twinkling Lights (Reimagined)",
+    "artist": "Auni",
+    "stage": "steady / calm"
+  },
+  "location_tag": "Udaipur, Rajasthan",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-14-story-waitlist-list-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_editorial_list",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-udaipur-limewash-bench.jpg",
+      "focal_x": 48,
+      "focal_y": 56,
+      "zoom": 1.02,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.68
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / COMING SOON",
+      "eyebrow": "FOUNDING CIRCLE",
+      "headline": "How to join *Drop 01* early.",
+      "cta": "Reply SOON to reserve your spot.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "items": [
+      {
+        "num": "01",
+        "title": "Follow @aangans.com_",
+        "note": "All launch announcements and blueprints drop here first."
+      },
+      {
+        "num": "02",
+        "title": "Share one post to a flatmate",
+        "note": "Help bring quiet balcony design to your building."
+      },
+      {
+        "num": "03",
+        "title": "Reply SOON in DMs",
+        "note": "Get the private Drop 01 preview sheet ahead of launch."
+      }
+    ]
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00",
+  "format": "story",
+  "highlight_group": "Coming Soon"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "soon-06-qa-deposit-hook",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act II — Tension",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "editorial_qa",
+  "headline": "Launching soon — will it actually protect my security deposit?",
+  "caption": "COMING SOON — THE #1 QUESTION.\n\nIf you rent in Bengaluru, Mumbai, or Gurugram, you already know how strict handover day gets.\n\nEvery piece in Aanganस Drop 01 floats, clamps, or rolls cleanly away — leaving zero holes, zero glue stains, and zero deposit disputes.\n\nSave this and follow for launch pricing.",
+  "alt_text": "Aanganस Coming Soon campaign (editorial_qa) for portable Indian apartment balcony decor in Bengaluru, Karnataka.",
+  "hashtags": [
+    "#Aangans",
+    "#BengaluruHomes",
+    "#ZeroDrillDecor",
+    "#RenterFriendly",
+    "#ComingSoonIndia"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Bengaluru, Karnataka",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-06-qa-deposit-hook-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "editorial_qa",
+    "theme": "ivory",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-portable-pack-flat.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.0,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.16
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "COMING SOON / FAQ 01",
+      "eyebrow": "RENTER CLINIC",
+      "headline": "Will this *actually* survive handover day?",
+      "subline": "Yes. Interlocking teak floats without glue, rail bars clamp with rubber pads, and cushions roll flat into moving cartons. Launching soon.",
+      "cta": "Follow @aangans.com_ for Drop 01.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}

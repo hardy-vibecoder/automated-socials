@@ -1,0 +1,70 @@
+{
+  "id": "soon-13-story-city-vote",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act V — Story Teaser",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "9:16",
+  "archetype": "story_poll",
+  "headline": "Coming soon: where should Drop 01 land first?",
+  "caption": "Vote where our founding portable balcony kits should ship first.",
+  "alt_text": "Aanganस Coming Soon campaign (story_poll) for portable Indian apartment balcony decor in Chennai, Tamil Nadu.",
+  "hashtags": [
+    "#Aangans",
+    "#ComingSoonIndia",
+    "#BalconyMakeover",
+    "#ChennaiHomes",
+    "#IndianInteriors"
+  ],
+  "recommended_audio": {
+    "track": "peace?",
+    "artist": "68+1",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Chennai, Tamil Nadu",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-13-story-city-vote-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "story_poll",
+    "theme": "photo_bleed",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-chennai-terracotta-breeze.jpg",
+      "focal_x": 52,
+      "focal_y": 54,
+      "zoom": 1.02,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.62
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "HIGHLIGHT / COMING SOON",
+      "eyebrow": "DROP 01 ROLLOUT",
+      "headline": "Where should *Drop 01* land first?",
+      "subline": "Your vote decides which metro opens for early installation.",
+      "poll_a": "Mumbai / Pune",
+      "poll_b": "Bengaluru / Hyd",
+      "cta": "DM EARLY for founding access.",
+      "folio": "@aangans.com_",
+      "offset_y": -115,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00",
+  "format": "story",
+  "highlight_group": "Coming Soon"
+}

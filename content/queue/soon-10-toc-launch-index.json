@@ -1,0 +1,89 @@
+{
+  "id": "soon-10-toc-launch-index",
+  "status": "approved",
+  "campaign": "coming_soon_drop_01",
+  "campaign_act": "Act III — Reveal",
+  "pillar": "Coming Soon Campaign",
+  "aspect_ratio": "4:5",
+  "archetype": "magazine_toc",
+  "headline": "Issue 01 is almost here. Everything unlocking at launch.",
+  "caption": "COMING SOON — LAUNCH PREVIEW.\n\nHere is exactly what opens when Aanganस goes live:\n01. Floating interlocking teak deck tiles\n02. Slim modular seating + washable outdoor linen\n03. Clamp-on rail planters & bistro tables\n04. Plug-in warm brass evening lighting\n\nFollow @aangans.com_ so the launch post reaches your feed first.",
+  "alt_text": "Aanganस Coming Soon campaign (magazine_toc) for portable Indian apartment balcony decor in Ahmedabad, Gujarat.",
+  "hashtags": [
+    "#Aangans",
+    "#LaunchAlert",
+    "#ComingSoonIndia",
+    "#HomeDecorIndia",
+    "#BalconyMakeover"
+  ],
+  "recommended_audio": {
+    "track": "lost in the fire (instrumental)",
+    "artist": "no/vox, Piano Covers Tazzy",
+    "stage": "steady / moody"
+  },
+  "location_tag": "Ahmedabad, Gujarat",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/soon-10-toc-launch-index-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 97,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "magazine_toc",
+    "theme": "sand",
+    "show_frame": false,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-ahmedabad-stepwell-light.jpg",
+      "focal_x": 46,
+      "focal_y": 60,
+      "zoom": 1.0,
+      "brightness": 96,
+      "contrast": 106,
+      "saturation": 95,
+      "warmth": 4,
+      "vignette": 0.24,
+      "grain": 0.035,
+      "scrim_opacity": 0.16
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "COMING SOON / ISSUE 01",
+      "eyebrow": "DROP NUMBER",
+      "stat": "01",
+      "headline": "Everything unlocking on *launch day.*",
+      "cta": "Bookmark for Drop 01.",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "toc_entries": [
+      {
+        "pg": "01 / FLOOR",
+        "title": "Interlocking Teak",
+        "desc": "Zero-glue floating tiles built to drain rain."
+      },
+      {
+        "pg": "02 / SEAT",
+        "title": "Modular Linen",
+        "desc": "Narrow frames sized cleanly to 50 sq. ft."
+      },
+      {
+        "pg": "03 / RAIL",
+        "title": "Clamp-On Utility",
+        "desc": "Bistro bars & terracotta planters, zero drills."
+      },
+      {
+        "pg": "04 / GLOW",
+        "title": "Brass Lighting",
+        "desc": "Warm 2700K lanterns with zero wiring."
+      }
+    ]
+  },
+  "created_at": "2027-01-01T16:53:35.316749+00:00"
+}
