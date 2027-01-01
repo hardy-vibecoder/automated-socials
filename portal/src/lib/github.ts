@@ -121,23 +121,29 @@ export async function listQueueItems(): Promise<{ items: QueueItem[]; canWrite: 
   }>;
 
   const jsonFiles = entries.filter((e) => e.type === "file" && e.name.endsWith(".json"));
-  const items = await Promise.all(
-    jsonFiles.map(async (entry): Promise<QueueItem | null> => {
-      try {
-        const fileRes = await fetch(
-          `https://api.github.com/repos/${repo}/contents/${entry.path}?ref=${encodeURIComponent(branch)}`,
-          { headers: ghHeaders(token), cache: "no-store" }
-        );
-        if (!fileRes.ok) return null;
-        const fileData = (await fileRes.json()) as { content: string; sha: string };
-        const decoded = Buffer.from(fileData.content, "base64").toString("utf-8");
-        const parsed = JSON.parse(decoded) as Record<string, unknown>;
-        return mapItem(entry.path, entry.name, fileData.sha, parsed);
-      } catch {
-        return null;
-      }
-    })
-  );
+  const items: Array<QueueItem | null> = [];
+  const batchSize = 12;
+  for (let i = 0; i < jsonFiles.length; i += batchSize) {
+    const slice = jsonFiles.slice(i, i + batchSize);
+    const batch = await Promise.all(
+      slice.map(async (entry): Promise<QueueItem | null> => {
+        try {
+          const fileRes = await fetch(
+            `https://api.github.com/repos/${repo}/contents/${entry.path}?ref=${encodeURIComponent(branch)}`,
+            { headers: ghHeaders(token), cache: "no-store" }
+          );
+          if (!fileRes.ok) return null;
+          const fileData = (await fileRes.json()) as { content: string; sha: string };
+          const decoded = Buffer.from(fileData.content, "base64").toString("utf-8");
+          const parsed = JSON.parse(decoded) as Record<string, unknown>;
+          return mapItem(entry.path, entry.name, fileData.sha, parsed);
+        } catch {
+          return null;
+        }
+      })
+    );
+    items.push(...batch);
+  }
 
   const filtered = items
     .filter((x): x is QueueItem => x !== null)

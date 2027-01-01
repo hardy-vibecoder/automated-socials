@@ -276,8 +276,23 @@ export function QueueDashboard({
           <button type="button" role="tab" className="tab-btn" data-active={tab === "queue"} onClick={() => setTab("queue")}>
             Queue ({queueItems.length})
           </button>
+          <button type="button" role="tab" className="tab-btn" data-active={tab === "posts"} onClick={() => setTab("posts")}>
+            Posts ({postItems.length})
+          </button>
+          <button type="button" role="tab" className="tab-btn" data-active={tab === "stories"} onClick={() => setTab("stories")}>
+            Stories ({storyItems.length})
+          </button>
+          <button type="button" role="tab" className="tab-btn" data-active={tab === "ad-banners"} onClick={() => setTab("ad-banners")}>
+            Ad Banners ({adBannerItems.length})
+          </button>
           <button type="button" role="tab" className="tab-btn" data-active={tab === "published"} onClick={() => setTab("published")}>
             Published ({publishedItems.length})
+          </button>
+          <button type="button" role="tab" className="tab-btn" data-active={tab === "scratched"} onClick={() => setTab("scratched")}>
+            Scratched ({scratchedItems.length})
+          </button>
+          <button type="button" role="tab" className="tab-btn" data-active={tab === "all"} onClick={() => setTab("all")}>
+            All ({items.length})
           </button>
           <button type="button" role="tab" className="tab-btn" data-active={tab === "highlights"} onClick={() => setTab("highlights")}>
             Highlights ({storyItems.length})
@@ -285,8 +300,19 @@ export function QueueDashboard({
           <button type="button" role="tab" className="tab-btn" data-active={tab === "rejected"} onClick={() => setTab("rejected")}>
             Rejected ({rejectedItems.length})
           </button>
-          <button type="button" role="tab" className="tab-btn" data-active={tab === "all"} onClick={() => setTab("all")}>
-            All ({items.length})
+        </div>
+
+        <div className="filter-meta">
+          <span>
+            Showing {tab === "highlights" ? storyItems.length : visible.length} of {items.length} assets
+          </span>
+          <button
+            type="button"
+            className="btn"
+            style={{ padding: "6px 12px", fontSize: 10 }}
+            onClick={() => window.location.reload()}
+          >
+            Refresh
           </button>
         </div>
 
