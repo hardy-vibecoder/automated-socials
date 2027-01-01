@@ -467,6 +467,16 @@ function PostCard({
             </button>
           ) : null}
 
+          {item.rendered_image ? (
+            <a
+              className="btn"
+              href={`/api/media?path=${encodeURIComponent(item.rendered_image.replace(/\.png$/i, ".jpg"))}&download=1`}
+              download
+            >
+              Download JPG
+            </a>
+          ) : null}
+
           <button type="button" className="btn" onClick={onCopy}>
             Copy Text
           </button>

@@ -1,0 +1,70 @@
+{
+  "id": "ncr-ad-03-gurugram-urli-dusk",
+  "status": "approved",
+  "campaign": "delhi_ncr_conversion_ads",
+  "pillar": "Delhi NCR Conversion Ad",
+  "aspect_ratio": "4:5",
+  "archetype": "conversion_ad_hero",
+  "headline": "Make every Gurugram evening feel like home again.",
+  "caption": "GURUGRAM · DLF, GOLF COURSE RD & SOHNA RD.\n\nSkip sterile white balcony furniture. We build warm Indian evening corners with block-print bolsters, hammered brass urli with marigold petals, interlocking teak, and soft warm lights.\n\nInstalled in 1 day. Moves with you on your next lease.\n\nDM \"CALL\" to schedule a free layout call this week. Follow @aangans.com_ for Indian home ideas.",
+  "alt_text": "Aanganस Delhi NCR conversion ad (Gurugram, Haryana): warm Indian portable balcony makeover.",
+  "hashtags": [
+    "#Aangans",
+    "#GurugramHomes",
+    "#DLFGurugram",
+    "#IndianHomeDecor",
+    "#DelhiNCR"
+  ],
+  "recommended_audio": {
+    "track": "peace?",
+    "artist": "68+1",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Gurugram, Haryana",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/ncr-ad-03-gurugram-urli-dusk-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 98,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "conversion_ad_hero",
+    "theme": "photo_bleed",
+    "photo": {
+      "src": "assets/raw/ncr-gurugram-dusk-diya-lounge.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.02,
+      "brightness": 97,
+      "contrast": 107,
+      "saturation": 98,
+      "warmth": 6,
+      "vignette": 0.24,
+      "grain": 0.03,
+      "scrim_opacity": 0.64
+    },
+    "chips": [
+      "DLF & Golf Course Rd",
+      "Brass & Block-Print",
+      "Portable Setup"
+    ],
+    "text": {
+      "brand_name": "Aanganस",
+      "loc_pill": "GURUGRAM · NCR",
+      "offer_tag": "LIMITED FOUNDING SLOTS",
+      "headline": "Turn your *Gurugram balcony* into an evening sanctuary.",
+      "subline": "Daybed, block-print bolsters, brass urli & warm lights. Ready in one day.",
+      "primary_cta": "Book Free Call",
+      "primary_sub": "DM \"CALL\" · OR LINK IN BIO",
+      "secondary_cta": "Follow Us",
+      "secondary_sub": "@AANGANS.COM_",
+      "folio": "@aangans.com_"
+    }
+  },
+  "created_at": "2027-01-01T17:47:37.486017+00:00"
+}

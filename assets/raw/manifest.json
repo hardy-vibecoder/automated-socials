@@ -1045,6 +1045,216 @@
         "x": 54,
         "y": 56
       }
+    },
+    {
+      "file": "assets/raw/ncr-south-delhi-chai-dhoop.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "South Delhi builder floor winter dhoop with kulhad chai & marigold",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/ncr-gurugram-dusk-diya-lounge.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "Gurugram high-rise dusk daybed with brass urli & block-print bolsters",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/ncr-noida-jhula-corner.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "Noida society balcony with portable sheesham jhula & bougainvillea",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/ncr-delhi-bistro-evening-chai.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "Delhi NCR evening family chai with rattan chairs & brass diya",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/ncr-vasant-vihar-reading-nook.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "Vasant Vihar charpai gaddi with Jaipuri cushions & tulsi",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/ncr-dlf-terrace-brass-evening.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "DLF Gurugram terracotta jali, brass lanterns & carved chowki",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/ncr-indirapuram-before-utility.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "Bare Indirapuram/Noida society balcony before makeover",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/ncr-indian-craft-flatlay.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "Indian craft flatlay with teak tile, brass diya, marigold, tulsi & block-print",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/ncr-hauz-khas-festive-corner.jpg",
+      "width": 864,
+      "height": 1152,
+      "orientation": "portrait",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "Hauz Khas baithak balcony with carved corner shelf & warm diyas",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
+    },
+    {
+      "file": "assets/raw/ncr-faridabad-family-wide.jpg",
+      "width": 1152,
+      "height": 864,
+      "orientation": "landscape",
+      "ai_generated": true,
+      "region": "Delhi NCR",
+      "mood": "Wide Faridabad/Greater Noida family balcony with steel kettle & kulhad chai",
+      "best_archetypes": [
+        "conversion_ad_hero",
+        "conversion_ad_split",
+        "conversion_ad_story",
+        "cover",
+        "before_after",
+        "story_poll"
+      ],
+      "default_focal": {
+        "x": 50,
+        "y": 54
+      }
     }
   ]
 }

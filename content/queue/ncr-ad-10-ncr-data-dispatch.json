@@ -1,0 +1,65 @@
+{
+  "id": "ncr-ad-10-ncr-data-dispatch",
+  "status": "approved",
+  "campaign": "delhi_ncr_conversion_ads",
+  "pillar": "Delhi NCR Conversion Ad",
+  "aspect_ratio": "4:5",
+  "archetype": "data_dispatch",
+  "headline": "Greater Noida & Delhi rental demand jumped over 30% — why waste your balcony?",
+  "caption": "DELHI NCR REALITY CHECK.\n\nMagicbricks' AMJ 2026 Rental Index shows Greater Noida (+32.5%) and Delhi (+30.6%) leading India's rental surge — and CRE Matrix recorded +80% YoY luxury sales growth in Gurugram.\n\nWhether you rent for 11 months or own in a society tower, stop staring at bare concrete.\n\nAanganस builds warm Indian balconies in 1 day — strictly in Delhi NCR. DM \"CALL\" for a free consultation.",
+  "alt_text": "Aanganस Delhi NCR conversion ad (Delhi NCR): warm Indian portable balcony makeover.",
+  "hashtags": [
+    "#Aangans",
+    "#DelhiNCRRealEstate",
+    "#Gurugram",
+    "#NoidaHomes",
+    "#BalconyMakeover"
+  ],
+  "recommended_audio": {
+    "track": "Ethereal",
+    "artist": "Txmy, Ariel",
+    "stage": "breaking / rising"
+  },
+  "location_tag": "Delhi NCR",
+  "source_citation": "Magicbricks Rental Index AMJ 2026 & CRE Matrix Feb 2026",
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/ncr-ad-10-ncr-data-dispatch-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 98,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "data_dispatch",
+    "theme": "forest",
+    "photo": {
+      "src": "assets/raw/ncr-delhi-bistro-evening-chai.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.0,
+      "brightness": 97,
+      "contrast": 107,
+      "saturation": 98,
+      "warmth": 6,
+      "vignette": 0.24,
+      "grain": 0.03,
+      "scrim_opacity": 0.2
+    },
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "DELHI NCR ONLY · DM \"CALL\"",
+      "eyebrow": "MAGICBRICKS RENTAL INDEX · AMJ 2026",
+      "stat": "+32.5%",
+      "headline": "Greater Noida rental demand jump — Delhi up *30.6%.*",
+      "subline": "More NCR homes than ever. Make your 50 sq. ft. balcony yours — portable & zero-drill.",
+      "cta": "DM \"CALL\" · Follow @aangans.com_",
+      "folio": "@aangans.com_",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    }
+  },
+  "created_at": "2027-01-01T17:47:37.486017+00:00"
+}

@@ -5,8 +5,8 @@ Whenever the user sends **`"work"`**, **`"today"`**, or **`"work for today"`**, 
 ## Brand Snapshot
 - **Brand**: Aanganस (`@aangans.com_`) · Website: `https://aangan-seven.vercel.app/`
 - **Aesthetic**: *Condé Nast Traveller* × *Architectural Digest India*. Forest `#183D32`, Ivory `#F7F5EF`, Terracotta `#8E5A42`, Sage `#A5B39B`. Fonts: `Cormorant Garamond` + `DM Sans`. **Zero emojis** in UI chrome, overlays, or default copy.
-- **Core Angle**: Modular, zero-drill, portable balcony decor around 50 sq. ft. for Tier 1 Indian apartments (Mumbai, Bengaluru, Delhi NCR, Pune, Hyderabad).
-- **Portal**: `https://aangan-approval-portal.vercel.app` (password-protected editorial desk + Highlights view + public JPEG proxy).
+- **Core Angle**: **STRICTLY DELHI NCR** (South Delhi, Gurugram, Noida, Greater Noida, Faridabad, Indirapuram). Warm, unmistakably Indian home balconies (terracotta, marigold, tulsi, brass, handloom dhurrie, kulhad chai, sheesham jhula) — modular, zero-drill, portable decor around 50 sq. ft. built to drive calls & followers.
+- **Portal**: `https://aangan-approval-portal.vercel.app` (password-protected editorial desk + Highlights view + direct Download JPG button + public JPEG proxy).
 - **Auto-Post Schedule**: Daily Vercel Cron at **`19:30 IST` (`0 14 * * *` UTC)** — publishes **4 items per day** with a shuffled non-zero split (`1 Feed + 3 Stories`, `2 Feed + 2 Stories`, or `3 Feed + 1 Story`) from `content/queue/`.
 
 ## Daily Execution Steps

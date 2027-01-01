@@ -28,6 +28,9 @@ EXTRA_ARCHETYPES: List[str] = [
     "editorial_qa",
     "comparison_ledger",
     "story_editorial_list",
+    "conversion_ad_hero",
+    "conversion_ad_split",
+    "conversion_ad_story",
 ]
 
 
@@ -334,6 +337,126 @@ EXTRA_CSS = """
     .slist-num { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 32px; color: #D9DFD3; }
     .slist-row strong { font-size: 24px; font-weight: 500; color: #F7F5EF; display: block; }
     .slist-row span { font-size: 20px; color: rgba(247,245,239,0.82); display: block; margin-top: 2px; line-height: 1.35; }
+
+    /* --- 23. conversion_ad_hero (4:5 direct-response Indian home ad) --- */
+    .cad-shell {
+      position: relative; width: 100%; height: 100%;
+      padding: 46px 50px 44px; display: flex; flex-direction: column;
+      justify-content: space-between; z-index: 10; color: #F7F5EF;
+    }
+    .cad-scrim {
+      position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(17,23,20,0.52) 0%, rgba(17,23,20,0.06) 28%, rgba(17,23,20,0.18) 46%, rgba(17,23,20,0.88) 76%, rgba(17,23,20,0.96) 100%);
+    }
+    .cad-top { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .cad-loc-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 18px; background: rgba(24,61,50,0.94);
+      border: 1px solid rgba(215,180,120,0.65); color: #F7F5EF;
+      font-size: 16px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+    }
+    .cad-brand {
+      font-family: 'DM Sans', 'Noto Sans Devanagari', sans-serif;
+      font-size: 22px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+      color: #F7F5EF;
+    }
+    .cad-bottom { display: flex; flex-direction: column; gap: 16px; }
+    .cad-offer-tag {
+      display: inline-block; align-self: flex-start;
+      padding: 8px 16px; background: #8E5A42; color: #F7F5EF;
+      font-size: 16px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase;
+    }
+    .cad-bottom h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 66px; line-height: 1.02; font-weight: 500; color: #F7F5EF;
+    }
+    .cad-bottom h1 em { font-style: italic; color: #E8CFA0; }
+    .cad-sub { font-size: 24px; line-height: 1.38; color: rgba(247,245,239,0.9); max-width: 96%; }
+    .cad-chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 2px; }
+    .cad-chip {
+      padding: 9px 14px; border: 1px solid rgba(247,245,239,0.42);
+      background: rgba(17,23,20,0.58); color: #F7F5EF;
+      font-size: 15px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .cad-cta-bar {
+      display: grid; grid-template-columns: 1.45fr 1fr; gap: 12px; margin-top: 8px;
+    }
+    .cad-btn-primary {
+      background: #F7F5EF; color: #183D32; padding: 18px 20px; text-align: center;
+      font-size: 18px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      display: flex; flex-direction: column; justify-content: center; gap: 3px;
+    }
+    .cad-btn-primary span { font-size: 13px; font-weight: 500; opacity: 0.8; letter-spacing: 0.12em; }
+    .cad-btn-secondary {
+      background: #183D32; color: #F7F5EF; border: 1px solid #D7B478;
+      padding: 18px 16px; text-align: center;
+      font-size: 16px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+      display: flex; flex-direction: column; justify-content: center; gap: 3px;
+    }
+    .cad-btn-secondary span { font-size: 13px; font-weight: 500; color: #E8CFA0; letter-spacing: 0.08em; }
+
+    /* --- 24. conversion_ad_split (4:5 before/after direct-response ad) --- */
+    .cads-canvas {
+      position: relative; width: 100%; height: 100%;
+      padding: 44px 48px 42px; display: flex; flex-direction: column;
+      justify-content: space-between; z-index: 10;
+    }
+    .cads-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--rule); }
+    .cads-badge {
+      padding: 8px 14px; background: #8E5A42; color: #F7F5EF;
+      font-size: 15px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+    }
+    .cads-title-wrap { padding: 18px 0 16px; }
+    .cads-title-wrap h1 { font-size: 54px; line-height: 1.04; }
+    .cads-title-wrap p { font-size: 23px; line-height: 1.38; margin-top: 8px; opacity: 0.88; }
+    .cads-pair {
+      display: grid; grid-template-columns: 1fr 1.12fr; gap: 14px;
+      flex: 1; min-height: 0; margin: 4px 0 18px;
+    }
+    .cads-frame { position: relative; overflow: hidden; border: 1px solid var(--rule); }
+    .cads-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .cads-label {
+      position: absolute; bottom: 14px; left: 14px; padding: 7px 12px;
+      background: rgba(17,23,20,0.84); color: #F7F5EF;
+      font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+    }
+    .cads-label.after { background: #183D32; border: 1px solid #D7B478; }
+    .cads-cta-bar {
+      display: grid; grid-template-columns: 1.5fr 1fr; gap: 12px;
+    }
+    .cads-btn-dark {
+      background: #183D32; color: #F7F5EF; padding: 18px 20px; text-align: center;
+      font-size: 18px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      display: flex; flex-direction: column; justify-content: center; gap: 3px;
+    }
+    .cads-btn-dark span { font-size: 13px; color: #E8CFA0; font-weight: 500; letter-spacing: 0.12em; }
+    .cads-btn-outline {
+      background: transparent; color: #183D32; border: 2px solid #183D32;
+      padding: 16px 16px; text-align: center;
+      font-size: 16px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      display: flex; flex-direction: column; justify-content: center; gap: 3px;
+    }
+    .cads-btn-outline span { font-size: 13px; opacity: 0.8; font-weight: 600; }
+
+    /* --- 25. conversion_ad_story (9:16 Story conversion ad) --- */
+    .cadst-card {
+      margin-top: 26px; padding: 26px 26px 22px;
+      background: rgba(24,61,50,0.92); border: 1px solid rgba(215,180,120,0.68);
+      display: flex; flex-direction: column; gap: 14px;
+    }
+    .cadst-row {
+      display: flex; align-items: baseline; gap: 14px;
+      font-size: 22px; color: #F7F5EF; line-height: 1.32;
+      border-top: 1px solid rgba(247,245,239,0.2); padding-top: 12px;
+    }
+    .cadst-row:first-child { border-top: none; padding-top: 0; }
+    .cadst-dot { color: #E8CFA0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 28px; font-style: italic; flex-shrink: 0; width: 32px; }
+    .cadst-btn {
+      margin-top: 20px; background: #F7F5EF; color: #183D32;
+      padding: 22px 24px; text-align: center;
+      font-size: 22px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    .cadst-btn span { display: block; font-size: 15px; font-weight: 600; color: #8E5A42; margin-top: 4px; letter-spacing: 0.14em; }
 """
 
 
@@ -880,6 +1003,114 @@ def render_extra_archetype(
             <p class="eyebrow" style="color:{palette['sage_tint']};">{eyebrow}</p>
             <h1 class="display" style="font-size:{int(74*headline_scale)}px;color:{palette['ivory']};">{headline_html}</h1>
             <div class="slist-card">{rows_html}</div>
+          </div>
+          <footer class="folio">
+            <span class="cta">{cta}</span>
+            <span>{folio}</span>
+          </footer>
+        </div>
+        """
+
+    if archetype == "conversion_ad_hero":
+        chips = spec.get("chips") or ["Zero Drilling", "1-Day Setup", "Portable"]
+        chips_html = "".join(f'<span class="cad-chip">{html.escape(str(c))}</span>' for c in chips[:4])
+        loc_pill = html.escape(str(text.get("loc_pill") or eyebrow or "DELHI NCR ONLY"))
+        offer_tag = html.escape(str(text.get("offer_tag") or kicker or "FREE SITE CALL"))
+        primary_cta = html.escape(str(text.get("primary_cta") or "Book Free Call"))
+        primary_sub = html.escape(str(text.get("primary_sub") or "DM CALL · OR LINK IN BIO"))
+        secondary_cta = html.escape(str(text.get("secondary_cta") or "Follow Page"))
+        secondary_sub = html.escape(str(text.get("secondary_sub") or folio))
+        return f"""
+        <div class="bleed-bg">
+          {f'<img src="{img_uri}" style="{img_style}" alt="" />' if img_uri else ''}
+          <div class="warmth-wash" style="opacity:{warmth_tint:.3f};"></div>
+          <div class="cad-scrim"></div>
+        </div>
+        <div class="cad-shell">
+          <div class="cad-top">
+            <span class="cad-brand">{brand_name}</span>
+            <span class="cad-loc-pill">{loc_pill}</span>
+          </div>
+          <div class="cad-bottom">
+            <span class="cad-offer-tag">{offer_tag}</span>
+            <h1 style="font-size:{int(66*headline_scale)}px;">{headline_html}</h1>
+            {f'<p class="cad-sub">{subline_html}</p>' if subline_html else ''}
+            <div class="cad-chips">{chips_html}</div>
+            <div class="cad-cta-bar">
+              <div class="cad-btn-primary">{primary_cta}<span>{primary_sub}</span></div>
+              <div class="cad-btn-secondary">{secondary_cta}<span>{secondary_sub}</span></div>
+            </div>
+          </div>
+        </div>
+        """
+
+    if archetype == "conversion_ad_split":
+        sec = secondary_img_uri or img_uri
+        left_lbl = html.escape(str(text.get("left_label") or "BEFORE"))
+        right_lbl = html.escape(str(text.get("right_label") or "AFTER · AANGANस"))
+        offer_tag = html.escape(str(text.get("offer_tag") or kicker or "DELHI NCR ONLY"))
+        primary_cta = html.escape(str(text.get("primary_cta") or "Book Free Call"))
+        primary_sub = html.escape(str(text.get("primary_sub") or "DM CALL · OR LINK IN BIO"))
+        secondary_cta = html.escape(str(text.get("secondary_cta") or "Follow"))
+        secondary_sub = html.escape(str(text.get("secondary_sub") or folio))
+        return f"""
+        <div class="cads-canvas" style="color:{t['fg']};--rule:{t['rule']};--fg:{t['fg']};">
+          <div class="cads-head">
+            <span class="brand" style="color:{t['fg']};">{brand_name}</span>
+            <span class="cads-badge">{offer_tag}</span>
+          </div>
+          <div class="cads-title-wrap">
+            <h1 class="display" style="font-size:{int(54*headline_scale)}px;color:{t['fg']};">{headline_html}</h1>
+            {f'<p style="color:{t["muted"]};">{subline_html}</p>' if subline_html else ''}
+          </div>
+          <div class="cads-pair">
+            <div class="cads-frame">
+              {f'<img src="{img_uri}" style="{img_style}" alt="" />' if img_uri else ''}
+              <span class="cads-label">{left_lbl}</span>
+            </div>
+            <div class="cads-frame">
+              {f'<img src="{sec}" style="width:100%;height:100%;object-fit:cover;" alt="" />' if sec else ''}
+              <span class="cads-label after">{right_lbl}</span>
+            </div>
+          </div>
+          <div class="cads-cta-bar">
+            <div class="cads-btn-dark">{primary_cta}<span>{primary_sub}</span></div>
+            <div class="cads-btn-outline">{secondary_cta}<span>{secondary_sub}</span></div>
+          </div>
+        </div>
+        """
+
+    if archetype == "conversion_ad_story":
+        points = list_items or []
+        pts_html = "".join(
+            f"""
+            <div class="cadst-row">
+              <span class="cadst-dot">0{i}</span>
+              <div>{html.escape(str(it.get('title', it) if isinstance(it, dict) else it))}</div>
+            </div>
+            """
+            for i, it in enumerate(points[:3], start=1)
+        )
+        offer_tag = html.escape(str(text.get("offer_tag") or "DELHI NCR · FREE CALL"))
+        primary_cta = html.escape(str(text.get("primary_cta") or 'REPLY "CALL" FOR A QUOTE'))
+        primary_sub = html.escape(str(text.get("primary_sub") or "OR TAP LINK IN BIO · AANGAN-SEVEN.VERCEL.APP"))
+        return f"""
+        <div class="bleed-bg">
+          {f'<img src="{img_uri}" style="{img_style}" alt="" />' if img_uri else ''}
+          <div class="warmth-wash" style="opacity:{warmth_tint:.3f};"></div>
+          <div class="cad-scrim"></div>
+        </div>
+        <div class="shell story-safe" style="color:{palette['ivory']};--rule:rgba(247,245,239,0.34);">
+          <header class="masthead">
+            <span class="brand">{brand_name}</span>
+            <span class="cad-loc-pill" style="padding:8px 14px;font-size:14px;">{offer_tag}</span>
+          </header>
+          <div class="story-center" style="transform:translateY({offset_y}px);">
+            <p class="eyebrow" style="color:#E8CFA0;">{eyebrow}</p>
+            <h1 class="display" style="font-size:{int(74*headline_scale)}px;color:{palette['ivory']};">{headline_html}</h1>
+            {f'<p class="subline" style="color:rgba(247,245,239,0.9);margin-top:16px;font-size:26px;">{subline_html}</p>' if subline_html else ''}
+            {f'<div class="cadst-card">{pts_html}</div>' if pts_html else ''}
+            <div class="cadst-btn">{primary_cta}<span>{primary_sub}</span></div>
           </div>
           <footer class="folio">
             <span class="cta">{cta}</span>

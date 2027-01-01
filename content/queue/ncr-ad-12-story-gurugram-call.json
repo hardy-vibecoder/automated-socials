@@ -1,0 +1,78 @@
+{
+  "id": "ncr-ad-12-story-gurugram-call",
+  "status": "approved",
+  "campaign": "delhi_ncr_conversion_ads",
+  "pillar": "Delhi NCR Conversion Ad",
+  "aspect_ratio": "9:16",
+  "archetype": "conversion_ad_story",
+  "headline": "Rented flat in Gurugram or Noida? Still want a dream balcony?",
+  "caption": "Portable jhulas, teak decks, brass diyas & block-print seating — built strictly for Delhi NCR.",
+  "alt_text": "Aanganस Delhi NCR conversion ad (Gurugram, Haryana): warm Indian portable balcony makeover.",
+  "hashtags": [
+    "#Aangans",
+    "#GurugramHomes",
+    "#NoidaHomes",
+    "#DelhiNCR",
+    "#IndianHomeDecor"
+  ],
+  "recommended_audio": {
+    "track": "Twinkling Lights (Reimagined)",
+    "artist": "Auni",
+    "stage": "steady / calm"
+  },
+  "location_tag": "Gurugram, Haryana",
+  "source_citation": null,
+  "ai_disclosure_required": true,
+  "rendered_image": "assets/rendered/ncr-ad-12-story-gurugram-call-9x16.png",
+  "platforms": [
+    "instagram"
+  ],
+  "scheduled_for": null,
+  "critic_score": 98,
+  "critic_verdict": "pass",
+  "design_spec": {
+    "aspect_ratio": "9:16",
+    "archetype": "conversion_ad_story",
+    "theme": "photo_bleed",
+    "photo": {
+      "src": "assets/raw/ncr-dlf-terrace-brass-evening.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.02,
+      "brightness": 97,
+      "contrast": 107,
+      "saturation": 98,
+      "warmth": 6,
+      "vignette": 0.24,
+      "grain": 0.03,
+      "scrim_opacity": 0.64
+    },
+    "items": [
+      {
+        "title": "Keep 100% of your security deposit"
+      },
+      {
+        "title": "Made for NCR winter dhoop & evening chai"
+      },
+      {
+        "title": "Free 10-min design call before you pay"
+      }
+    ],
+    "text": {
+      "brand_name": "Aanganस",
+      "offer_tag": "GURUGRAM & NOIDA",
+      "eyebrow": "BOOK FREE CONSULT",
+      "headline": "Rented flat? Keep *every piece* when you shift.",
+      "subline": "Real Indian warmth, zero permanent renovation.",
+      "primary_cta": "DM \"CALL\" FOR PRICING",
+      "primary_sub": "OR BOOK AT AANGAN-SEVEN.VERCEL.APP",
+      "cta": "Follow @aangans.com_ today.",
+      "folio": "@aangans.com_",
+      "offset_y": -10,
+      "headline_scale": 0.94
+    }
+  },
+  "created_at": "2027-01-01T17:47:37.486017+00:00",
+  "format": "story",
+  "highlight_group": "Inquire"
+}

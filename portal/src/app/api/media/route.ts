@@ -44,12 +44,19 @@ export async function GET(req: Request) {
     ? "image/webp"
     : "image/png";
 
+  const download = searchParams.get("download") === "1";
+  const fileName = relPath.split("/").pop() || "aangans-post.jpg";
+  const headersOut: Record<string, string> = {
+    "Content-Type": contentType,
+    "Cache-Control": "private, max-age=300",
+  };
+  if (download) {
+    headersOut["Content-Disposition"] = `attachment; filename="${fileName}"`;
+  }
+
   const bytes = await res.arrayBuffer();
   return new NextResponse(bytes, {
     status: 200,
-    headers: {
-      "Content-Type": contentType,
-      "Cache-Control": "private, max-age=300",
-    },
+    headers: headersOut,
   });
 }
