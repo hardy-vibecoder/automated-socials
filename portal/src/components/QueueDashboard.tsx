@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import type { QueueItem } from "@/lib/github";
 
-type TabKey = "queue" | "published" | "highlights" | "rejected" | "all";
+type TabKey = "queue" | "posts" | "stories" | "ad-banners" | "published" | "scratched" | "highlights" | "rejected" | "all";
 
 function formatIST(iso?: string | null): string {
   if (!iso) return "";
@@ -27,8 +27,28 @@ function isStory(item: QueueItem): boolean {
     item.raw.format === "story" ||
     item.archetype === "story_poll" ||
     item.archetype === "story_editorial_list" ||
+    item.archetype === "conversion_ad_story" ||
     (item.aspect_ratio === "9:16" && item.archetype !== "reel_cover")
   );
+}
+
+function isAdBanner(item: QueueItem): boolean {
+  const arch = (item.archetype || "").toLowerCase();
+  const pillar = (item.pillar || "").toLowerCase();
+  const campaign = typeof item.raw.campaign === "string" ? item.raw.campaign.toLowerCase() : "";
+  return (
+    arch.startsWith("conversion_ad_") ||
+    pillar.includes("conversion ad") ||
+    pillar.includes("coming soon") ||
+    campaign.includes("delhi_ncr_conversion") ||
+    campaign.includes("coming_soon") ||
+    item.id.startsWith("ncr-ad-") ||
+    item.id.startsWith("soon-")
+  );
+}
+
+function isScratched(item: QueueItem): boolean {
+  return item.status === "published" || Boolean(item.raw.scratched);
 }
 
 function highlightGroup(item: QueueItem): string {
@@ -38,6 +58,7 @@ function highlightGroup(item: QueueItem): string {
   const pillar = (item.pillar || "").toLowerCase();
   if (pillar.includes("portable")) return "Portable";
   if (pillar.includes("50 sq")) return "50 Sq. Ft.";
+  if (pillar.includes("coming soon")) return "Coming Soon";
   if (pillar.includes("story") || pillar.includes("clinic")) return "Dispatches";
   return "Dispatches";
 }
@@ -69,14 +90,27 @@ export function QueueDashboard({
   const publishedItems = items
     .filter((i) => i.status === "published")
     .sort((a, b) => (b.published_at || b.id).localeCompare(a.published_at || a.id));
+  const scratchedItems = items
+    .filter((i) => isScratched(i))
+    .sort((a, b) => (b.published_at || b.id).localeCompare(a.published_at || a.id));
   const rejectedItems = items.filter((i) => i.status === "rejected");
   const storyItems = items.filter((i) => isStory(i));
+  const adBannerItems = items.filter((i) => isAdBanner(i));
+  const postItems = items.filter((i) => !isStory(i) && !isAdBanner(i));
 
   const visible =
     tab === "queue"
       ? queueItems
+      : tab === "posts"
+      ? postItems
+      : tab === "stories"
+      ? storyItems
+      : tab === "ad-banners"
+      ? adBannerItems
       : tab === "published"
       ? publishedItems
+      : tab === "scratched"
+      ? scratchedItems
       : tab === "rejected"
       ? rejectedItems
       : tab === "highlights"
@@ -339,6 +373,8 @@ function PostCard({
   onCopy: () => void;
 }) {
   const story = isStory(item);
+  const adBanner = isAdBanner(item);
+  const scratched = isScratched(item);
   const igLive = Boolean(item.publish_results?.instagram);
   const fbLive = Boolean(item.publish_results?.facebook);
   const igMissingOnPublished =
@@ -349,7 +385,7 @@ function PostCard({
   const busy = busyId === item.id;
 
   return (
-    <article className="card">
+    <article className={`card${scratched ? " card-scratched" : ""}`}>
       <div className="card-media" data-story={story ? "true" : "false"}>
         {item.image_url ? (
           <img src={item.image_url} alt={item.headline || item.id} />
@@ -361,8 +397,9 @@ function PostCard({
           </div>
         )}
         <span className="media-type-pill">
-          {story ? `Story • ${highlightGroup(item)}` : isReelCoverOnly ? "Reel Cover" : "Feed Post"}
+          {story ? `Story • ${highlightGroup(item)}` : adBanner ? "Ad Banner" : isReelCoverOnly ? "Reel Cover" : "Feed Post"}
         </span>
+        {scratched ? <span className="scratched-pill">Scratched</span> : null}
       </div>
 
       <div className="card-body">
@@ -370,6 +407,7 @@ function PostCard({
           <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
             {item.status === "published" ? (
               <>
+                <span className="badge badge-scratched">Scratched</span>
                 {igLive ? <span className="badge badge-live">Instagram Live</span> : null}
                 {fbLive ? <span className="badge badge-live">Facebook Live</span> : null}
                 {!igLive && !fbLive ? <span className="badge badge-live">Published</span> : null}
@@ -403,7 +441,7 @@ function PostCard({
           {item.location_tag ? ` / ${item.location_tag}` : ""}
         </p>
 
-        <h2 className="card-title">{item.headline || item.id}</h2>
+        <h2 className={`card-title${scratched ? " title-scratched" : ""}`}>{item.headline || item.id}</h2>
 
         {item.status === "published" && item.published_at ? (
           <p className="published-meta">Published {formatIST(item.published_at)}</p>

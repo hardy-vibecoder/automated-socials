@@ -578,3 +578,42 @@ body {
     font-size: 22px;
   }
 }
+
+.card-scratched {
+  border-color: var(--terracotta);
+  background: #faf7f2;
+}
+
+.card-scratched .card-media img {
+  opacity: 0.72;
+  filter: saturate(0.7);
+}
+
+.scratched-pill {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 5px 10px;
+  background: var(--terracotta);
+  color: var(--ivory);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid rgba(247, 245, 239, 0.5);
+}
+
+.badge-scratched {
+  background: var(--sand);
+  border-color: var(--terracotta);
+  color: var(--terracotta);
+  text-decoration: line-through;
+}
+
+.title-scratched {
+  text-decoration: line-through;
+  text-decoration-color: var(--terracotta);
+  text-decoration-thickness: 1.5px;
+  color: var(--muted);
+}
+
