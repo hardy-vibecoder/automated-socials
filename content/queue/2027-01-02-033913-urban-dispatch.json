@@ -1,0 +1,88 @@
+{
+  "id": "2027-01-02-033913-urban-dispatch",
+  "status": "draft",
+  "pillar": "Urban Dispatch",
+  "aspect_ratio": "4:5",
+  "archetype": "data_dispatch",
+  "headline": "Most urban renters inherit a blank balcony waiting to be reclaimed.",
+  "caption": "ANAROCK data shows top-7 city flats grew from 1,420 sq. ft. (2023) to 1,676 sq. ft. (2025), and 45% post-Covid. Meanwhile, MMR remains compact at 904 sq. ft. — making every square foot of balcony vital living space.\n\nA well-planned 50 sq. ft. balcony adds a genuine extra room for morning coffee and dusk decompression.\n\nSource: ANAROCK Group / Fortune India, Feb 2026.\nSend this to someone renewing a lease in Mumbai, Bengaluru, Delhi NCR, or Pune.",
+  "alt_text": "Aanganस editorial data dispatch showing row of matte terracotta pots, tulsi, rosemary, mint & olive, interlocking teak deck.",
+  "hashtags": [
+    "#Aangans",
+    "#BalconyDesignIndia",
+    "#RentalLivingIndia",
+    "#Tier1Apartments"
+  ],
+  "source_citation": "ANAROCK Group / Fortune India, Feb 2026",
+  "ai_disclosure_required": true,
+  "reels_pipeline": null,
+  "rendered_image": "assets/rendered/2027-01-02-033913-urban-dispatch-4x5.png",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "scheduled_for": null,
+  "critic_score": 96,
+  "critic_verdict": "pass",
+  "critic_breakdown": {
+    "brand_voice": 20,
+    "factual_grounding": 15,
+    "algorithm_fit": 15,
+    "ai_compliance": 10,
+    "visual_consistency": 16,
+    "brand_integration": 10,
+    "grid_variety": 10
+  },
+  "agent_trace": [
+    {
+      "round": 1,
+      "score": 96,
+      "verdict": "pass",
+      "issues": [
+        "Subline has 38 words (recommended max 28)."
+      ]
+    }
+  ],
+  "design_spec": {
+    "aspect_ratio": "4:5",
+    "archetype": "data_dispatch",
+    "theme": "ivory",
+    "show_frame": true,
+    "show_safe_zones": false,
+    "photo": {
+      "src": "assets/raw/gen-terracotta-detail-morning.jpg",
+      "focal_x": 50,
+      "focal_y": 56,
+      "zoom": 1.0,
+      "brightness": 101,
+      "contrast": 106,
+      "saturation": 94,
+      "warmth": 6,
+      "vignette": 0.18,
+      "grain": 0.055,
+      "scrim_opacity": 0.62
+    },
+    "secondary_photo": null,
+    "text": {
+      "brand_name": "Aanganस",
+      "kicker": "ISSUE 01 / URBAN DISPATCH",
+      "eyebrow": "INDIAN RENTAL INDEX",
+      "headline": "Most urban renters inherit a *blank balcony* waiting to be reclaimed.",
+      "subline": "ANAROCK data shows top-7 city flats grew from 1,420 sq. ft. (2023) to 1,676 sq. ft. (2025), and 45% post-Covid. Meanwhile, MMR remains compact at 904 sq. ft. — portable teak and linen travel when your lease ends.",
+      "stat": "+17%",
+      "stat_label": "Average flat sizes across India's top 7 cities jumped 17% in two years — yet Mumbai still averages 904 sq. ft.",
+      "source": "ANAROCK Group / Fortune India, Feb 2026",
+      "badge": "",
+      "cta": "Send to a flatmate before your next lease.",
+      "folio": "@aangans.com_",
+      "poll_a": "Teak Slats + Linen",
+      "poll_b": "Terracotta + Cane",
+      "left_label": "CONFIG A / NARROW",
+      "right_label": "CONFIG B / LOUNGE",
+      "offset_y": 0,
+      "headline_scale": 1.0
+    },
+    "callout_pins": []
+  },
+  "created_at": "2027-01-02T03:39:17.964827+00:00"
+}
